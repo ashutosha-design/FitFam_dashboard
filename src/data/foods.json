@@ -1,0 +1,3703 @@
+[
+  ["Egg, boiled", "anda ubla", "Eggs & meat", [155, 12.6, 1.1, 10.6, 0], [["egg", 50]], "h", 0],
+  ["Egg white, boiled", "anda safedi", "Eggs & meat", [52, 10.9, 0.7, 0.2, 0], [["egg white", 33]], "h", 0],
+  ["Egg, fried", "anda fry sunny side", "Eggs & meat", [196, 13.6, 0.8, 14.8, 0], [["egg", 46]], "h", 0],
+  [
+    "Omelette, plain",
+    "omelet anda",
+    "Eggs & meat",
+    [185, 12.5, 1, 14.5, 0],
+    [
+      ["1-egg omelette", 60],
+      ["2-egg omelette", 120],
+      ["3-egg omelette", 180]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Egg bhurji",
+    "scrambled anda",
+    "Eggs & meat",
+    [165, 11, 3.2, 12, 0.6],
+    [
+      ["1-egg serving", 75],
+      ["2-egg serving", 150],
+      ["bowl", 180]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Chicken breast, cooked, skinless",
+    "grilled chicken",
+    "Eggs & meat",
+    [165, 31, 0, 3.6, 0],
+    [
+      ["palm-size piece", 100],
+      ["small piece", 50],
+      ["bowl", 150]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Chicken leg, cooked, skinless",
+    "drumstick tangdi",
+    "Eggs & meat",
+    [175, 27, 0, 7.5, 0],
+    [
+      ["drumstick", 50],
+      ["thigh", 75],
+      ["full leg", 130]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Chicken curry, home style",
+    "murgh",
+    "Eggs & meat",
+    [130, 13, 4, 7, 0.8],
+    [
+      ["bowl", 200],
+      ["small bowl", 150],
+      ["large bowl", 300]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Tandoori chicken",
+    "grilled tikka",
+    "Eggs & meat",
+    [155, 24, 3, 5, 0.3],
+    [
+      ["piece", 80],
+      ["quarter", 160],
+      ["half", 320]
+    ],
+    "o",
+    0
+  ],
+  [
+    "Chicken tikka",
+    "kebab",
+    "Eggs & meat",
+    [150, 24, 3, 4.5, 0.4],
+    [
+      ["piece", 30],
+      ["plate (6 pieces)", 180]
+    ],
+    "o",
+    0
+  ],
+  [
+    "Mutton curry",
+    "gosht rogan josh",
+    "Eggs & meat",
+    [155, 14, 3.5, 9.5, 0.7],
+    [
+      ["bowl", 200],
+      ["small bowl", 150]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Mutton keema",
+    "minced",
+    "Eggs & meat",
+    [190, 17, 4, 12, 0.9],
+    [
+      ["bowl", 180],
+      ["small bowl", 120]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Fish curry",
+    "machli",
+    "Eggs & meat",
+    [115, 13, 3.5, 5.5, 0.6],
+    [
+      ["bowl", 200],
+      ["piece with gravy", 120]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Fish, grilled",
+    "baked rohu surmai",
+    "Eggs & meat",
+    [140, 23, 0.5, 4.8, 0],
+    [
+      ["piece", 90],
+      ["fillet", 130]
+    ],
+    "h",
+    0
+  ],
+  ["Fish, shallow fried", "fry machli", "Eggs & meat", [215, 20, 6, 12.5, 0.4], [["piece", 90]], "h", 0],
+  [
+    "Prawns, cooked",
+    "jhinga shrimp",
+    "Eggs & meat",
+    [99, 24, 0.2, 0.3, 0],
+    [
+      ["5 medium", 40],
+      ["bowl", 150]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Tuna, canned in water",
+    "fish",
+    "Eggs & meat",
+    [116, 25.5, 0, 0.8, 0],
+    [
+      ["can, drained", 120],
+      ["cup", 154]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Roti / chapati, plain",
+    "phulka fulka wheat",
+    "Rotis & breads",
+    [264, 8.7, 50, 2.4, 7.5],
+    [
+      ["small roti", 25],
+      ["medium roti", 35],
+      ["large roti", 45]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Roti with ghee",
+    "chapati",
+    "Rotis & breads",
+    [320, 8, 46, 11, 6.8],
+    [
+      ["medium roti", 38],
+      ["large roti", 48]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Multigrain roti",
+    "chapati",
+    "Rotis & breads",
+    [262, 9.5, 47, 3, 8.5],
+    [
+      ["medium roti", 40],
+      ["large roti", 50]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Bajra roti",
+    "pearl millet bhakri rotla",
+    "Rotis & breads",
+    [240, 7, 43, 3.6, 7.5],
+    [
+      ["medium roti", 50],
+      ["large roti", 70]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Jowar roti",
+    "sorghum bhakri",
+    "Rotis & breads",
+    [226, 6.5, 45, 1.2, 6.8],
+    [
+      ["medium roti", 50],
+      ["large roti", 70]
+    ],
+    "h",
+    0
+  ],
+  ["Makki roti", "maize corn", "Rotis & breads", [245, 5.8, 45, 3.6, 6], [["medium roti", 60]], "h", 0],
+  ["Missi roti", "besan", "Rotis & breads", [275, 11, 44, 5, 8], [["medium roti", 50]], "h", 0],
+  [
+    "Paratha, plain",
+    "parantha",
+    "Rotis & breads",
+    [326, 7.5, 46, 12, 6],
+    [
+      ["medium", 60],
+      ["large", 80]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Aloo paratha",
+    "potato parantha",
+    "Rotis & breads",
+    [240, 5.5, 36, 8, 4.5],
+    [
+      ["medium", 110],
+      ["large", 140]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Paneer paratha",
+    "parantha",
+    "Rotis & breads",
+    [275, 10, 33, 11.5, 4],
+    [
+      ["medium", 110],
+      ["large", 140]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Gobi paratha",
+    "cauliflower parantha",
+    "Rotis & breads",
+    [225, 6, 33, 7.8, 5],
+    [
+      ["medium", 110],
+      ["large", 140]
+    ],
+    "h",
+    0
+  ],
+  ["Methi thepla", "gujarati", "Rotis & breads", [300, 8, 42, 11, 6], [["piece", 40]], "h", 0],
+  [
+    "Puri",
+    "poori fried",
+    "Rotis & breads",
+    [370, 7, 45, 18, 5.5],
+    [
+      ["small", 20],
+      ["medium", 28]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Naan, plain",
+    "tandoori",
+    "Rotis & breads",
+    [290, 9, 50, 5.5, 2.3],
+    [
+      ["naan", 90],
+      ["half naan", 45]
+    ],
+    "o",
+    0
+  ],
+  [
+    "Butter naan",
+    "tandoori",
+    "Rotis & breads",
+    [320, 8.7, 47, 10.5, 2.2],
+    [
+      ["naan", 100],
+      ["half naan", 50]
+    ],
+    "o",
+    0
+  ],
+  ["Tandoori roti", "wheat", "Rotis & breads", [270, 9, 54, 2, 7], [["roti", 60]], "o", 0],
+  ["Kulcha", "amritsari", "Rotis & breads", [295, 8.5, 50, 6.5, 2.5], [["kulcha", 80]], "o", 0],
+  ["Bhatura", "fried chole", "Rotis & breads", [350, 7.5, 46, 15, 2.2], [["bhatura", 75]], "o", 0],
+  ["Bread, white", "slice toast", "Rotis & breads", [266, 8.9, 49, 3.3, 2.7], [["slice", 27]], "p", 0],
+  ["Bread, whole wheat", "brown slice toast atta", "Rotis & breads", [252, 12.4, 43, 3.5, 6], [["slice", 30]], "p", 0],
+  ["Pav", "bun ladi", "Rotis & breads", [280, 8.5, 51, 4.3, 2.3], [["pav", 40]], "p", 0],
+  [
+    "Rice, white, cooked",
+    "chawal steamed boiled",
+    "Rice & grains",
+    [130, 2.7, 28.2, 0.3, 0.4],
+    [
+      ["cup", 158],
+      ["katori", 120],
+      ["tablespoon", 15],
+      ["plate", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Rice, brown, cooked",
+    "chawal",
+    "Rice & grains",
+    [123, 2.7, 25.6, 1, 1.6],
+    [
+      ["cup", 195],
+      ["katori", 130],
+      ["tablespoon", 15]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Jeera rice",
+    "cumin",
+    "Rice & grains",
+    [160, 2.9, 28, 3.8, 0.7],
+    [
+      ["cup", 165],
+      ["katori", 125],
+      ["plate", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Vegetable pulao",
+    "pilaf",
+    "Rice & grains",
+    [145, 3, 24, 4, 1.6],
+    [
+      ["cup", 170],
+      ["katori", 130],
+      ["plate", 280]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Vegetable biryani",
+    "veg",
+    "Rice & grains",
+    [155, 3.5, 23.5, 5.2, 1.8],
+    [
+      ["cup", 180],
+      ["plate", 300]
+    ],
+    "o",
+    0
+  ],
+  [
+    "Chicken biryani",
+    "murgh",
+    "Rice & grains",
+    [170, 9.5, 20, 5.8, 0.9],
+    [
+      ["cup", 190],
+      ["plate", 350]
+    ],
+    "o",
+    0
+  ],
+  [
+    "Mutton biryani",
+    "gosht",
+    "Rice & grains",
+    [185, 9.5, 20, 7.4, 0.9],
+    [
+      ["cup", 190],
+      ["plate", 350]
+    ],
+    "o",
+    0
+  ],
+  [
+    "Khichdi, moong dal",
+    "khichri",
+    "Rice & grains",
+    [105, 3.9, 17, 2.4, 1.8],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Curd rice",
+    "dahi thayir sadam",
+    "Rice & grains",
+    [110, 3.2, 17, 3.3, 0.5],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Lemon rice",
+    "chitranna",
+    "Rice & grains",
+    [175, 3.3, 27.5, 5.8, 1.2],
+    [
+      ["cup", 160],
+      ["plate", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Fried rice, vegetable",
+    "chinese",
+    "Rice & grains",
+    [165, 3.7, 26, 5, 1.3],
+    [
+      ["cup", 165],
+      ["plate", 300]
+    ],
+    "o",
+    0
+  ],
+  [
+    "Quinoa, cooked",
+    "grain",
+    "Rice & grains",
+    [120, 4.4, 21.3, 1.9, 2.8],
+    [
+      ["cup", 185],
+      ["katori", 130]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Dalia, cooked with vegetables",
+    "broken wheat",
+    "Rice & grains",
+    [95, 3, 16, 2.2, 3],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Oats, cooked in water",
+    "porridge",
+    "Rice & grains",
+    [71, 2.5, 12, 1.5, 1.7],
+    [
+      ["bowl", 234],
+      ["katori", 150]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Oats, dry",
+    "rolled",
+    "Rice & grains",
+    [379, 13.2, 67.7, 6.5, 10.1],
+    [
+      ["tablespoon", 8],
+      ["half cup", 40],
+      ["cup", 81]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Muesli",
+    "cereal",
+    "Rice & grains",
+    [370, 10, 66, 7, 8],
+    [
+      ["half cup", 45],
+      ["cup", 90]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Cornflakes",
+    "cereal",
+    "Rice & grains",
+    [378, 7.5, 84, 0.4, 3],
+    [
+      ["cup", 28],
+      ["large bowl", 45]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Poha",
+    "flattened rice kanda",
+    "Breakfast & snacks",
+    [160, 3, 25, 5.3, 1.8],
+    [
+      ["katori", 100],
+      ["plate", 180]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Upma",
+    "suji rava",
+    "Breakfast & snacks",
+    [140, 3.6, 20, 5, 1.8],
+    [
+      ["katori", 130],
+      ["plate", 200]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Idli",
+    "steamed",
+    "Breakfast & snacks",
+    [135, 4.3, 27.5, 0.6, 1.5],
+    [
+      ["idli", 40],
+      ["mini idli", 12]
+    ],
+    "h",
+    0
+  ],
+  ["Rava idli", "suji", "Breakfast & snacks", [165, 4.8, 25, 5, 1.5], [["idli", 50]], "h", 0],
+  [
+    "Dosa, plain",
+    "dosai",
+    "Breakfast & snacks",
+    [190, 4.2, 32, 4.8, 1.5],
+    [
+      ["small", 60],
+      ["medium", 90],
+      ["large", 120]
+    ],
+    "h",
+    0
+  ],
+  ["Masala dosa", "potato", "Breakfast & snacks", [180, 3.9, 27, 6.2, 2], [["dosa", 170]], "o", 0],
+  ["Uttapam", "onion tomato", "Breakfast & snacks", [170, 4.5, 28, 4.5, 1.8], [["uttapam", 130]], "h", 0],
+  ["Medu vada", "urad fried", "Breakfast & snacks", [290, 9, 28, 16, 4.5], [["vada", 50]], "o", 0],
+  [
+    "Sambar",
+    "sambhar",
+    "Breakfast & snacks",
+    [60, 2.8, 8.5, 1.7, 2.3],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Coconut chutney",
+    "nariyal",
+    "Breakfast & snacks",
+    [190, 3.2, 8, 16.5, 4.5],
+    [
+      ["tablespoon", 15],
+      ["small katori", 50]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Green chutney",
+    "pudina dhaniya mint coriander",
+    "Breakfast & snacks",
+    [45, 2, 7, 1, 3],
+    [["tablespoon", 15]],
+    "h",
+    0
+  ],
+  ["Besan chilla", "cheela pudla", "Breakfast & snacks", [190, 9, 22, 7.3, 4.5], [["chilla", 70]], "h", 0],
+  ["Moong dal chilla", "cheela pesarattu", "Breakfast & snacks", [165, 9.5, 20.5, 5, 4], [["chilla", 70]], "h", 0],
+  [
+    "Dhokla, khaman",
+    "gujarati",
+    "Breakfast & snacks",
+    [170, 6.8, 25, 4.8, 3],
+    [
+      ["piece", 35],
+      ["plate (4 pieces)", 140]
+    ],
+    "o",
+    0
+  ],
+  [
+    "Samosa",
+    "aloo fried",
+    "Breakfast & snacks",
+    [310, 5, 32, 18, 3],
+    [
+      ["small", 50],
+      ["large", 90]
+    ],
+    "o",
+    0
+  ],
+  ["Kachori", "khasta fried", "Breakfast & snacks", [400, 7.5, 42, 22.5, 5], [["piece", 55]], "o", 0],
+  [
+    "Pakora, mixed vegetable",
+    "bhajiya pakoda fritters",
+    "Breakfast & snacks",
+    [290, 7.5, 28, 16.5, 4.5],
+    [
+      ["piece", 20],
+      ["plate", 120]
+    ],
+    "o",
+    0
+  ],
+  ["Vada pav", "mumbai", "Breakfast & snacks", [280, 6.5, 39, 11, 3.2], [["piece", 150]], "o", 0],
+  [
+    "Pav bhaji",
+    "mumbai",
+    "Breakfast & snacks",
+    [160, 4.2, 22, 6.2, 3],
+    [
+      ["plate (2 pav)", 330],
+      ["bhaji only, bowl", 200]
+    ],
+    "o",
+    0
+  ],
+  ["Chole bhature", "punjabi", "Breakfast & snacks", [255, 7.5, 32, 11, 4.8], [["plate (2 bhature)", 350]], "o", 0],
+  [
+    "Pani puri",
+    "golgappa puchka",
+    "Breakfast & snacks",
+    [180, 3.8, 28, 6, 2.8],
+    [
+      ["piece", 25],
+      ["plate (6 pieces)", 150]
+    ],
+    "o",
+    0
+  ],
+  ["Bhel puri", "chaat", "Breakfast & snacks", [190, 5, 32, 4.8, 3.5], [["plate", 150]], "o", 0],
+  ["Aloo tikki", "potato chaat", "Breakfast & snacks", [200, 3.5, 26, 9.3, 2.8], [["tikki", 60]], "o", 0],
+  [
+    "Momos, vegetable, steamed",
+    "dumpling",
+    "Breakfast & snacks",
+    [150, 4.8, 25, 3.5, 1.8],
+    [
+      ["piece", 25],
+      ["plate (8 pieces)", 200]
+    ],
+    "o",
+    0
+  ],
+  [
+    "Momos, chicken, steamed",
+    "dumpling",
+    "Breakfast & snacks",
+    [175, 9.5, 22, 5.5, 1.2],
+    [
+      ["piece", 25],
+      ["plate (8 pieces)", 200]
+    ],
+    "o",
+    0
+  ],
+  [
+    "Vegetable sandwich",
+    "bread",
+    "Breakfast & snacks",
+    [210, 6.5, 31, 6.6, 3.5],
+    [["sandwich (2 slices)", 140]],
+    "h",
+    0
+  ],
+  [
+    "Grilled cheese sandwich",
+    "bread toast",
+    "Breakfast & snacks",
+    [300, 11.5, 30, 15, 2.2],
+    [["sandwich", 120]],
+    "h",
+    0
+  ],
+  [
+    "Maggi noodles, cooked",
+    "instant",
+    "Breakfast & snacks",
+    [135, 3, 18.5, 5.3, 1],
+    [["single pack, cooked", 280]],
+    "p",
+    0
+  ],
+  ["Veg burger", "aloo tikki", "Breakfast & snacks", [230, 6, 32, 8.7, 2.8], [["burger", 165]], "o", 0],
+  [
+    "Pizza, cheese",
+    "margherita",
+    "Breakfast & snacks",
+    [266, 11.4, 33, 10, 2.3],
+    [
+      ["slice, medium", 107],
+      ["slice, small", 70]
+    ],
+    "o",
+    0
+  ],
+  [
+    "French fries",
+    "chips potato",
+    "Breakfast & snacks",
+    [312, 3.4, 41, 15, 3.8],
+    [
+      ["small", 71],
+      ["medium", 117],
+      ["large", 154]
+    ],
+    "o",
+    0
+  ],
+  ["Pasta, white sauce", "macaroni", "Breakfast & snacks", [165, 5.5, 20, 7, 1.2], [["bowl", 220]], "h", 0],
+  ["Pasta, red sauce", "macaroni tomato", "Breakfast & snacks", [125, 4.2, 21, 2.8, 2], [["bowl", 220]], "h", 0],
+  ["Hakka noodles, vegetable", "chowmein", "Breakfast & snacks", [165, 4.3, 25, 5.3, 1.8], [["plate", 280]], "o", 0],
+  [
+    "Roasted chana",
+    "bhuna chickpeas",
+    "Breakfast & snacks",
+    [369, 22, 58, 5.5, 17],
+    [
+      ["handful", 30],
+      ["small katori", 50]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Makhana, roasted",
+    "fox nuts lotus seed",
+    "Breakfast & snacks",
+    [385, 9.5, 75, 5, 8],
+    [
+      ["cup", 15],
+      ["bowl", 30]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Murmura, puffed rice",
+    "muri kurmura",
+    "Breakfast & snacks",
+    [385, 7, 86, 0.8, 2],
+    [
+      ["cup", 14],
+      ["bowl", 30]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Namkeen mixture",
+    "bhujia sev",
+    "Breakfast & snacks",
+    [540, 13, 46, 34, 6],
+    [
+      ["handful", 30],
+      ["small katori", 40]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Potato chips",
+    "wafers crisps",
+    "Breakfast & snacks",
+    [536, 6.6, 53, 34, 4.4],
+    [
+      ["small pack", 28],
+      ["handful", 20]
+    ],
+    "p",
+    0
+  ],
+  ["Khakhra", "gujarati", "Breakfast & snacks", [420, 11.5, 63, 13.5, 8], [["piece", 12]], "p", 0],
+  [
+    "Popcorn, plain, popped",
+    "corn",
+    "Breakfast & snacks",
+    [387, 12.9, 77.8, 4.5, 14.5],
+    [
+      ["cup", 8],
+      ["large bowl", 30]
+    ],
+    "h",
+    0
+  ],
+  ["Biscuit, Marie", "cookie", "Breakfast & snacks", [440, 7.5, 76, 12, 2], [["biscuit", 5.5]], "p", 0],
+  ["Biscuit, glucose", "cookie parle", "Breakfast & snacks", [455, 6.7, 77, 13.3, 1], [["biscuit", 5.5]], "p", 0],
+  ["Biscuit, cream", "cookie", "Breakfast & snacks", [490, 5, 71, 20.5, 1.5], [["biscuit", 11]], "p", 0],
+  ["Rusk", "toast", "Breakfast & snacks", [415, 10, 74, 8.5, 3], [["piece", 12]], "p", 0],
+  [
+    "Sprouts salad, moong",
+    "ankurit",
+    "Dals & legumes",
+    [75, 5.5, 11.5, 0.7, 3.5],
+    [
+      ["katori", 100],
+      ["bowl", 180]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Dal tadka, toor",
+    "arhar yellow tur",
+    "Dals & legumes",
+    [95, 5.3, 12, 2.8, 2.8],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Dal, moong, cooked",
+    "yellow",
+    "Dals & legumes",
+    [85, 5.6, 12, 1.8, 2.8],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Dal, masoor, cooked",
+    "red lentil",
+    "Dals & legumes",
+    [92, 6.2, 13, 1.8, 3],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Dal makhani",
+    "urad black",
+    "Dals & legumes",
+    [130, 5.5, 13, 6.3, 3.8],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "o",
+    0
+  ],
+  [
+    "Chana dal, cooked",
+    "split bengal gram",
+    "Dals & legumes",
+    [115, 6.3, 15.5, 3.2, 4.2],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Rajma masala",
+    "kidney beans",
+    "Dals & legumes",
+    [115, 6, 16, 3, 5],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Chole / chana masala",
+    "chickpeas chhole",
+    "Dals & legumes",
+    [140, 6.5, 19, 4.3, 5.5],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "h",
+    0
+  ],
+  ["Kala chana, boiled", "black chickpeas", "Dals & legumes", [150, 8.5, 24, 2.3, 8.5], [["katori", 120]], "h", 0],
+  [
+    "Chickpeas, boiled",
+    "kabuli chana",
+    "Dals & legumes",
+    [164, 8.9, 27.4, 2.6, 7.6],
+    [
+      ["cup", 164],
+      ["katori", 120]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Lobia curry",
+    "black eyed peas chawli",
+    "Dals & legumes",
+    [105, 5.5, 14.5, 2.8, 4.2],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Kadhi",
+    "besan curd",
+    "Dals & legumes",
+    [75, 3, 7, 3.9, 0.8],
+    [
+      ["katori", 150],
+      ["bowl", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Soya chunks, cooked",
+    "nutrela meal maker",
+    "Dals & legumes",
+    [115, 17, 11, 0.4, 4.3],
+    [
+      ["katori", 100],
+      ["bowl", 180]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Soya chunks, dry",
+    "nutrela meal maker",
+    "Dals & legumes",
+    [345, 52, 33, 0.5, 13],
+    [
+      ["handful", 25],
+      ["half cup", 30]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Tofu, firm",
+    "soya paneer",
+    "Dals & legumes",
+    [144, 17.3, 2.8, 8.7, 2.3],
+    [
+      ["cube", 20],
+      ["slice", 50]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Mixed vegetable sabzi",
+    "sabji",
+    "Vegetable dishes",
+    [95, 2.5, 10, 5.2, 3],
+    [
+      ["katori", 120],
+      ["bowl", 200]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Aloo gobi",
+    "potato cauliflower",
+    "Vegetable dishes",
+    [100, 2.4, 12, 5, 2.8],
+    [
+      ["katori", 120],
+      ["bowl", 200]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Aloo matar",
+    "potato peas curry",
+    "Vegetable dishes",
+    [95, 2.8, 13, 3.6, 3],
+    [
+      ["katori", 150],
+      ["bowl", 220]
+    ],
+    "h",
+    0
+  ],
+  ["Bhindi fry", "okra lady finger", "Vegetable dishes", [115, 2.2, 9, 8, 3.8], [["katori", 100]], "h", 0],
+  ["Baingan bharta", "brinjal eggplant", "Vegetable dishes", [85, 1.7, 8, 5.2, 3.5], [["katori", 130]], "h", 0],
+  [
+    "Palak paneer",
+    "spinach",
+    "Vegetable dishes",
+    [140, 7, 5.5, 10.2, 2],
+    [
+      ["katori", 150],
+      ["bowl", 220]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Matar paneer",
+    "peas",
+    "Vegetable dishes",
+    [145, 6.5, 9, 9.4, 2.5],
+    [
+      ["katori", 150],
+      ["bowl", 220]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Paneer butter masala",
+    "makhani",
+    "Vegetable dishes",
+    [210, 7.5, 8, 16.5, 1.3],
+    [
+      ["katori", 150],
+      ["bowl", 220]
+    ],
+    "o",
+    0
+  ],
+  [
+    "Kadai paneer",
+    "karahi",
+    "Vegetable dishes",
+    [185, 8, 7, 14, 1.6],
+    [
+      ["katori", 150],
+      ["bowl", 220]
+    ],
+    "o",
+    0
+  ],
+  ["Paneer bhurji", "scrambled", "Vegetable dishes", [210, 12.5, 5.5, 15.4, 1], [["katori", 120]], "h", 0],
+  [
+    "Paneer tikka",
+    "grilled",
+    "Vegetable dishes",
+    [220, 13, 6.5, 15.8, 1.2],
+    [
+      ["piece", 30],
+      ["plate (6 pieces)", 180]
+    ],
+    "o",
+    0
+  ],
+  ["Jeera aloo", "potato cumin", "Vegetable dishes", [125, 2, 18, 5, 2], [["katori", 120]], "h", 0],
+  ["Lauki sabzi", "bottle gourd ghiya doodhi", "Vegetable dishes", [55, 1, 5, 3.4, 1.8], [["katori", 150]], "h", 0],
+  ["Karela sabzi", "bitter gourd", "Vegetable dishes", [95, 1.8, 7.5, 6.4, 3.5], [["katori", 100]], "h", 0],
+  ["Tinda / turai sabzi", "ridge gourd", "Vegetable dishes", [60, 1.2, 5.5, 3.6, 1.8], [["katori", 150]], "h", 0],
+  ["Cabbage sabzi", "patta gobi", "Vegetable dishes", [75, 1.8, 7, 4.4, 2.8], [["katori", 120]], "h", 0],
+  ["Beans sabzi", "french poriyal", "Vegetable dishes", [85, 2.2, 7.8, 5, 3.3], [["katori", 110]], "h", 0],
+  ["Sarson ka saag", "mustard greens", "Vegetable dishes", [90, 3, 6.5, 5.8, 3.2], [["katori", 150]], "h", 0],
+  ["Avial", "kerala coconut", "Vegetable dishes", [110, 2.4, 9, 7.2, 3.2], [["katori", 150]], "h", 0],
+  [
+    "Green salad",
+    "kachumber cucumber tomato onion",
+    "Vegetable dishes",
+    [25, 1, 5, 0.2, 1.5],
+    [
+      ["katori", 100],
+      ["plate", 150]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Vegetable soup",
+    "clear",
+    "Vegetable dishes",
+    [35, 1.2, 5.8, 0.8, 1.2],
+    [
+      ["bowl", 240],
+      ["cup", 200]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Tomato soup",
+    "cream",
+    "Vegetable dishes",
+    [55, 1.2, 8.2, 2, 1],
+    [
+      ["bowl", 240],
+      ["cup", 200]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Potato, boiled",
+    "aloo",
+    "Vegetable dishes",
+    [87, 1.9, 20, 0.1, 1.8],
+    [
+      ["small", 80],
+      ["medium", 136],
+      ["large", 200]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Sweet potato, boiled",
+    "shakarkandi",
+    "Vegetable dishes",
+    [76, 1.4, 17.7, 0.1, 2.5],
+    [
+      ["small", 80],
+      ["medium", 130]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Corn on the cob, boiled",
+    "bhutta maize",
+    "Vegetable dishes",
+    [96, 3.4, 21, 1.5, 2.4],
+    [
+      ["cob", 100],
+      ["katori kernels", 120]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Apple",
+    "seb",
+    "Fruit",
+    [52, 0.3, 13.8, 0.2, 2.4],
+    [
+      ["small", 149],
+      ["medium", 182],
+      ["large", 223],
+      ["half medium", 91]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Banana",
+    "kela",
+    "Fruit",
+    [89, 1.1, 22.8, 0.3, 2.6],
+    [
+      ["small", 101],
+      ["medium", 118],
+      ["large", 136],
+      ["elaichi (mini)", 45]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Orange",
+    "santra narangi",
+    "Fruit",
+    [47, 0.9, 11.8, 0.1, 2.4],
+    [
+      ["small", 96],
+      ["medium", 131],
+      ["large", 184]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Mango, ripe",
+    "aam alphonso kesar",
+    "Fruit",
+    [60, 0.8, 15, 0.4, 1.6],
+    [
+      ["small", 150],
+      ["medium", 200],
+      ["large", 300],
+      ["cup, sliced", 165]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Papaya",
+    "papita",
+    "Fruit",
+    [43, 0.5, 10.8, 0.3, 1.7],
+    [
+      ["cup, cubed", 145],
+      ["slice", 100]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Watermelon",
+    "tarbooz",
+    "Fruit",
+    [30, 0.6, 7.6, 0.2, 0.4],
+    [
+      ["cup, cubed", 152],
+      ["wedge", 280]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Muskmelon",
+    "kharbuja cantaloupe",
+    "Fruit",
+    [34, 0.8, 8.2, 0.2, 0.9],
+    [
+      ["cup, cubed", 160],
+      ["wedge", 70]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Grapes",
+    "angoor",
+    "Fruit",
+    [69, 0.7, 18, 0.2, 0.9],
+    [
+      ["10 grapes", 49],
+      ["cup", 151]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Pomegranate seeds",
+    "anar",
+    "Fruit",
+    [83, 1.7, 18.7, 1.2, 4],
+    [
+      ["half cup", 87],
+      ["whole medium", 154]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Guava",
+    "amrood",
+    "Fruit",
+    [68, 2.6, 14.3, 1, 5.4],
+    [
+      ["medium", 100],
+      ["large", 150]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Pear",
+    "nashpati",
+    "Fruit",
+    [57, 0.4, 15.2, 0.1, 3.1],
+    [
+      ["small", 148],
+      ["medium", 178]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Pineapple",
+    "ananas",
+    "Fruit",
+    [50, 0.5, 13.1, 0.1, 1.4],
+    [
+      ["cup, chunks", 165],
+      ["slice", 84]
+    ],
+    "h",
+    0
+  ],
+  ["Kiwi", "fruit", "Fruit", [61, 1.1, 14.7, 0.5, 3], [["kiwi", 69]], "h", 0],
+  [
+    "Strawberries",
+    "berry",
+    "Fruit",
+    [32, 0.7, 7.7, 0.3, 2],
+    [
+      ["medium berry", 12],
+      ["cup", 152]
+    ],
+    "h",
+    0
+  ],
+  ["Chikoo", "sapota", "Fruit", [83, 0.4, 20, 1.1, 5.3], [["medium", 100]], "h", 0],
+  ["Custard apple", "sitaphal sharifa", "Fruit", [94, 2.1, 23.6, 0.3, 4.4], [["medium, flesh", 100]], "h", 0],
+  ["Litchi", "lychee", "Fruit", [66, 0.8, 16.5, 0.4, 1.3], [["litchi", 10]], "h", 0],
+  [
+    "Dates",
+    "khajoor",
+    "Fruit",
+    [282, 2.5, 75, 0.4, 8],
+    [
+      ["date", 8],
+      ["medjool date", 24]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Raisins",
+    "kishmish",
+    "Fruit",
+    [299, 3.1, 79, 0.5, 3.7],
+    [
+      ["tablespoon", 9],
+      ["handful", 25]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Avocado",
+    "butter fruit",
+    "Fruit",
+    [160, 2, 8.5, 14.7, 6.7],
+    [
+      ["half", 68],
+      ["whole", 136]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Cucumber",
+    "kheera",
+    "Fruit",
+    [15, 0.7, 3.6, 0.1, 0.5],
+    [
+      ["medium", 200],
+      ["cup, sliced", 104]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Tomato",
+    "tamatar",
+    "Fruit",
+    [18, 0.9, 3.9, 0.2, 1.2],
+    [
+      ["medium", 123],
+      ["small", 91]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Carrot",
+    "gajar",
+    "Fruit",
+    [41, 0.9, 9.6, 0.2, 2.8],
+    [
+      ["medium", 61],
+      ["large", 72]
+    ],
+    "h",
+    0
+  ],
+  ["Beetroot, boiled", "chukandar", "Fruit", [44, 1.7, 10, 0.2, 2], [["medium", 80]], "h", 0],
+  [
+    "Milk, toned",
+    "doodh cow",
+    "Dairy",
+    [58, 3.1, 4.8, 3, 0],
+    [
+      ["glass", 250],
+      ["cup", 200],
+      ["tablespoon", 15]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Milk, full cream",
+    "doodh buffalo",
+    "Dairy",
+    [88, 3.3, 5, 6.2, 0],
+    [
+      ["glass", 250],
+      ["cup", 200],
+      ["tablespoon", 15]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Milk, skimmed",
+    "doodh fat free",
+    "Dairy",
+    [35, 3.4, 5, 0.1, 0],
+    [
+      ["glass", 250],
+      ["cup", 200]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Curd, plain",
+    "dahi yogurt",
+    "Dairy",
+    [62, 3.3, 4.7, 3.3, 0],
+    [
+      ["katori", 120],
+      ["cup", 245],
+      ["tablespoon", 15]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Greek yogurt, plain",
+    "hung curd",
+    "Dairy",
+    [73, 10, 3.9, 1.9, 0],
+    [
+      ["small tub", 100],
+      ["katori", 120]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Paneer",
+    "cottage cheese",
+    "Dairy",
+    [296, 19, 4.5, 22.5, 0],
+    [
+      ["cube", 15],
+      ["slice", 50],
+      ["katori, cubed", 100]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Paneer, low fat",
+    "cottage cheese",
+    "Dairy",
+    [180, 24, 5, 7, 0],
+    [
+      ["cube", 15],
+      ["slice", 50]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Cheese slice",
+    "processed amul",
+    "Dairy",
+    [310, 20, 2, 24.5, 0],
+    [
+      ["slice", 20],
+      ["cube", 25]
+    ],
+    "p",
+    0
+  ],
+  ["Buttermilk, salted", "chaas mattha", "Dairy", [25, 1.2, 2.2, 1.2, 0], [["glass", 250]], "h", 0],
+  ["Lassi, sweet", "curd", "Dairy", [85, 2.5, 13, 2.6, 0], [["glass", 250]], "h", 0],
+  ["Raita, boondi", "curd", "Dairy", [95, 3.6, 8, 5.4, 0.5], [["katori", 120]], "h", 0],
+  ["Raita, cucumber", "kheera curd", "Dairy", [48, 2.6, 4.3, 2.2, 0.3], [["katori", 120]], "h", 0],
+  [
+    "Ghee",
+    "clarified butter",
+    "Fats & spreads",
+    [900, 0, 0, 100, 0],
+    [
+      ["teaspoon", 5],
+      ["tablespoon", 14]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Butter",
+    "makhan",
+    "Fats & spreads",
+    [717, 0.9, 0.1, 81, 0],
+    [
+      ["teaspoon", 5],
+      ["tablespoon", 14]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Cooking oil",
+    "sunflower mustard olive groundnut",
+    "Fats & spreads",
+    [884, 0, 0, 100, 0],
+    [
+      ["teaspoon", 4.5],
+      ["tablespoon", 13.5]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Peanut butter",
+    "spread",
+    "Fats & spreads",
+    [588, 25, 20, 50, 6],
+    [
+      ["teaspoon", 5],
+      ["tablespoon", 16]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Jam",
+    "fruit preserve",
+    "Fats & spreads",
+    [278, 0.4, 69, 0.1, 1.1],
+    [
+      ["teaspoon", 7],
+      ["tablespoon", 20]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Honey",
+    "shahad",
+    "Fats & spreads",
+    [304, 0.3, 82.4, 0, 0.2],
+    [
+      ["teaspoon", 7],
+      ["tablespoon", 21]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Sugar",
+    "cheeni",
+    "Fats & spreads",
+    [387, 0, 100, 0, 0],
+    [
+      ["teaspoon", 4],
+      ["tablespoon", 12.5]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Jaggery",
+    "gur",
+    "Fats & spreads",
+    [383, 0.4, 95, 0.1, 0],
+    [
+      ["teaspoon", 5],
+      ["small piece", 10]
+    ],
+    "h",
+    0
+  ],
+  ["Mayonnaise", "spread", "Fats & spreads", [680, 1, 0.6, 75, 0], [["tablespoon", 14]], "p", 0],
+  ["Tomato ketchup", "sauce", "Fats & spreads", [101, 1, 27.4, 0.1, 0.3], [["tablespoon", 17]], "p", 0],
+  [
+    "Pickle",
+    "achar mango",
+    "Fats & spreads",
+    [180, 1.5, 7, 16.5, 3],
+    [
+      ["teaspoon", 7],
+      ["tablespoon", 15]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Almonds",
+    "badam",
+    "Nuts & seeds",
+    [579, 21.2, 21.6, 49.9, 12.5],
+    [
+      ["almond", 1.2],
+      ["handful", 28]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Cashews",
+    "kaju",
+    "Nuts & seeds",
+    [553, 18.2, 30.2, 43.9, 3.3],
+    [
+      ["cashew", 1.6],
+      ["handful", 28]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Walnuts",
+    "akhrot",
+    "Nuts & seeds",
+    [654, 15.2, 13.7, 65.2, 6.7],
+    [
+      ["half", 2],
+      ["handful", 28]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Pistachios",
+    "pista",
+    "Nuts & seeds",
+    [560, 20.2, 27.2, 45.3, 10.6],
+    [
+      ["pistachio", 0.7],
+      ["handful", 28]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Peanuts, roasted",
+    "moongfali groundnut",
+    "Nuts & seeds",
+    [585, 23.7, 21.5, 49.7, 8],
+    [
+      ["handful", 28],
+      ["tablespoon", 9]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Chia seeds",
+    "sabja",
+    "Nuts & seeds",
+    [486, 16.5, 42.1, 30.7, 34.4],
+    [
+      ["teaspoon", 4],
+      ["tablespoon", 12]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Flax seeds",
+    "alsi",
+    "Nuts & seeds",
+    [534, 18.3, 28.9, 42.2, 27.3],
+    [
+      ["teaspoon", 3.5],
+      ["tablespoon", 10]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Pumpkin seeds",
+    "kaddu",
+    "Nuts & seeds",
+    [559, 30.2, 10.7, 49, 6],
+    [
+      ["tablespoon", 9],
+      ["handful", 28]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Sunflower seeds",
+    "surajmukhi",
+    "Nuts & seeds",
+    [584, 20.8, 20, 51.5, 8.6],
+    [
+      ["tablespoon", 9],
+      ["handful", 28]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Coconut, fresh",
+    "nariyal",
+    "Nuts & seeds",
+    [354, 3.3, 15.2, 33.5, 9],
+    [
+      ["piece", 45],
+      ["tablespoon, grated", 5]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Tea with milk and sugar",
+    "chai masala",
+    "Drinks",
+    [42, 1, 6.6, 1.2, 0],
+    [
+      ["cup", 150],
+      ["large mug", 250]
+    ],
+    "h",
+    0
+  ],
+  [
+    "Tea with milk, no sugar",
+    "chai",
+    "Drinks",
+    [21, 1.1, 1.6, 1.1, 0],
+    [
+      ["cup", 150],
+      ["large mug", 250]
+    ],
+    "h",
+    0
+  ],
+  ["Green tea", "black tea", "Drinks", [1, 0, 0.2, 0, 0], [["cup", 200]], "h", 0],
+  [
+    "Coffee with milk and sugar",
+    "filter",
+    "Drinks",
+    [48, 1.3, 7.2, 1.5, 0],
+    [
+      ["cup", 150],
+      ["large mug", 250]
+    ],
+    "h",
+    0
+  ],
+  ["Coffee, black", "americano", "Drinks", [2, 0.1, 0, 0, 0], [["cup", 200]], "h", 0],
+  [
+    "Coconut water",
+    "nariyal pani",
+    "Drinks",
+    [19, 0.7, 3.7, 0.2, 1.1],
+    [
+      ["glass", 240],
+      ["whole coconut", 300]
+    ],
+    "h",
+    0
+  ],
+  ["Nimbu pani, sweet", "lemonade shikanji", "Drinks", [32, 0.1, 8, 0, 0.1], [["glass", 250]], "h", 0],
+  ["Orange juice, fresh", "santra", "Drinks", [45, 0.7, 10.4, 0.2, 0.2], [["glass", 248]], "h", 0],
+  ["Sugarcane juice", "ganna", "Drinks", [60, 0.2, 15, 0.1, 0.3], [["glass", 250]], "o", 0],
+  [
+    "Soft drink, cola",
+    "coke pepsi",
+    "Drinks",
+    [42, 0, 10.6, 0, 0],
+    [
+      ["can", 330],
+      ["glass", 250],
+      ["bottle", 600]
+    ],
+    "p",
+    0
+  ],
+  ["Banana shake", "milkshake kela", "Drinks", [90, 2.7, 14.5, 2.3, 0.7], [["glass", 250]], "h", 0],
+  ["Mango shake", "milkshake aam", "Drinks", [85, 2.3, 13.8, 2.3, 0.5], [["glass", 250]], "h", 0],
+  [
+    "Beer",
+    "alcohol",
+    "Drinks",
+    [43, 0.5, 3.6, 0, 0],
+    [
+      ["330 ml bottle", 330],
+      ["650 ml bottle", 650]
+    ],
+    "p",
+    0
+  ],
+  ["Wine", "alcohol red white", "Drinks", [83, 0.1, 2.6, 0, 0], [["glass", 150]], "p", 0],
+  [
+    "Whisky / rum / vodka",
+    "alcohol spirits",
+    "Drinks",
+    [231, 0, 0, 0, 0],
+    [
+      ["30 ml peg", 28],
+      ["60 ml peg", 57]
+    ],
+    "p",
+    0
+  ],
+  ["Whey protein powder", "supplement shake", "Drinks", [390, 78, 8, 5, 1], [["scoop", 32]], "p", 0],
+  ["Gulab jamun", "sweet mithai", "Sweets", [320, 5.5, 48, 12, 0.5], [["piece", 45]], "o", 0],
+  ["Rasgulla", "sweet mithai", "Sweets", [186, 4.5, 40, 1.2, 0], [["piece", 50]], "o", 0],
+  ["Jalebi", "sweet mithai", "Sweets", [390, 3.5, 64, 13.5, 0.8], [["piece", 40]], "o", 0],
+  ["Besan ladoo", "sweet mithai", "Sweets", [500, 9.5, 51, 29, 5], [["ladoo", 35]], "h", 0],
+  ["Kaju katli", "barfi sweet mithai", "Sweets", [450, 9.5, 54, 22.5, 1.8], [["piece", 15]], "o", 0],
+  ["Barfi, milk", "burfi sweet mithai", "Sweets", [400, 10, 52, 17.5, 0.2], [["piece", 30]], "o", 0],
+  ["Gajar halwa", "carrot", "Sweets", [200, 3.8, 26, 9.5, 2], [["katori", 120]], "h", 0],
+  ["Suji halwa", "sooji semolina", "Sweets", [300, 3.5, 41, 13.8, 1.2], [["katori", 100]], "h", 0],
+  ["Rice kheer", "payasam", "Sweets", [130, 3.4, 20.5, 3.8, 0.2], [["katori", 150]], "h", 0],
+  [
+    "Ice cream, vanilla",
+    "dessert",
+    "Sweets",
+    [207, 3.5, 23.6, 11, 0.7],
+    [
+      ["scoop", 66],
+      ["cup", 100]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Dark chocolate",
+    "70%",
+    "Sweets",
+    [598, 7.8, 45.9, 42.6, 10.9],
+    [
+      ["square", 10],
+      ["small bar", 40]
+    ],
+    "p",
+    0
+  ],
+  [
+    "Milk chocolate",
+    "dairy milk",
+    "Sweets",
+    [535, 7.7, 59.4, 29.7, 3.4],
+    [
+      ["square", 7],
+      ["small bar", 40]
+    ],
+    "p",
+    0
+  ],
+  ["Cake, plain sponge", "pastry", "Sweets", [350, 5.5, 52, 13.5, 0.8], [["slice", 60]], "o", 0],
+  ["Amaranth seed, black (raw)", "", "Raw grains & flours", [356, 14.6, 60, 5.7, 7], [["cup", 160]], "h", 1],
+  ["Amaranth seed, pale brown (raw)", "", "Raw grains & flours", [356, 13.3, 61.5, 5.6, 7.5], [["cup", 160]], "h", 1],
+  ["Bajra (raw)", "", "Raw grains & flours", [348, 11, 61.8, 5.4, 11.5], [["cup", 160]], "h", 1],
+  ["Barley (raw)", "", "Raw grains & flours", [316, 10.9, 61.3, 1.3, 15.6], [["cup", 160]], "h", 1],
+  ["Jowar (raw)", "", "Raw grains & flours", [334, 10, 67.7, 1.7, 10.2], [["cup", 160]], "h", 1],
+  ["Maize, dry (raw)", "", "Raw grains & flours", [334, 8.8, 64.8, 3.8, 12.2], [["cup", 160]], "h", 1],
+  ["Maize, tender, local (raw)", "", "Raw grains & flours", [120, 3.6, 22.7, 1.4, 3.7], [["cup", 160]], "h", 1],
+  ["Maize, tender, sweet (raw)", "", "Raw grains & flours", [97, 4.2, 16.4, 1.4, 3.3], [["cup", 160]], "h", 1],
+  ["Quinoa (raw)", "", "Raw grains & flours", [328, 13.1, 53.6, 5.5, 14.7], [["cup", 160]], "h", 1],
+  ["Ragi (raw)", "", "Raw grains & flours", [321, 7.2, 66.8, 1.9, 11.2], [["cup", 160]], "h", 1],
+  ["Rice flakes (raw)", "", "Raw grains & flours", [354, 7.4, 76.8, 1.1, 3.5], [["cup", 160]], "h", 1],
+  ["Rice puffed (raw)", "", "Raw grains & flours", [362, 7.5, 77.7, 1.6, 2.6], [["cup", 160]], "h", 1],
+  ["Rice, raw, brown (raw)", "", "Raw grains & flours", [354, 9.2, 74.8, 1.2, 4.4], [["cup", 160]], "h", 1],
+  ["Rice, parboiled, milled (raw)", "", "Raw grains & flours", [352, 7.8, 77.2, 0.6, 3.7], [["cup", 160]], "h", 1],
+  ["Rice, raw, milled (raw)", "", "Raw grains & flours", [356, 7.9, 78.2, 0.5, 2.8], [["cup", 160]], "h", 1],
+  ["Samai (raw)", "", "Raw grains & flours", [346, 10.1, 65.5, 3.9, 7.7], [["cup", 160]], "h", 1],
+  ["Varagu (raw)", "", "Raw grains & flours", [332, 8.9, 66.2, 2.5, 6.4], [["cup", 160]], "h", 1],
+  ["Wheat flour, refined (raw)", "", "Raw grains & flours", [352, 10.4, 74.3, 0.8, 2.8], [["cup", 160]], "h", 1],
+  ["Wheat flour, atta (raw)", "", "Raw grains & flours", [320, 10.6, 64.2, 1.5, 11.4], [["cup", 160]], "h", 1],
+  ["Wheat, whole (raw)", "", "Raw grains & flours", [322, 10.6, 64.7, 1.5, 11.2], [["cup", 160]], "h", 1],
+  ["Wheat, bulgur (raw)", "", "Raw grains & flours", [342, 10.8, 69.1, 1.4, 8.8], [["cup", 160]], "h", 1],
+  ["Wheat, semolina (raw)", "", "Raw grains & flours", [334, 11.4, 68.4, 0.7, 9.7], [["cup", 160]], "h", 1],
+  ["Wheat, vermicelli (raw)", "", "Raw grains & flours", [333, 9.7, 70.4, 0.5, 9.3], [["cup", 160]], "h", 1],
+  ["Wheat, vermicelli, roasted (raw)", "", "Raw grains & flours", [340, 10.4, 71.4, 0.5, 9.6], [["cup", 160]], "h", 1],
+  ["Bengal gram, dal (raw)", "", "Raw dals & legumes", [329, 21.6, 46.7, 5.3, 15.2], [["cup", 190]], "h", 1],
+  ["Bengal gram, whole (raw)", "", "Raw dals & legumes", [287, 18.8, 39.6, 5.1, 25.2], [["cup", 190]], "h", 1],
+  ["Black gram, dal (raw)", "", "Raw dals & legumes", [324, 23.1, 51, 1.7, 11.9], [["cup", 190]], "h", 1],
+  ["Black gram, whole (raw)", "", "Raw dals & legumes", [291, 22, 44, 1.6, 20.4], [["cup", 190]], "h", 1],
+  ["Cowpea, brown (raw)", "", "Raw dals & legumes", [320, 20.4, 54.6, 1.1, 11.5], [["cup", 190]], "h", 1],
+  ["Cowpea, white (raw)", "", "Raw dals & legumes", [320, 21.2, 53.8, 1.1, 11.7], [["cup", 190]], "h", 1],
+  ["Field bean, black (raw)", "", "Raw dals & legumes", [276, 19.9, 43.5, 0.9, 23.4], [["cup", 190]], "h", 1],
+  ["Field bean, brown (raw)", "", "Raw dals & legumes", [283, 19.9, 45.2, 1, 22.4], [["cup", 190]], "h", 1],
+  ["Field bean, white (raw)", "", "Raw dals & legumes", [280, 19.8, 44.5, 0.9, 23], [["cup", 190]], "h", 1],
+  ["Green gram, dal (raw)", "", "Raw dals & legumes", [326, 23.9, 52.6, 1.4, 9.4], [["cup", 190]], "h", 1],
+  ["Green gram, whole (raw)", "", "Raw dals & legumes", [294, 22.5, 46.1, 1.1, 17], [["cup", 190]], "h", 1],
+  ["Horse gram, whole (raw)", "", "Raw dals & legumes", [330, 21.7, 57.2, 0.6, 7.9], [["cup", 190]], "h", 1],
+  ["Lentil dal (raw)", "", "Raw dals & legumes", [322, 24.4, 52.5, 0.8, 10.4], [["cup", 190]], "h", 1],
+  ["Lentil whole, brown (raw)", "", "Raw dals & legumes", [299, 22.5, 48.5, 0.6, 16.8], [["cup", 190]], "h", 1],
+  ["Lentil whole, yellowish (raw)", "", "Raw dals & legumes", [298, 22.9, 47.9, 0.6, 16.7], [["cup", 190]], "h", 1],
+  ["Moth bean (raw)", "", "Raw dals & legumes", [309, 19.8, 52.1, 1.8, 15.1], [["cup", 190]], "h", 1],
+  ["Peas, dry (raw)", "", "Raw dals & legumes", [303, 20.4, 48.9, 1.9, 17], [["cup", 190]], "h", 1],
+  ["Rajmah, black (raw)", "", "Raw dals & legumes", [298, 19, 49.6, 1.6, 17.7], [["cup", 190]], "h", 1],
+  ["Rajmah, brown (raw)", "", "Raw dals & legumes", [298, 19.5, 48.8, 1.7, 16.9], [["cup", 190]], "h", 1],
+  ["Rajmah, red (raw)", "", "Raw dals & legumes", [299, 19.9, 48.6, 1.8, 16.6], [["cup", 190]], "h", 1],
+  ["Red gram, dal (raw)", "", "Raw dals & legumes", [331, 21.7, 55.2, 1.6, 9.1], [["cup", 190]], "h", 1],
+  ["Red gram, whole (raw)", "", "Raw dals & legumes", [274, 20.5, 42.5, 1.4, 22.8], [["cup", 190]], "h", 1],
+  ["Ricebean (raw)", "", "Raw dals & legumes", [302, 20, 51.3, 0.7, 13.4], [["cup", 190]], "h", 1],
+  ["Soya bean, brown (raw)", "", "Raw dals & legumes", [381, 35.6, 12.8, 19.8, 21.6], [["cup", 190]], "h", 1],
+  ["Soya bean, white (raw)", "", "Raw dals & legumes", [377, 37.8, 10.2, 19.4, 22.6], [["cup", 190]], "h", 1],
+  ["Agathi leaves (raw)", "", "Raw vegetables", [71, 8, 5.2, 1.4, 8.6], [], "h", 1],
+  ["Amaranth leaves, green (raw)", "", "Raw vegetables", [31, 3.3, 2.3, 0.7, 4.4], [], "h", 1],
+  ["Amaranth leaves, red mix (raw)", "", "Raw vegetables", [33, 3.9, 2.4, 0.6, 4.9], [], "h", 1],
+  ["Amaranth leaves, red and green mix (raw)", "", "Raw vegetables", [32, 3.1, 2.9, 0.5, 4.6], [], "h", 1],
+  ["Basella leaves (raw)", "", "Raw vegetables", [20, 1.6, 2, 0.5, 2.2], [], "h", 1],
+  ["Bathua leaves (raw)", "", "Raw vegetables", [28, 2.5, 2.6, 0.4, 4], [], "h", 1],
+  ["Beet greens (raw)", "", "Raw vegetables", [35, 2.4, 3.9, 0.8, 3.6], [], "h", 1],
+  ["Brussels sprouts (raw)", "", "Raw vegetables", [44, 4.3, 5.1, 0.5, 4.3], [], "h", 1],
+  ["Cabbage, Chinese (raw)", "", "Raw vegetables", [18, 1.6, 2.4, 0.1, 2], [], "h", 1],
+  ["Cabbage, collard greens (raw)", "", "Raw vegetables", [30, 3.6, 2.8, 0.3, 3], [], "h", 1],
+  ["Cabbage, green (raw)", "", "Raw vegetables", [22, 1.4, 3.2, 0.1, 2.8], [], "h", 1],
+  ["Cabbage, violet (raw)", "", "Raw vegetables", [23, 1.4, 3.5, 0.2, 2.2], [], "h", 1],
+  ["Cauliflower leaves (raw)", "", "Raw vegetables", [35, 3.9, 3.4, 0.4, 3.4], [], "h", 1],
+  ["Colocasia leaves, green (raw)", "", "Raw vegetables", [43, 3.4, 3.7, 1.4, 5.6], [], "h", 1],
+  ["Drumstick leaves (raw)", "", "Raw vegetables", [67, 6.4, 5.6, 1.6, 8.2], [], "h", 1],
+  ["Fenugreek leaves (raw)", "", "Raw vegetables", [34, 3.7, 2.2, 0.8, 4.9], [], "h", 1],
+  ["Garden cress (raw)", "", "Raw vegetables", [50, 5.6, 4.5, 0.8, 2.6], [], "h", 1],
+  ["Gogu leaves, green (raw)", "", "Raw vegetables", [36, 1.9, 4.1, 1.1, 4.6], [], "h", 1],
+  ["Gogu leaves, red (raw)", "", "Raw vegetables", [37, 1.9, 4.2, 1.1, 3.9], [], "h", 1],
+  ["Knol-Khol, leaves (raw)", "", "Raw vegetables", [43, 3.1, 6.2, 0.3, 2.8], [], "h", 1],
+  ["Lettuce (raw)", "", "Raw vegetables", [22, 1.5, 3, 0.3, 1.8], [], "h", 1],
+  ["Mustard leaves (raw)", "", "Raw vegetables", [30, 3.5, 2.4, 0.5, 3.9], [], "h", 1],
+  ["Pak Choi leaves (raw)", "", "Raw vegetables", [16, 1.4, 1.8, 0.2, 1.9], [], "h", 1],
+  ["Parsley (raw)", "", "Raw vegetables", [73, 5.5, 9.4, 1.1, 3.9], [], "h", 1],
+  ["Ponnaganni (raw)", "", "Raw vegetables", [51, 5.3, 5.2, 0.7, 6.7], [], "h", 1],
+  ["Pumpkin leaves (raw)", "", "Raw vegetables", [44, 4.2, 4.8, 0.7, 2.2], [], "h", 1],
+  ["Radish leaves (raw)", "", "Raw vegetables", [26, 2.2, 2.8, 0.5, 1.8], [], "h", 1],
+  ["Rumex leaves (raw)", "", "Raw vegetables", [20, 1.6, 2.3, 0.3, 1.3], [], "h", 1],
+  ["Spinach (raw)", "", "Raw vegetables", [24, 2.1, 2, 0.6, 2.4], [], "h", 1],
+  ["Ash gourd (raw)", "", "Raw vegetables", [17, 0.8, 2.8, 0.1, 3.4], [], "h", 1],
+  ["Bamboo shoot (raw)", "", "Raw vegetables", [16, 1.3, 1.7, 0.3, 1.6], [], "h", 1],
+  ["Bean scarlet (raw)", "", "Raw vegetables", [43, 2.9, 5.2, 1, 4.5], [], "h", 1],
+  ["Bitter gourd, jagged, teeth ridges, elongate (raw)", "", "Raw vegetables", [21, 1.4, 2.8, 0.2, 3.8], [], "h", 1],
+  ["Bitter gourd, jagged, teeth ridges, short (raw)", "", "Raw vegetables", [19, 1.3, 2.5, 0.2, 3.5], [], "h", 1],
+  ["Bitter gourd, jagged, smooth ridges, elongate (raw)", "", "Raw vegetables", [19, 1.6, 2.3, 0.3, 3.7], [], "h", 1],
+  ["Bottle gourd, elongate, pale green (raw)", "", "Raw vegetables", [11, 0.5, 1.7, 0.1, 2.1], [], "h", 1],
+  ["Bottle gourd, round, pale green (raw)", "", "Raw vegetables", [14, 0.4, 2.5, 0.1, 2.1], [], "h", 1],
+  ["Bottle gourd, elongate, dark green (raw)", "", "Raw vegetables", [13, 0.5, 2.2, 0.1, 2.1], [], "h", 1],
+  ["Brinjal (raw)", "", "Raw vegetables", [25, 1.5, 3.5, 0.3, 4], [], "h", 1],
+  ["Broad beans (raw)", "", "Raw vegetables", [42, 3.9, 2.1, 0.1, 8.6], [], "h", 1],
+  ["Capsicum, green (raw)", "", "Raw vegetables", [16, 1.1, 1.8, 0.3, 2.1], [], "h", 1],
+  ["Capsicum, red (raw)", "", "Raw vegetables", [20, 1.5, 2.1, 0.5, 2.2], [], "h", 1],
+  ["Capsicum, yellow (raw)", "", "Raw vegetables", [19, 1.4, 1.9, 0.4, 2.2], [], "h", 1],
+  ["Cauliflower (raw)", "", "Raw vegetables", [23, 2.1, 2, 0.4, 3.7], [], "h", 1],
+  ["Celery stalk (raw)", "", "Raw vegetables", [16, 1, 2.3, 0.2, 2.1], [], "h", 1],
+  ["Cho-cho-marrow (raw)", "", "Raw vegetables", [19, 0.7, 3.5, 0.1, 1.6], [], "h", 1],
+  ["Cluster beans (raw)", "", "Raw vegetables", [40, 3.5, 4.9, 0.4, 4.8], [], "h", 1],
+  ["Colocasia, stem, black (raw)", "", "Raw vegetables", [24, 0.8, 3.8, 0.3, 3], [], "h", 1],
+  ["Colocasia, stem, green (raw)", "", "Raw vegetables", [19, 0.9, 2.9, 0.2, 2.3], [], "h", 1],
+  ["Corn, Baby (raw)", "", "Raw vegetables", [73, 2.7, 11.7, 1.3, 6.1], [], "h", 1],
+  ["Cucumber, green, elongate (raw)", "", "Raw vegetables", [20, 0.7, 3.5, 0.2, 2.1], [], "h", 1],
+  ["Cucumber, green, short (raw)", "", "Raw vegetables", [17, 0.8, 2.8, 0.2, 2.1], [], "h", 1],
+  ["Cucumber, orange, round (raw)", "", "Raw vegetables", [20, 1, 3, 0.2, 2.5], [], "h", 1],
+  ["Drumstick (raw)", "", "Raw vegetables", [29, 2.6, 3.8, 0.1, 6.8], [], "h", 1],
+  ["Field beans, tender, broad (raw)", "", "Raw vegetables", [31, 3.1, 2.8, 0.6, 5.6], [], "h", 1],
+  ["Field beans, tender, lean (raw)", "", "Raw vegetables", [33, 3.7, 2.9, 0.6, 6.2], [], "h", 1],
+  ["French beans, country (raw)", "", "Raw vegetables", [24, 2.5, 2.7, 0.3, 4.4], [], "h", 1],
+  ["French beans, hybrid (raw)", "", "Raw vegetables", [22, 2.1, 2.6, 0.2, 4.2], [], "h", 1],
+  ["Jack fruit, raw (raw)", "", "Raw vegetables", [40, 2, 3.5, 0.3, 7.7], [], "h", 1],
+  ["Jack fruit, seed, mature (raw)", "", "Raw vegetables", [92, 5.8, 11.8, 0.4, 8.6], [], "h", 1],
+  ["Knol - Khol (raw)", "", "Raw vegetables", [16, 1.6, 1.4, 0.3, 2.8], [], "h", 1],
+  ["Kovai, big (raw)", "", "Raw vegetables", [17, 1.4, 2, 0.2, 3], [], "h", 1],
+  ["Kovai, small (raw)", "", "Raw vegetables", [19, 1.2, 2.4, 0.2, 3.2], [], "h", 1],
+  ["Okra (bhindi) (raw)", "", "Raw vegetables", [27, 2.1, 3.6, 0.2, 4.1], [], "h", 1],
+  ["Mango, green, raw (raw)", "", "Raw vegetables", [49, 0.7, 10.6, 0.1, 3], [], "h", 1],
+  ["Onion, stalk (raw)", "", "Raw vegetables", [26, 2.1, 3, 0.3, 5.2], [], "h", 1],
+  ["Papaya, raw (raw)", "", "Raw vegetables", [24, 0.5, 4.4, 0.2, 2.3], [], "h", 1],
+  ["Pointed gourd (parwal) (raw)", "", "Raw vegetables", [24, 1.4, 3.5, 0.3, 2.6], [], "h", 1],
+  ["Peas, fresh (raw)", "", "Raw vegetables", [81, 7.2, 11.9, 0.1, 6.3], [], "h", 1],
+  ["Plantain, flower (raw)", "", "Raw vegetables", [21, 1.5, 2.1, 0.6, 5.2], [], "h", 1],
+  ["Plantain, green (raw)", "", "Raw vegetables", [80, 1.2, 17.6, 0.2, 3.6], [], "h", 1],
+  ["Plantain, stem (raw)", "", "Raw vegetables", [39, 0.3, 8.6, 0.2, 2.1], [], "h", 1],
+  ["Pumpkin, green, cylindrical (raw)", "", "Raw vegetables", [25, 0.9, 4.2, 0.2, 2.5], [], "h", 1],
+  ["Pumpkin, orange, round (raw)", "", "Raw vegetables", [23, 0.8, 4, 0.2, 2.6], [], "h", 1],
+  ["Red gram, tender, fresh (raw)", "", "Raw vegetables", [124, 8.1, 19.5, 0.9, 5.9], [], "h", 1],
+  ["Ridge gourd (raw)", "", "Raw vegetables", [13, 0.9, 1.7, 0.1, 1.8], [], "h", 1],
+  ["Ridge gourd, smooth skin (raw)", "", "Raw vegetables", [15, 1, 2.2, 0.1, 1.9], [], "h", 1],
+  ["Snake gourd, long, pale green (raw)", "", "Raw vegetables", [12, 1, 1.3, 0.2, 2.3], [], "h", 1],
+  ["Snake gourd, long, dark green (raw)", "", "Raw vegetables", [12, 0.9, 1.2, 0.2, 2.3], [], "h", 1],
+  ["Snake gourd, short (raw)", "", "Raw vegetables", [15, 0.5, 2.1, 0.3, 2.3], [], "h", 1],
+  ["Tinda (raw)", "", "Raw vegetables", [14, 1, 1.9, 0.2, 2], [], "h", 1],
+  ["Tomato, green (raw)", "", "Raw vegetables", [21, 1.1, 3.2, 0.3, 1.6], [], "h", 1],
+  ["Tomato, ripe, hybrid (raw)", "", "Raw vegetables", [19, 0.8, 3.2, 0.2, 1.6], [], "h", 1],
+  ["Tomato, ripe, local (raw)", "", "Raw vegetables", [20, 0.9, 2.7, 0.5, 1.8], [], "h", 1],
+  ["Zucchini, green (raw)", "", "Raw vegetables", [20, 1.1, 2.3, 0.5, 2.3], [], "h", 1],
+  ["Zucchini, yellow (raw)", "", "Raw vegetables", [19, 1.3, 2.2, 0.4, 1.8], [], "h", 1],
+  ["Apple, big", "", "Fruit", [62, 0.3, 13.1, 0.6, 2.6], [], "h", 1],
+  ["Apple, green", "", "Fruit", [51, 0.5, 10.7, 0.5, 2.5], [], "h", 1],
+  ["Apple, small", "", "Fruit", [64, 0.3, 13.9, 0.5, 2.1], [], "h", 1],
+  ["Apple, small, Kashmir", "", "Fruit", [64, 0.3, 14, 0.6, 2.1], [], "h", 1],
+  ["Apricot, dried", "", "Fruit", [316, 3.2, 72.6, 0.7, 3.3], [], "h", 1],
+  ["Apricot, processed", "", "Fruit", [56, 1.5, 10.9, 0.6, 0.6], [], "h", 1],
+  ["Avocado fruit", "", "Fruit", [144, 3, 1.8, 13.9, 6.7], [], "h", 1],
+  ["Bael fruit", "", "Fruit", [136, 2.6, 28.2, 0.6, 6.3], [], "h", 1],
+  ["Banana, ripe, montham", "", "Fruit", [111, 1.2, 24.9, 0.3, 2.2], [], "h", 1],
+  ["Banana, ripe, poovam", "", "Fruit", [106, 1.5, 23.4, 0.3, 2.3], [], "h", 1],
+  ["Banana, ripe, red", "", "Fruit", [112, 1.3, 25.2, 0.3, 2], [], "h", 1],
+  ["Banana, ripe, robusta", "", "Fruit", [105, 1.2, 23.6, 0.3, 1.9], [], "h", 1],
+  ["Black berry", "", "Fruit", [54, 0.9, 10.6, 0.6, 4.3], [], "h", 1],
+  ["Cherries, red", "", "Fruit", [60, 1.5, 11.9, 0.5, 2.1], [], "h", 1],
+  ["Currants, black", "", "Fruit", [54, 1.5, 9.9, 0.5, 4.1], [], "h", 1],
+  ["Dates, dry, pale brown", "", "Fruit", [320, 2.5, 74.9, 0.3, 8.9], [], "h", 1],
+  ["Dates, dry, dark brown", "", "Fruit", [311, 2.4, 72.7, 0.3, 9.1], [], "h", 1],
+  ["Dates, processed", "", "Fruit", [286, 1.2, 68, 0.4, 6.5], [], "h", 1],
+  ["Fig", "", "Fruit", [82, 2, 16.3, 0.4, 4.6], [], "h", 1],
+  ["Gooseberry (amla)", "", "Fruit", [36, 0.3, 4.4, 0.2, 7.8], [], "h", 1],
+  ["Grapes, seeded, round, black", "", "Fruit", [61, 0.8, 13.2, 0.3, 1.4], [], "h", 1],
+  ["Grapes, seeded, round, green", "", "Fruit", [56, 0.8, 12.2, 0.3, 1.2], [], "h", 1],
+  ["Grapes, seeded, round, red", "", "Fruit", [58, 0.9, 12.6, 0.3, 1.3], [], "h", 1],
+  ["Grapes, seedless, oval, black", "", "Fruit", [94, 1.4, 20.5, 0.5, 1.6], [], "h", 1],
+  ["Grapes, seedless, round, green", "", "Fruit", [54, 0.6, 11.8, 0.3, 1.3], [], "h", 1],
+  ["Grapes, seedless, round, black", "", "Fruit", [89, 1.2, 19.9, 0.3, 1.1], [], "h", 1],
+  ["Guava, white flesh", "", "Fruit", [46, 1.4, 5.1, 0.3, 8.6], [], "h", 1],
+  ["Guava, pink flesh", "", "Fruit", [47, 1.2, 9.1, 0.2, 7.4], [], "h", 1],
+  ["Jack fruit, ripe", "", "Fruit", [72, 2.7, 14, 0.1, 3.6], [], "h", 1],
+  ["Jambu fruit, ripe", "", "Fruit", [56, 0.8, 12.3, 0.2, 3.1], [], "h", 1],
+  ["Karonda fruit", "", "Fruit", [34, 1.1, 2.9, 1.7, 7.2], [], "h", 1],
+  ["Lemon, juice", "", "Fruit", [8, 0.4, 0, 0.8, 0], [], "h", 1],
+  ["Lime, sweet, pulp", "", "Fruit", [27, 0.8, 5.2, 0.2, 2.1], [], "h", 1],
+  ["Mango, ripe, banganapalli", "", "Fruit", [42, 0.5, 8.2, 0.6, 1.9], [], "h", 1],
+  ["Mango, ripe, gulabkhas", "", "Fruit", [50, 0.5, 10.3, 0.5, 1.7], [], "h", 1],
+  ["Mango, ripe, himsagar", "", "Fruit", [45, 0.5, 9, 0.5, 1.6], [], "h", 1],
+  ["Mango, ripe, kesar", "", "Fruit", [55, 0.5, 11.4, 0.6, 2], [], "h", 1],
+  ["Mango, ripe, neelam", "", "Fruit", [43, 0.7, 8.2, 0.6, 1.8], [], "h", 1],
+  ["Mango, ripe, paheri", "", "Fruit", [45, 0.7, 8.7, 0.6, 2], [], "h", 1],
+  ["Mango, ripe, totapari", "", "Fruit", [59, 0.4, 12.8, 0.5, 1.7], [], "h", 1],
+  ["Mangosteen", "", "Fruit", [52, 0.6, 11.4, 0.2, 1.9], [], "h", 1],
+  ["Manila tamarind", "", "Fruit", [82, 3.6, 13.5, 1.1, 4.4], [], "h", 1],
+  ["Musk melon, orange flesh", "", "Fruit", [23, 0.4, 4.2, 0.3, 1.5], [], "h", 1],
+  ["Musk melon, yellow flesh", "", "Fruit", [28, 0.5, 5.4, 0.3, 1.5], [], "h", 1],
+  ["Orange, pulp", "", "Fruit", [37, 0.7, 7.9, 0.1, 1.3], [], "h", 1],
+  ["Palm fruit", "", "Fruit", [24, 0.5, 4.9, 0.1, 2.4], [], "h", 1],
+  ["Papaya, ripe", "", "Fruit", [24, 0.4, 4.6, 0.2, 2.8], [], "h", 1],
+  ["Peach", "", "Fruit", [40, 0.9, 7.8, 0.4, 2.1], [], "h", 1],
+  ["Phalsa", "", "Fruit", [71, 1.7, 15.1, 0.1, 4.5], [], "h", 1],
+  ["Plum", "", "Fruit", [57, 0.6, 12.1, 0.4, 2.1], [], "h", 1],
+  ["Pomegranate, maroon seeds", "", "Fruit", [55, 1.3, 11.6, 0.1, 2.8], [], "h", 1],
+  ["Pummelo", "", "Fruit", [50, 0.7, 10.6, 0.4, 0.8], [], "h", 1],
+  ["Raisins, dried, black", "", "Fruit", [306, 2.6, 71.3, 0.3, 3.9], [], "h", 1],
+  ["Raisins, dried, golden", "", "Fruit", [297, 2.8, 68.8, 0.3, 4.6], [], "h", 1],
+  ["Rambutan", "", "Fruit", [73, 0.7, 16.8, 0.2, 1], [], "h", 1],
+  ["Sapota", "", "Fruit", [90, 0.9, 13.9, 1.3, 9.6], [], "h", 1],
+  ["Soursop", "", "Fruit", [62, 0.7, 11.9, 0.9, 5], [], "h", 1],
+  ["Star fruit", "", "Fruit", [26, 0.8, 4.5, 0.4, 2.8], [], "h", 1],
+  ["Strawberry", "", "Fruit", [25, 1, 3.4, 0.6, 2.5], [], "h", 1],
+  ["Tamarind, pulp", "", "Fruit", [288, 2.9, 67.3, 0.1, 5.3], [], "h", 1],
+  ["Water melon, dark green (sugar baby)", "", "Fruit", [20, 0.6, 3.9, 0.2, 0.7], [], "h", 1],
+  ["Water melon, pale green", "", "Fruit", [17, 0.6, 3, 0.2, 0.8], [], "h", 1],
+  ["Wood Apple", "", "Fruit", [78, 3.1, 7.5, 3.6, 5.2], [], "h", 1],
+  ["Zizyphus", "", "Fruit", [49, 1.3, 9.4, 0.3, 3.7], [], "h", 1],
+  ["Beet root (raw)", "", "Raw vegetables", [36, 1.9, 6.2, 0.1, 3.3], [], "h", 1],
+  ["Carrot, orange (raw)", "", "Raw vegetables", [33, 0.9, 5.5, 0.5, 4.2], [], "h", 1],
+  ["Carrot, red (raw)", "", "Raw vegetables", [38, 1, 6.7, 0.5, 4.5], [], "h", 1],
+  ["Colocasia (raw)", "", "Raw vegetables", [89, 3.3, 17.9, 0.2, 3.2], [], "h", 1],
+  ["Lotus root (raw)", "", "Raw vegetables", [79, 1.9, 14.7, 0.9, 4.7], [], "h", 1],
+  ["Potato, brown skin, big (raw)", "", "Raw vegetables", [70, 1.5, 14.9, 0.2, 1.7], [], "h", 1],
+  ["Potato, brown skin, small (raw)", "", "Raw vegetables", [61, 1.4, 12.9, 0.2, 1.7], [], "h", 1],
+  ["Potato, red skin (raw)", "", "Raw vegetables", [73, 1.8, 15.4, 0.2, 1.7], [], "h", 1],
+  ["Radish, elongate, red skin (raw)", "", "Raw vegetables", [32, 0.7, 6.7, 0.1, 2.5], [], "h", 1],
+  ["Radish, elongate, white skin (raw)", "", "Raw vegetables", [32, 0.8, 6.6, 0.1, 2.6], [], "h", 1],
+  ["Radish, round, red skin (raw)", "", "Raw vegetables", [31, 0.9, 6.1, 0.2, 2.3], [], "h", 1],
+  ["Radish, round, white skin (raw)", "", "Raw vegetables", [31, 0.8, 6.1, 0.1, 2.4], [], "h", 1],
+  ["Sweet potato, brown skin (raw)", "", "Raw vegetables", [109, 1.3, 24.2, 0.3, 4], [], "h", 1],
+  ["Sweet potato, pink skin (raw)", "", "Raw vegetables", [108, 1.3, 23.9, 0.3, 3.9], [], "h", 1],
+  ["Tapioca (raw)", "", "Raw vegetables", [80, 1, 17.8, 0.2, 4.6], [], "h", 1],
+  ["Water Chestnut (raw)", "", "Raw vegetables", [96, 0.9, 21.5, 0.4, 3], [], "h", 1],
+  ["Yam, elephant (raw)", "", "Raw vegetables", [84, 2.6, 17.5, 0.1, 4.2], [], "h", 1],
+  ["Yam, ordinary (raw)", "", "Raw vegetables", [83, 2.2, 17.6, 0.2, 4.1], [], "h", 1],
+  ["Yam, wild (raw)", "", "Raw vegetables", [103, 3.1, 20.9, 0.3, 4.6], [], "h", 1],
+  ["Chillies, green (raw)", "", "Raw vegetables", [42, 2.4, 5.9, 0.7, 4.8], [], "h", 1],
+  ["Coriander leaves (raw)", "", "Raw vegetables", [31, 3.5, 1.9, 0.7, 4.7], [], "h", 1],
+  ["Curry leaves (raw)", "", "Raw vegetables", [91, 7.4, 4.5, 1.1, 16.8], [], "h", 1],
+  ["Garlic, big clove (raw)", "", "Raw vegetables", [124, 6.9, 21.9, 0.2, 5.2], [], "h", 1],
+  ["Garlic, small clove (raw)", "", "Raw vegetables", [123, 6.8, 21.8, 0.1, 5.5], [], "h", 1],
+  ["Garlic, single clove, Kashmir (raw)", "", "Raw vegetables", [125, 6.1, 23.5, 0.2, 4], [], "h", 1],
+  ["Ginger, fresh (raw)", "", "Raw vegetables", [55, 2.2, 9, 0.8, 5.4], [], "h", 1],
+  ["Mango ginger (raw)", "", "Raw vegetables", [42, 1.4, 7, 0.7, 4.7], [], "h", 1],
+  ["Mint leaves (raw)", "", "Raw vegetables", [37, 4.7, 2.4, 0.7, 5.9], [], "h", 1],
+  ["Onion, big (raw)", "", "Raw vegetables", [48, 1.5, 9.6, 0.2, 2.5], [], "h", 1],
+  ["Onion, small (raw)", "", "Raw vegetables", [57, 1.8, 11.6, 0.2, 1.2], [], "h", 1],
+  ["Cardamom, green (raw)", "", "Raw vegetables", [255, 8.1, 47.8, 2.6, 23.1], [], "h", 1],
+  ["Cardamom, black (raw)", "", "Raw vegetables", [271, 6.7, 52.5, 2.8, 23.5], [], "h", 1],
+  ["Chillies, red (raw)", "", "Raw vegetables", [288, 12.7, 29.5, 6.4, 31.1], [], "h", 1],
+  ["Coriander seeds (raw)", "", "Raw vegetables", [341, 10.7, 13, 17.5, 44.8], [], "h", 1],
+  ["Cumin seeds (raw)", "", "Raw vegetables", [304, 13.9, 22.6, 16.6, 30.4], [], "h", 1],
+  ["Fenugreek seeds (raw)", "", "Raw vegetables", [290, 25.4, 10.6, 5.7, 47.5], [], "h", 1],
+  ["Omum (raw)", "", "Raw vegetables", [357, 15.9, 24.5, 21.1, 20.6], [], "h", 1],
+  ["Pepper, black (raw)", "", "Raw vegetables", [276, 10.1, 36.2, 2.7, 33.2], [], "h", 1],
+  ["Poppy seeds (raw)", "", "Raw vegetables", [423, 20.3, 12.4, 30.4, 26.7], [], "h", 1],
+  ["Turmeric powder (raw)", "", "Raw vegetables", [281, 7.7, 49.2, 5, 21.4], [], "h", 1],
+  ["Almond", "", "Nuts & seeds", [609, 18.4, 3, 58.5, 13.1], [], "h", 1],
+  ["Cashew nut", "", "Nuts & seeds", [583, 18.8, 25.5, 45.2, 3.9], [], "h", 1],
+  ["Coconut, kernal, dry", "", "Nuts & seeds", [624, 7.3, 8, 63.3, 15.9], [], "h", 1],
+  ["Coconut, kernel, fresh", "", "Nuts & seeds", [409, 3.8, 6.3, 41.4, 10.4], [], "h", 1],
+  ["Garden cress, seeds", "", "Nuts & seeds", [445, 23.4, 33.7, 23.7, 8.3], [], "h", 1],
+  ["Gingelly seeds, black", "", "Nuts & seeds", [508, 19.2, 10.3, 43.1, 17.2], [], "h", 1],
+  ["Gingelly seeds, brown", "", "Nuts & seeds", [516, 21.6, 9.8, 43.2, 17.2], [], "h", 1],
+  ["Gingelly seeds, white", "", "Nuts & seeds", [520, 21.7, 10.8, 43, 17], [], "h", 1],
+  ["Ground nut", "", "Nuts & seeds", [520, 23.6, 17.3, 39.6, 10.4], [], "h", 1],
+  ["Mustard seeds", "", "Nuts & seeds", [510, 19.5, 16.8, 40.2, 14.1], [], "h", 1],
+  ["Linseeds", "", "Nuts & seeds", [444, 18.6, 11, 35.7, 26.2], [], "h", 1],
+  ["Niger seeds, black", "", "Nuts & seeds", [512, 18.9, 23, 38.6, 10.9], [], "h", 1],
+  ["Niger seeds, gray", "", "Nuts & seeds", [509, 18.3, 20.6, 39.5, 11], [], "h", 1],
+  ["Pine seed", "", "Nuts & seeds", [594, 12.6, 26.8, 48.8, 3.8], [], "h", 1],
+  ["Pistachio nuts", "", "Nuts & seeds", [539, 23.4, 15.8, 42.5, 10.6], [], "h", 1],
+  ["Safflower seeds", "", "Nuts & seeds", [473, 17.7, 30.2, 30.9, 13.5], [], "h", 1],
+  ["Walnut", "", "Nuts & seeds", [671, 14.9, 10.1, 64.3, 5.4], [], "h", 1],
+  ["Button mushroom, fresh (raw)", "", "Raw vegetables", [27, 3.7, 2, 0.4, 3.1], [], "h", 1],
+  ["Chicken mushroom, fresh (raw)", "", "Raw vegetables", [21, 1.8, 2.8, 0.2, 2], [], "h", 1],
+  ["Shiitake mushroom, fresh (raw)", "", "Raw vegetables", [58, 3.2, 9, 0.8, 3], [], "h", 1],
+  ["Oyster mushroom, dried (raw)", "", "Raw vegetables", [312, 19, 33.1, 2.9, 39.1], [], "h", 1],
+  ["Milk, whole, Buffalo", "", "Dairy", [107, 3.7, 8.4, 6.6, 0], [], "h", 1],
+  ["Milk, whole, Cow", "", "Dairy", [73, 3.3, 4.9, 4.5, 0], [], "h", 1],
+  ["Khoa", "", "Dairy", [316, 16.3, 16.5, 20.6, 0], [], "h", 1],
+  ["Chicken, poultry, leg, skinless (raw)", "", "Raw meat & fish", [192, 19.4, 0, 12.6, 0], [], "h", 1],
+  ["Chicken, poultry, thigh, skinless (raw)", "", "Raw meat & fish", [200, 18.2, 0, 14.2, 0], [], "h", 1],
+  ["Chicken, poultry, breast, skinless (raw)", "", "Raw meat & fish", [168, 21.8, 0, 9, 0], [], "h", 1],
+  ["Chicken, poultry, wing, skinless (raw)", "", "Raw meat & fish", [193, 17.4, 0, 13.8, 0], [], "h", 1],
+  ["Poultry, chicken, liver (raw)", "", "Raw meat & fish", [124, 21.6, 0, 4.1, 0], [], "h", 1],
+  ["Country hen, leg, with skin (raw)", "", "Raw meat & fish", [173, 17, 0, 11.7, 0], [], "h", 1],
+  ["Country hen, thigh, with skin (raw)", "", "Raw meat & fish", [188, 18.3, 0, 12.8, 0], [], "h", 1],
+  ["Country hen, breast, with skin (raw)", "", "Raw meat & fish", [180, 22.1, 0, 10.2, 0], [], "h", 1],
+  ["Country hen, wing, with skin (raw)", "", "Raw meat & fish", [183, 18.6, 0, 12.1, 0], [], "h", 1],
+  ["Duck, meat, with skin (raw)", "", "Raw meat & fish", [131, 19.1, 0, 6, 0], [], "h", 1],
+  ["Guinea fowl, meat, with skin (raw)", "", "Raw meat & fish", [112, 20.5, 0, 3.2, 0], [], "h", 1],
+  ["Pigeon, meat, with skin (raw)", "", "Raw meat & fish", [126, 17.9, 0, 6, 0], [], "h", 1],
+  ["Quail, meat, skinless (raw)", "", "Raw meat & fish", [138, 20.9, 0, 6, 0], [], "h", 1],
+  ["Turkey, leg, with skin (raw)", "", "Raw meat & fish", [155, 20.3, 0, 8.2, 0], [], "h", 1],
+  ["Turkey, thigh, with skin (raw)", "", "Raw meat & fish", [139, 20.5, 0, 6.3, 0], [], "h", 1],
+  ["Turkey, breast, with skin (raw)", "", "Raw meat & fish", [160, 22, 0, 8, 0], [], "h", 1],
+  ["Turkey, wing, with skin (raw)", "", "Raw meat & fish", [184, 21.9, 0, 10.8, 0], [], "h", 1],
+  ["Goat, shoulder, meat (raw)", "", "Raw meat & fish", [188, 20.3, 0, 11.9, 0], [], "h", 1],
+  ["Goat, chops (raw)", "", "Raw meat & fish", [136, 20.4, 0, 6, 0], [], "h", 1],
+  ["Goat, legs (raw)", "", "Raw meat & fish", [160, 22.1, 0, 7.9, 0], [], "h", 1],
+  ["Goat, liver (raw)", "", "Raw meat & fish", [126, 20.3, 0, 4.9, 0], [], "h", 1],
+  ["Sheep, shoulder (raw)", "", "Raw meat & fish", [201, 18.2, 0, 14.3, 0], [], "h", 1],
+  ["Sheep, chops (raw)", "", "Raw meat & fish", [119, 18, 0, 5.2, 0], [], "h", 1],
+  ["Sheep, leg (raw)", "", "Raw meat & fish", [164, 21.4, 0, 8.7, 0], [], "h", 1],
+  ["Sheep, liver (raw)", "", "Raw meat & fish", [134, 22.3, 0, 4.9, 0], [], "h", 1],
+  ["Pork, shoulder (raw)", "", "Raw meat & fish", [237, 17.4, 0, 18.8, 0], [], "h", 1],
+  ["Pork, chops (raw)", "", "Raw meat & fish", [179, 19.4, 0, 11.3, 0], [], "h", 1],
+  ["Pork, ham (raw)", "", "Raw meat & fish", [240, 18.8, 0, 18.6, 0], [], "h", 1],
+  ["Pork, liver (raw)", "", "Raw meat & fish", [116, 19.9, 0, 3.9, 0], [], "h", 1],
+  ["Rabbit, shoulder (raw)", "", "Raw meat & fish", [152, 20, 0, 8, 0], [], "h", 1],
+  ["Rabbit, chops (raw)", "", "Raw meat & fish", [135, 22.6, 0, 4.9, 0], [], "h", 1],
+  ["Rabbit, leg (raw)", "", "Raw meat & fish", [140, 21.3, 0, 6, 0], [], "h", 1],
+  ["Anchovy (raw)", "", "Raw meat & fish", [88, 19.9, 0, 0.8, 0], [], "h", 1],
+  ["Betki (raw)", "", "Raw meat & fish", [68, 15.3, 0, 0.3, 0], [], "h", 1],
+  ["Bombay duck (raw)", "", "Raw meat & fish", [69, 13.5, 0, 1, 0], [], "h", 1],
+  ["Hilsa (raw)", "", "Raw meat & fish", [259, 21.8, 0, 18.5, 0], [], "h", 1],
+  ["Mackerel (raw)", "", "Raw meat & fish", [101, 21.5, 0, 1.5, 0], [], "h", 1],
+  ["Pomfret, black (raw)", "", "Raw meat & fish", [123, 18.9, 0, 4.8, 0], [], "h", 1],
+  ["Pomfret, white (raw)", "", "Raw meat & fish", [123, 19, 0, 5.1, 0], [], "h", 1],
+  ["Red snapper (raw)", "", "Raw meat & fish", [104, 22.8, 0, 1.3, 0], [], "h", 1],
+  ["Salmon (raw)", "", "Raw meat & fish", [172, 21, 0, 9.9, 0], [], "h", 1],
+  ["Sardine (raw)", "", "Raw meat & fish", [152, 17.9, 0, 9, 0], [], "h", 1],
+  ["Silan (raw)", "", "Raw meat & fish", [151, 22.7, 0, 6.7, 0], [], "h", 1],
+  ["Tilapia (raw)", "", "Raw meat & fish", [83, 18.5, 0, 1.1, 0], [], "h", 1],
+  ["Tuna (raw)", "", "Raw meat & fish", [112, 24.5, 0, 1.4, 0], [], "h", 1],
+  ["Vanjaram (raw)", "", "Raw meat & fish", [136, 22.3, 0, 5.2, 0], [], "h", 1],
+  ["Crab (raw)", "", "Raw meat & fish", [54, 10.2, 0, 1.4, 0], [], "h", 1],
+  ["Crab, sea (raw)", "", "Raw meat & fish", [68, 15.4, 0, 0.6, 0], [], "h", 1],
+  ["Lobster, brown (raw)", "", "Raw meat & fish", [70, 16, 0, 0.6, 0], [], "h", 1],
+  ["Lobster, king size (raw)", "", "Raw meat & fish", [90, 18.5, 0, 0.8, 0], [], "h", 1],
+  ["Mud crab (raw)", "", "Raw meat & fish", [45, 10, 0, 0.6, 0], [], "h", 1],
+  ["Oyster (raw)", "", "Raw meat & fish", [60, 9.5, 0, 2.4, 0], [], "h", 1],
+  ["Tiger prawns, brown (raw)", "", "Raw meat & fish", [65, 14.8, 0, 0.6, 0], [], "h", 1],
+  ["Tiger Prawns, orange (raw)", "", "Raw meat & fish", [65, 14.2, 0, 0.7, 0], [], "h", 1],
+  ["Clam, green shell (raw)", "", "Raw meat & fish", [58, 12.1, 0, 1, 0], [], "h", 1],
+  ["Clam, white shell, ribbed (raw)", "", "Raw meat & fish", [60, 11.8, 0, 1.3, 0], [], "h", 1],
+  ["Octopus (raw)", "", "Raw meat & fish", [80, 14.7, 0, 1.1, 0], [], "h", 1],
+  ["Squid, black (raw)", "", "Raw meat & fish", [80, 16.1, 0, 1.1, 0], [], "h", 1],
+  ["Squid, hard shell (raw)", "", "Raw meat & fish", [76, 16.8, 0, 0.9, 0], [], "h", 1],
+  ["Squid, red (raw)", "", "Raw meat & fish", [79, 16.2, 0, 1.4, 0], [], "h", 1],
+  ["Squid, white, small (raw)", "", "Raw meat & fish", [84, 17.4, 0, 1.1, 0], [], "h", 1],
+  ["Cat fish (raw)", "", "Raw meat & fish", [124, 15.9, 0, 6.2, 0], [], "h", 1],
+  ["Catla (raw)", "", "Raw meat & fish", [94, 17.9, 0, 2.1, 0], [], "h", 1],
+  ["Freshwater Eel (raw)", "", "Raw meat & fish", [108, 20.4, 0, 2.6, 0], [], "h", 1],
+  ["Gold fish (raw)", "", "Raw meat & fish", [95, 16.9, 0, 2.9, 0], [], "h", 1],
+  ["Pangas (raw)", "", "Raw meat & fish", [204, 17.1, 0, 16.8, 0], [], "h", 1],
+  ["Rohu (raw)", "", "Raw meat & fish", [102, 19.7, 0, 2.4, 0], [], "h", 1],
+  ["Prawns, big (raw)", "", "Raw meat & fish", [91, 19.2, 0, 0.5, 0], [], "h", 1],
+  ["Prawns, small (raw)", "", "Raw meat & fish", [71, 13.1, 0, 0.8, 0], [], "h", 1],
+  ["Tiger prawns (raw)", "", "Raw meat & fish", [68, 14.2, 0, 0.7, 0], [], "h", 1],
+  ["Hot tea", "Garam Chai", "Drinks", [16, 0.4, 2.6, 0.5, 0], [["tea cup", 211]], "h", 2],
+  ["Instant coffee", "", "Drinks", [23, 0.6, 3.7, 0.7, 0], [["tea cup", 450]], "h", 2],
+  ["Espreso coffee", "", "Drinks", [52, 1.7, 6.6, 2.1, 0], [["tea cup", 159]], "h", 2],
+  ["Iced tea", "", "Drinks", [10, 0, 2.7, 0, 0], [["tall glass", 320]], "h", 2],
+  ["Raw mango drink", "Aam panna", "Drinks", [36, 0.2, 9, 0, 0.6], [["tall glass", 268]], "h", 2],
+  ["Fruit Punch", "with fresh juices", "Drinks", [36, 0.1, 9.4, 0, 0.1], [], "h", 2],
+  ["Lemonade", "", "Breakfast & snacks", [21, 0, 5.5, 0, 0], [["glass", 349]], "h", 2],
+  [
+    "Cumin infused water",
+    "Jeere/Zeere ka pani",
+    "Breakfast & snacks",
+    [9, 0.2, 1.9, 0.1, 0.5],
+    [["glass", 339]],
+    "h",
+    2
+  ],
+  ["Coco pine cooler", "", "Drinks", [33, 0.6, 5.7, 1, 0.3], [["tall glass", 432]], "h", 2],
+  ["Summer cooler", "", "Drinks", [22, 0.4, 5.4, 0, 0.2], [["tall glass", 495]], "h", 2],
+  ["Hot cocoa", "", "Drinks", [90, 3.4, 9.2, 4.6, 0], [["cup", 191]], "h", 2],
+  ["Cold coffee with ice cream", "", "Sweets", [68, 1.6, 11.2, 2.1, 0], [["tall glass", 301]], "h", 2],
+  ["Banana milkshake", "Kele milkshake", "Drinks", [65, 1.8, 9.1, 2.4, 0.3], [["tall glass", 346]], "h", 2],
+  ["Mango milkshake", "Aam milkshake", "Drinks", [57, 1.7, 7.2, 2.3, 0.3], [["tall glass", 356]], "h", 2],
+  ["Pineapple milkshake", "Ananas milkshake", "Drinks", [56, 1.7, 7.6, 2.2, 0], [["tall glass", 365]], "h", 2],
+  ["Orange milkshake", "Narangi milkshake", "Drinks", [57, 1.9, 7.1, 2.5, 0], [["tall glass", 319]], "h", 2],
+  ["Egg nog", "", "Eggs & meat", [97, 4.8, 8.1, 5.1, 0], [["tall glass", 304]], "h", 2],
+  ["Sweet Lassi", "Meethi lassi", "Sweets", [36, 1.3, 6.5, 0.7, 0], [["tall glass", 442]], "h", 2],
+  ["Lassi", "salted", "Drinks", [19, 1.4, 1.9, 0.7, 0], [["tall glass", 423]], "h", 2],
+  ["Cheese and chilli sandwich", "", "Breakfast & snacks", [218, 6.8, 27.4, 9.8, 2.1], [["triangle", 56]], "h", 2],
+  ["Egg sandwich", "Ande ka sandwich", "Eggs & meat", [286, 8.7, 29.2, 15.8, 1.9], [["triangle", 51]], "h", 2],
+  [
+    "Cucumber sandwich",
+    "Kheere ka sandwich",
+    "Breakfast & snacks",
+    [189, 4.8, 25.8, 8, 2.4],
+    [["triangle", 61]],
+    "h",
+    2
+  ],
+  [
+    "Cheese and pineapple sandwich",
+    "Cheese aur ananas ka sandwich",
+    "Breakfast & snacks",
+    [258, 8.2, 29.1, 12.8, 2.3],
+    [["triangle", 56]],
+    "h",
+    2
+  ],
+  [
+    "Cheese and tomato sandwich",
+    "Cheese aur tamatar ke sandwich",
+    "Breakfast & snacks",
+    [243, 7.9, 26.9, 12.3, 2],
+    [["triangle", 58]],
+    "h",
+    2
+  ],
+  ["Chicken sandwich", "", "Eggs & meat", [253, 13.1, 25.4, 11.7, 1.6], [["triangle", 58]], "h", 2],
+  [
+    "Peanut and tomato sandwich",
+    "Moongfali aur tamatar ka sandwich",
+    "Dals & legumes",
+    [291, 9.5, 28.5, 16.1, 4],
+    [["triangle", 61]],
+    "h",
+    2
+  ],
+  ["Rainbow sandwich", "", "Breakfast & snacks", [273, 7.7, 34.3, 12.5, 2.1], [["triangle", 48]], "h", 2],
+  ["Club sandwich", "", "Breakfast & snacks", [235, 7.3, 18.5, 15.1, 1.8], [["triangle", 88]], "h", 2],
+  ["Vegetarian club sandwich", "", "Breakfast & snacks", [198, 5.5, 19.7, 11.3, 2.1], [["triangle", 83]], "h", 2],
+  [
+    "Carrot apple sandwich",
+    "Gajar aur seb ka sandwich",
+    "Breakfast & snacks",
+    [214, 5.3, 29, 9.1, 3.7],
+    [["triangle", 97]],
+    "h",
+    2
+  ],
+  ["Salami sandwich", "", "Breakfast & snacks", [256, 8.7, 21.5, 15.5, 2], [["triangle", 74]], "h", 2],
+  [
+    "Vegetable and mayonnaise sandwich",
+    "",
+    "Vegetable dishes",
+    [244, 4.5, 23.2, 15.4, 2.4],
+    [["triangle", 68]],
+    "h",
+    2
+  ],
+  [
+    "Egg and tomato sandwich",
+    "Ande aur tamatar ka sandwich",
+    "Eggs & meat",
+    [222, 7.7, 25.9, 10.5, 1.8],
+    [["triangle", 60]],
+    "h",
+    2
+  ],
+  ["Sweet open sandwich", "", "Sweets", [244, 5, 39.2, 8.2, 2.4], [["triangle", 59]], "h", 2],
+  ["Mushroom and cheese sandwich", "toasted", "Vegetable dishes", [227, 7.8, 21, 13, 2.3], [["triangle", 76]], "h", 2],
+  [
+    "Cheese and tomato sandwich (INDB recipe)",
+    "toasted) (Cheese aur tamatar ke sandwich (toasted)",
+    "Breakfast & snacks",
+    [225, 6.8, 21.4, 13, 1.8],
+    [["triangle", 76]],
+    "h",
+    2
+  ],
+  [
+    "Pea potato sandwich",
+    "toasted) (Matar aloo ka sandwich",
+    "Vegetable dishes",
+    [165, 4.6, 25.2, 5.4, 2.9],
+    [["toasted triangle", 89]],
+    "h",
+    2
+  ],
+  [
+    "Paneer pea sandwich",
+    "toasted) (Paneer matar ka sandwich",
+    "Vegetable dishes",
+    [250, 12.4, 24.1, 12, 2.1],
+    [["toasted triangle", 89]],
+    "h",
+    2
+  ],
+  [
+    "Chicken sandwich (INDB recipe)",
+    "toasted",
+    "Eggs & meat",
+    [167, 12.1, 18.8, 5.3, 1.6],
+    [["toasted triangle", 86]],
+    "h",
+    2
+  ],
+  [
+    "Pea keema sandwich",
+    "toasted) (Matar aur keema ka sandwich",
+    "Eggs & meat",
+    [172, 11.1, 20.3, 5.6, 2.5],
+    [["toasted triangle", 85]],
+    "h",
+    2
+  ],
+  ["Classic club sandwich", "", "Drinks", [201, 6.7, 18.5, 11.6, 1.6], [["triangle", 224]], "h", 2],
+  ["Cracked wheat porridge", "Meetha daliya", "Dals & legumes", [82, 2.6, 8.9, 4.1, 0.6], [["bowl", 403]], "h", 2],
+  ["Semolina porridge", "Suji/Rava daliya", "Dals & legumes", [101, 3.8, 12.4, 4.1, 0.7], [["bowl", 278]], "h", 2],
+  ["Oatmeal Porridge", "", "Breakfast & snacks", [73, 2.6, 8.8, 3.2, 0.4], [["bowl", 398]], "h", 2],
+  ["Cornflakes with milk", "", "Breakfast & snacks", [117, 3.6, 14.9, 5.1, 0.8], [["bowl", 278]], "h", 2],
+  ["Rice flakes", "Chiwda/Aval", "Rice & grains", [112, 3.6, 15.6, 4, 0.4], [["bowl", 278]], "h", 2],
+  ["Wheat flakes", "", "Breakfast & snacks", [112, 3.6, 15.6, 4, 0.4], [["bowl", 278]], "h", 2],
+  ["Murmura", "Puffed rice", "Rice & grains", [113, 3.6, 15.7, 4, 0.3], [["bowl", 278]], "h", 2],
+  ["Puffed wheat", "Murmure/Moori", "Breakfast & snacks", [113, 3.6, 15.7, 4, 0.3], [["bowl", 278]], "h", 2],
+  ["Fried Egg", "", "Eggs & meat", [224, 11.6, 0.3, 19.6, 0.3], [["egg", 58]], "h", 2],
+  ["Poached egg", "", "Eggs & meat", [124, 12, 0.4, 8.2, 0.3], [["egg", 56]], "h", 2],
+  ["Scrambled egg", "Ande ki bhurji", "Eggs & meat", [156, 10.3, 1.4, 12.2, 0.2], [["egg", 70]], "h", 2],
+  ["Baked egg", "", "Eggs & meat", [219, 11.9, 15.4, 12.7, 1], [["egg", 101]], "h", 2],
+  ["Stuffed egg omelette/omlet", "", "Eggs & meat", [204, 8.6, 2.3, 17.8, 0.8], [["omelette", 262]], "h", 2],
+  ["Pancake", "", "Sweets", [203, 5.7, 20.5, 10.8, 0.7], [["pancake", 42]], "h", 2],
+  ["Keema pancake", "", "Eggs & meat", [176, 9, 9.6, 11.2, 0.8], [["pancake", 110]], "h", 2],
+  ["Vegetable pancake", "", "Sweets", [125, 3.9, 12.2, 6.6, 2.5], [["pancake", 117]], "h", 2],
+  ["Jam and fruit pancake", "", "Sweets", [162, 3.8, 20.7, 7, 1.2], [["pancake", 66]], "h", 2],
+  ["Khoa and coconut pancake", "", "Sweets", [272, 7, 27.3, 15.3, 1.7], [["pancake", 71]], "h", 2],
+  ["Cream of green peas soup", "", "Vegetable dishes", [128, 7.1, 6.8, 14.8, 3], [["soup bowl", 409]], "h", 2],
+  ["Cream of spinach soup", "", "Vegetable dishes", [101, 5.2, 3.4, 13.3, 1.7], [["soup bowl", 463]], "h", 2],
+  ["Hot and sour soup", "", "Vegetable dishes", [32, 3.1, 1.8, 1.3, 0.6], [["soup bowl", 393]], "h", 2],
+  [
+    "Cold cucumber soup",
+    "Thanda kheere ka soup",
+    "Vegetable dishes",
+    [48, 3, 4.6, 2, 0.9],
+    [["soup bowl", 188]],
+    "h",
+    2
+  ],
+  ["Chapati/Roti", "", "Rotis & breads", [202, 5.9, 35.6, 3.6, 6.3], [["chapati", 36]], "h", 2],
+  ["Plain parantha/paratha", "", "Rotis & breads", [298, 5.1, 30.7, 16.9, 5.4], [["parantha", 56]], "h", 2],
+  [
+    "Potato parantha/paratha",
+    "Aloo ka parantha/paratha",
+    "Rotis & breads",
+    [205, 3.7, 23.9, 10.2, 4.2],
+    [["parantha", 93]],
+    "h",
+    2
+  ],
+  [
+    "Radish parantha/paratha",
+    "Mooli ka parantha/paratha",
+    "Rotis & breads",
+    [184, 3.3, 20.5, 9.5, 4.3],
+    [["parantha", 100]],
+    "h",
+    2
+  ],
+  [
+    "Cauliflower parantha/paratha",
+    "Phoolgobhi ka parantha/paratha",
+    "Rotis & breads",
+    [178, 3.7, 18.8, 9.5, 4.7],
+    [["parantha", 102]],
+    "h",
+    2
+  ],
+  ["Dal parantha/paratha", "", "Rotis & breads", [268, 6.8, 30, 13.1, 6.5], [["parantha", 77]], "h", 2],
+  ["Sprouted moong parantha/paratha", "", "Rotis & breads", [229, 4.3, 24.3, 12.4, 4.5], [["parantha", 77]], "h", 2],
+  [
+    "Pea parantha/paratha",
+    "Matar ka parantha/paratha",
+    "Rotis & breads",
+    [191, 5.6, 21.5, 8.8, 5.6],
+    [["parantha", 108]],
+    "h",
+    2
+  ],
+  ["Keema parantha/paratha", "", "Eggs & meat", [238, 9.4, 18.4, 13.9, 3.4], [["parantha", 100]], "h", 2],
+  ["Paneer parantha/paratha", "", "Rotis & breads", [263, 8, 24.3, 14.6, 4], [["parantha", 85]], "h", 2],
+  [
+    "Besan and spinach parantha/paratha",
+    "Besan aur palak ka parantha/paratha",
+    "Rotis & breads",
+    [216, 5.5, 21.4, 12.1, 4.4],
+    [["parantha", 82]],
+    "h",
+    2
+  ],
+  ["Tandoori parantha/paratha", "", "Rotis & breads", [295, 5.1, 30.7, 16.5, 5.4], [["parantha", 56]], "h", 2],
+  ["Boiled rice", "Uble chawal", "Rice & grains", [117, 2.6, 25.7, 0.2, 1.2], [["plate", 300]], "h", 2],
+  ["Plain pulao", "", "Rice & grains", [140, 2.3, 21.8, 4.6, 1.7], [["plate", 308]], "h", 2],
+  ["Mixed vegetable pulao", "", "Rice & grains", [113, 2.7, 17.5, 3.3, 2.7], [["plate", 438]], "h", 2],
+  ["Mushroom pulao", "", "Rice & grains", [124, 2.5, 19, 4, 1.9], [["plate", 358]], "h", 2],
+  ["Sprouted moong pulao", "", "Rice & grains", [113, 2.2, 17.5, 3.6, 1.8], [["plate", 408]], "h", 2],
+  ["Peanut pulao", "", "Rice & grains", [193, 5.3, 21.2, 9.5, 2.9], [["plate", 358]], "h", 2],
+  ["Navratan pulao", "", "Rice & grains", [262, 6.2, 37, 9.5, 3.8], [["plate", 183]], "h", 2],
+  [
+    "Green chickpeas pulao",
+    "Choliya pulao/Hare chane ka pulao",
+    "Rice & grains",
+    [173, 4.9, 27.6, 4.8, 3.2],
+    [["plate", 358]],
+    "h",
+    2
+  ],
+  ["Mutton biryani/biriyani", "", "Eggs & meat", [191, 7.4, 22.5, 7.7, 2.4], [["plate", 208]], "h", 2],
+  ["Vegetable biryani/biriyani", "", "Rice & grains", [175, 3.2, 18.6, 9.5, 3.3], [["plate", 302]], "h", 2],
+  [
+    "Lemon rice (INDB recipe)",
+    "Pulihora, Elumichai sadam, Chitranna",
+    "Rice & grains",
+    [176, 4.3, 21.6, 7.9, 2.5],
+    [["plate", 319]],
+    "h",
+    2
+  ],
+  ["Sweet rice", "Meethe chawal", "Sweets", [215, 2.1, 42.6, 4.6, 1.1], [["plate", 348]], "h", 2],
+  [
+    "Curd rice (INDB recipe)",
+    "Dahi bhaat/Dahi chawal/ Perugu annam/Daddojanam/Thayir saadam",
+    "Dairy",
+    [196, 5.8, 32.9, 4.3, 2.1],
+    [["plate", 216]],
+    "h",
+    2
+  ],
+  ["Spanish rice", "", "Rice & grains", [164, 4.2, 31.1, 2.2, 2.8], [["plate", 217]], "h", 2],
+  ["Chinese fried rice", "", "Rice & grains", [121, 4.1, 13.4, 5.4, 2.3], [["plate", 351]], "h", 2],
+  ["Macroni cheese pie", "", "Sweets", [171, 5.9, 21.1, 7.5, 0.4], [["casserole dish", 240]], "h", 2],
+  ["Vegetable chowmein", "", "Vegetable dishes", [130, 3.1, 15.4, 6.4, 1.9], [["plate", 300]], "h", 2],
+  ["Chicken chowmein", "", "Eggs & meat", [151, 6.3, 13.3, 8.2, 1.6], [["plate", 344]], "h", 2],
+  ["Cheese noodle ring", "", "Breakfast & snacks", [134, 6.2, 14, 6.1, 1.3], [["plate", 397]], "h", 2],
+  ["Penne platter", "", "Breakfast & snacks", [177, 5, 20.9, 8.7, 1.1], [["plate", 261]], "h", 2],
+  ["Pasta hot pot", "", "Breakfast & snacks", [125, 5.8, 11.6, 6.5, 0.8], [], "h", 2],
+  ["Chicken lasagne", "", "Eggs & meat", [187, 10.5, 13.9, 10.4, 0.1], [["plate", 514]], "h", 2],
+  ["Naan", "", "Rotis & breads", [286, 8.1, 51.8, 5, 1.9], [["naan", 53]], "h", 2],
+  ["Semolina dosa", "Suji/Rava dosa", "Breakfast & snacks", [227, 7.3, 32.8, 7.1, 4], [["dosa", 73]], "h", 2],
+  ["Paneer kaathi roll", "", "Vegetable dishes", [286, 6.9, 20.1, 19.6, 2.4], [["kaathi roll", 148]], "h", 2],
+  ["Makki ki roti", "", "Rotis & breads", [264, 3.5, 24.2, 16.8, 5.2], [["roti", 85]], "h", 2],
+  ["Washed moong dal", "Dhuli moong ki dal", "Dals & legumes", [50, 2.7, 5.9, 1.7, 1.2], [["bowl", 277]], "h", 2],
+  ["Washed urad dal", "Dhuli urad ki dal", "Dals & legumes", [61, 2.5, 5.8, 3, 1.5], [["bowl", 296]], "h", 2],
+  [
+    "Split bengal gram with bottle gourd",
+    "Channa dal with ghiya/lauki",
+    "Dals & legumes",
+    [73, 2.8, 7.1, 3.6, 2.7],
+    [["bowl", 279]],
+    "h",
+    2
+  ],
+  ["Dry washed urad", "", "Breakfast & snacks", [125, 6.8, 15.7, 3.5, 4.1], [["bowl", 143]], "h", 2],
+  ["Mixed dal", "", "Dals & legumes", [62, 2.5, 5.8, 3.1, 1.6], [["bowl", 298]], "h", 2],
+  ["Whole moong", "Moong ki dal", "Dals & legumes", [54, 2.2, 5.2, 2.6, 2], [["bowl", 342]], "h", 2],
+  ["Whole masoor", "Masoor ki dal", "Dals & legumes", [54, 2.3, 5.4, 2.5, 2], [["bowl", 342]], "h", 2],
+  ["Whole moth", "Moth ki dal", "Dals & legumes", [55, 2, 5.7, 2.6, 1.8], [["bowl", 342]], "h", 2],
+  ["Whole urad", "Urad ki dal", "Dals & legumes", [54, 2.2, 5, 2.6, 2.3], [["bowl", 339]], "h", 2],
+  ["Moti mahal dal", "Urad rajmah mix dal", "Dals & legumes", [103, 3.9, 8.7, 5.7, 3.4], [["bowl", 287]], "h", 2],
+  [
+    "Black channa curry/Bengal gram curry",
+    "Kale chane ki curry",
+    "Dals & legumes",
+    [141, 5.7, 14.1, 6.6, 8],
+    [["bowl", 120]],
+    "h",
+    2
+  ],
+  ["Chickpeas curry", "Safed channa curry", "Dals & legumes", [163, 6.1, 20, 6.8, 4.7], [["bowl", 120]], "h", 2],
+  ["Soyabean curry", "", "Vegetable dishes", [163, 10.4, 6.8, 10.2, 7.3], [["bowl", 120]], "h", 2],
+  ["Kidney bean curry", "Rajmah curry", "Dals & legumes", [144, 6, 16.4, 5.8, 5.8], [["bowl", 120]], "h", 2],
+  ["Khatta channa", "", "Dals & legumes", [203, 6.3, 21.1, 10.6, 5.3], [["bowl", 157]], "h", 2],
+  ["Sprouted moong dal chat", "", "Dals & legumes", [32, 1.3, 6, 0.3, 1.3], [["plate", 257]], "h", 2],
+  ["Potato cauliflower", "Aloo gobhi", "Vegetable dishes", [106, 1.9, 6, 8.1, 3], [["bowl", 176]], "h", 2],
+  ["Potato capsicum", "Shimla mirch aloo", "Vegetable dishes", [126, 1.4, 8.7, 9.3, 2], [["bowl", 151]], "h", 2],
+  ["Cabbage and peas", "Pattagobhi aur matar", "Vegetable dishes", [64, 3.2, 6.2, 2.6, 4], [["bowl", 166]], "h", 2],
+  [
+    "Carrot and fenugreek leaves",
+    "Gajar methi",
+    "Breakfast & snacks",
+    [62, 2.1, 4.2, 3.8, 4.4],
+    [["bowl", 191]],
+    "h",
+    2
+  ],
+  ["Potato fenugreek", "Aloo methi", "Vegetable dishes", [135, 2.2, 8.5, 10, 2.9], [["bowl", 204]], "h", 2],
+  ["Brinjal bhartha", "Baingan ka bhartha", "Vegetable dishes", [65, 1.4, 4.4, 4.5, 3.3], [["bowl", 326]], "h", 2],
+  ["Dry potato", "Sookhe aloo", "Vegetable dishes", [103, 1.6, 14.4, 4.2, 1.9], [["bowl", 106]], "h", 2],
+  [
+    "Beans with coconut",
+    "Nariyal aur sem/phali; Beans thoran",
+    "Breakfast & snacks",
+    [132, 2.6, 4.4, 11.4, 5.6],
+    [["bowl", 150]],
+    "h",
+    2
+  ],
+  [
+    "Cauliflower with coconut",
+    "Nariyal ke saath phoolgobhi",
+    "Vegetable dishes",
+    [132, 2.6, 4, 11.6, 5.3],
+    [["bowl", 150]],
+    "h",
+    2
+  ],
+  [
+    "Carrot and cabbage with coconut",
+    "Nariyal ke saath pattagobhi aur gajar",
+    "Vegetable dishes",
+    [107, 1.8, 5, 8.6, 4.5],
+    [["bowl", 200]],
+    "h",
+    2
+  ],
+  ["Raw turnip with coconut", "", "Breakfast & snacks", [132, 1.8, 5.8, 11.5, 2.8], [["bowl", 150]], "h", 2],
+  [
+    "Raw papaya with coconut",
+    "Papaya thoran",
+    "Breakfast & snacks",
+    [133, 1.5, 5.6, 11.4, 4.3],
+    [["bowl", 150]],
+    "h",
+    2
+  ],
+  ["Stuffed okra", "Bharwa bhindi", "Breakfast & snacks", [94, 2.1, 3.9, 7.7, 4.1], [["bowl", 111]], "h", 2],
+  ["Stuffed round gourd", "Bharwa tinde", "Breakfast & snacks", [73, 1.1, 4, 5.7, 2.1], [["bowl", 248]], "h", 2],
+  [
+    "Stuffed capsicum",
+    "Bharwa shimla mirch",
+    "Breakfast & snacks",
+    [91, 1.3, 8.3, 5.7, 2],
+    [["capsicum", 125]],
+    "h",
+    2
+  ],
+  ["Stuffed brinjal", "Bharwa baingan", "Vegetable dishes", [93, 1.5, 4, 7.7, 4.1], [["brinjal", 55]], "h", 2],
+  ["Stuffed tomatoes", "Bharwa tamatar", "Breakfast & snacks", [93, 3.3, 6.2, 6.1, 2.2], [["tomato", 135]], "h", 2],
+  ["Pea potato curry", "Aloo matar", "Vegetable dishes", [101, 3.5, 9.7, 5.1, 3.6], [["bowl", 277]], "h", 2],
+  ["Pea paneer curry", "Matar paneer", "Vegetable dishes", [135, 6.6, 9.3, 7.8, 3.3], [["bowl", 277]], "h", 2],
+  ["Pea mushroom curry", "Matar mushroom", "Vegetable dishes", [93, 3.9, 7.4, 5.2, 3.9], [["bowl", 277]], "h", 2],
+  ["Pea curry", "Matar ki sabzi", "Vegetable dishes", [103, 4.5, 9.2, 5.1, 4.4], [["bowl", 277]], "h", 2],
+  ["Pea vadi curry", "", "Vegetable dishes", [102, 4.6, 8.9, 5.1, 4.3], [["bowl", 287]], "h", 2],
+  ["Paneer curry", "", "Vegetable dishes", [177, 7.8, 8.4, 12.4, 1.4], [["bowl", 202]], "h", 2],
+  ["Lotus stem curry", "Kamal kakdi curry", "Vegetable dishes", [110, 1.5, 9.2, 7.3, 3.1], [["bowl", 202]], "h", 2],
+  ["Baked vegetables", "", "Vegetable dishes", [89, 3.7, 8.4, 4.4, 2.3], [["bowl", 302]], "h", 2],
+  [
+    "Cauliflower musallam",
+    "Phoolgobhi musallam",
+    "Vegetable dishes",
+    [59, 1.9, 4.5, 3.5, 3.1],
+    [["bowl", 216]],
+    "h",
+    2
+  ],
+  ["Baked vegetables with spinach", "", "Vegetable dishes", [78, 3.2, 6.9, 4, 2.3], [["bowl", 424]], "h", 2],
+  ["Baked potato with skin", "", "Breakfast & snacks", [136, 3.4, 11.1, 8.5, 1.2], [["bowl", 78]], "h", 2],
+  ["Shepherd's pie", "vegetarian", "Sweets", [136, 5, 12, 7.3, 2.2], [["bowl", 271]], "h", 2],
+  ["Spinach paneer", "Palak paneer", "Vegetable dishes", [78, 4, 4.4, 4.8, 1.9], [["bowl", 296]], "h", 2],
+  ["Al yakhani", "", "Breakfast & snacks", [148, 2.9, 4.6, 13.1, 1.3], [["bowl", 232]], "h", 2],
+  ["Shahi paneer", "", "Vegetable dishes", [156, 5.1, 6.6, 12.3, 1.4], [["bowl", 259]], "h", 2],
+  ["Methi malai paneer", "", "Vegetable dishes", [195, 7.3, 8.2, 14.8, 1.5], [["bowl", 193]], "h", 2],
+  ["Kadhai Paneer", "", "Vegetable dishes", [108, 4.3, 7.3, 6.8, 2.1], [["bowl", 318]], "h", 2],
+  ["Roghan josh", "", "Breakfast & snacks", [140, 9.6, 4.9, 9, 2.1], [["bowl", 236]], "h", 2],
+  ["Spinach mutton", "Palak mutton", "Eggs & meat", [80, 5.7, 3.4, 4.7, 2.2], [["bowl", 486]], "h", 2],
+  ["Pea keema curry", "Matar keema ki sabzi", "Eggs & meat", [133, 8.4, 6.2, 8.1, 3], [["bowl", 344]], "h", 2],
+  ["Mutton yakhni", "", "Eggs & meat", [104, 8.3, 0.8, 7.7, 0.7], [["bowl", 232]], "h", 2],
+  ["Chicken yakhni", "", "Eggs & meat", [99, 10.7, 0.8, 6.1, 0.6], [["bowl", 252]], "h", 2],
+  ["Mutton do piaza", "", "Eggs & meat", [183, 9.4, 4.1, 14.4, 1.9], [["bowl", 329]], "h", 2],
+  ["Shepherd's pie (INDB recipe)", "with minced meat", "Eggs & meat", [143, 7.4, 8.1, 8.9, 1], [["dish", 188]], "h", 2],
+  ["Chicken curry", "", "Eggs & meat", [129, 11.8, 3.4, 7.6, 1.4], [["bowl", 248]], "h", 2],
+  ["Butter chicken", "", "Eggs & meat", [137, 10.9, 3.7, 8.7, 1.3], [["large piece", 275]], "h", 2],
+  ["Chilli chicken", "", "Eggs & meat", [199, 9.6, 2.9, 16.6, 1], [["bowl", 387]], "h", 2],
+  [
+    "Fried chicken with tomato sauce",
+    "Fried chicken tamatar ki chutney kay saath",
+    "Eggs & meat",
+    [125, 11.5, 2.5, 7.6, 1.1],
+    [["piece", 124]],
+    "h",
+    2
+  ],
+  ["Fish curry (INDB recipe)", "Machli curry", "Eggs & meat", [111, 8.8, 3.8, 6.7, 1.9], [["bowl", 254]], "h", 2],
+  ["Fish tikka", "", "Eggs & meat", [117, 16, 3.9, 4.1, 1.2], [["piece", 35]], "h", 2],
+  ["Tandoori fish", "", "Eggs & meat", [96, 11.2, 2.4, 4.6, 0.6], [["piece", 234]], "h", 2],
+  ["Paneer, apple and pineapple salad", "", "Vegetable dishes", [95, 3.9, 8.3, 5.1, 1.6], [["bowl", 258]], "h", 2],
+  ["Russian salad", "", "Vegetable dishes", [115, 4.3, 6.5, 7.8, 2.6], [["bowl", 316]], "h", 2],
+  ["Pasta salad", "", "Vegetable dishes", [190, 4.2, 12.7, 13.9, 1], [["bowl", 216]], "h", 2],
+  ["Deviled egg", "", "Eggs & meat", [99, 5, 2.2, 7.7, 1.2], [["egg", 160]], "h", 2],
+  ["Hawain salad", "", "Vegetable dishes", [175, 4.3, 14.4, 11.4, 3.9], [["bowl", 390]], "h", 2],
+  ["Mixed pulse and vegetable salad", "", "Vegetable dishes", [83, 4.7, 14, 0.8, 3], [["bowl", 170]], "h", 2],
+  ["Sprouted moong salad", "", "Dals & legumes", [38, 2.3, 5.5, 0.7, 0.9], [["bowl", 204]], "h", 2],
+  ["Tossed salad", "", "Vegetable dishes", [63, 1, 5, 4.2, 2.1], [["bowl", 341]], "h", 2],
+  ["Potato salad", "Aloo ka salaad", "Vegetable dishes", [90, 1.4, 11.2, 4.4, 1.3], [["bowl", 236]], "h", 2],
+  ["Waldroff salad", "", "Vegetable dishes", [142, 1.5, 11, 10.1, 1.9], [["bowl", 246]], "h", 2],
+  ["Coleslaw", "", "Breakfast & snacks", [77, 1.2, 5.6, 5.3, 2.3], [["bowl", 153]], "h", 2],
+  ["Fruit salad", "Phalon ka salaad", "Vegetable dishes", [78, 0.9, 16, 1.2, 1.6], [["bowl", 304]], "h", 2],
+  ["Tomato onion raita", "Tamatar aur pyaaz ka raita", "Dairy", [59, 3.7, 7.1, 1.8, 1], [["bowl", 178]], "h", 2],
+  ["Peanut raita", "Mungfali ka raita", "Dairy", [150, 8.6, 9.3, 9, 1.9], [["bowl", 123]], "h", 2],
+  ["Sprouted moong raita", "", "Dairy", [61, 4.6, 6.1, 2.2, 0.2], [["bowl", 153]], "h", 2],
+  ["Bottle gourd raita", "Ghiya/Lauki ka raita", "Dairy", [56, 4, 5.8, 2.1, 0.9], [["bowl", 153]], "h", 2],
+  ["Cucumber raita", "Kheere ka raita", "Dairy", [59, 4, 6.3, 2.1, 0.9], [["bowl", 153]], "h", 2],
+  ["Carrot and spinach raita", "Gajar aur palak ka raita", "Dairy", [57, 4, 5.8, 2, 1.4], [["bowl", 178]], "h", 2],
+  ["Mint raita", "Pudinay ka raita", "Dairy", [78, 5.6, 7.6, 3, 0.3], [["bowl", 105]], "h", 2],
+  ["Potato raita", "Aloo ka raita", "Dairy", [75, 4.2, 10.2, 2, 0.8], [["bowl", 158]], "h", 2],
+  ["Sweet raita", "Meetha raita", "Sweets", [99, 3.2, 17.9, 1.8, 1], [["bowl", 192]], "h", 2],
+  [
+    "Saunth/Sonth chutney with tamarind/imli",
+    "",
+    "Breakfast & snacks",
+    [142, 1, 33.6, 0.2, 0.9],
+    [["teaspoon", 18]],
+    "h",
+    2
+  ],
+  ["Rice kheer (INDB recipe)", "Chawal ki kheer", "Sweets", [75, 2.3, 10, 3, 0.2], [["bowl", 401]], "h", 2],
+  ["Makhana kheer", "", "Sweets", [108, 3.3, 12.9, 5, 0.1], [["bowl", 278]], "h", 2],
+  ["Vermicelli kheer", "Semiya/Seviyan ki kheer", "Sweets", [120, 3.4, 15.9, 5, 0.5], [["bowl", 232]], "h", 2],
+  ["Semolina kheer", "Suji/Rava kheer", "Sweets", [113, 3.4, 15.9, 4.2, 0.5], [["bowl", 230]], "h", 2],
+  ["Paneer kheer", "", "Sweets", [105, 4.5, 10, 5.4, 0.1], [["bowl", 289]], "h", 2],
+  ["Cabbage kheer", "Pattagobhi ki kheer", "Sweets", [84, 2.9, 9.7, 3.8, 0.5], [["bowl", 254]], "h", 2],
+  ["Carrot kheer", "Gajar ki kheer", "Sweets", [85, 2.8, 10.1, 3.9, 0.7], [["bowl", 254]], "h", 2],
+  ["Cauliflower kheer", "Phoolgobhi ki kheer", "Sweets", [82, 3, 8.8, 4, 0.6], [["bowl", 304]], "h", 2],
+  ["Moong dal kheer", "", "Sweets", [77, 3, 9.9, 3, 0.4], [["bowl", 405]], "h", 2],
+  ["Phirni", "", "Breakfast & snacks", [116, 3.5, 16.1, 4.3, 0.4], [["bowl", 290]], "h", 2],
+  ["Semolina halwa", "Suji ka halwa", "Sweets", [226, 2.2, 24.7, 13.4, 1.9], [["bowl", 160]], "h", 2],
+  ["Shahi suji halwa", "", "Sweets", [382, 3.5, 44.4, 21.7, 3], [["bowl", 98]], "h", 2],
+  ["Carrot halwa", "Gajar ka halwa", "Sweets", [173, 3.1, 18.5, 9.7, 2.7], [["bowl", 168]], "h", 2],
+  ["Egg halwa", "Ande ka halwa", "Eggs & meat", [300, 7.9, 39.6, 13.4, 0.5], [["bowl", 97]], "h", 2],
+  ["Potato halwa", "Aloo ka halwa", "Sweets", [152, 1.5, 29.2, 3.5, 1.6], [["bowl", 158]], "h", 2],
+  ["Pumpkin halwa", "Kaddu ka halwa", "Sweets", [190, 1.3, 27.6, 8.8, 3], [["bowl", 155]], "h", 2],
+  ["Moong dal halwa", "", "Sweets", [350, 8.4, 40.2, 17.7, 2.6], [["bowl", 95]], "h", 2],
+  ["Caramel custard", "steamed", "Sweets", [122, 5, 15, 4.9, 0], [["bowl", 232]], "h", 2],
+  ["Baked custard", "", "Sweets", [107, 5.4, 9.5, 5.3, 0], [["bowl", 213]], "h", 2],
+  ["Soft Custard", "stirred", "Sweets", [109, 5, 11.2, 5.1, 0], [["bowl", 250]], "h", 2],
+  ["Chocolate ice cream", "", "Sweets", [178, 4.5, 15.4, 11.2, 0], [["ice-cream cup", 371]], "h", 2],
+  ["Mango ice cream", "", "Sweets", [126, 3.4, 11.1, 7.6, 0.5], [["ice-cream cup", 456]], "h", 2],
+  ["Fruit Ice cream", "Phalon ka Ice cream", "Sweets", [171, 4.4, 16.1, 10.4, 0.3], [["ice-cream cup", 321]], "h", 2],
+  ["Caramel ice cream", "", "Sweets", [174, 4.3, 14.8, 11.2, 0.1], [["ice-cream cup", 271]], "h", 2],
+  ["Apple mousse", "", "Sweets", [107, 4.2, 12.8, 4.3, 1.6], [["bowl", 365]], "h", 2],
+  ["Rich chocolate mousse", "", "Sweets", [188, 8, 10.8, 12.2, 0], [["cup", 210]], "h", 2],
+  ["Mango mousse", "", "Sweets", [125, 3.2, 9.1, 8.5, 0.9], [["cup", 279]], "h", 2],
+  ["Orange and pineapple cream", "", "Breakfast & snacks", [101, 1.4, 12, 5.4, 1], [["bowl", 89]], "h", 2],
+  ["Charlotte rousse", "", "Breakfast & snacks", [188, 4, 34.1, 4.8, 1], [["bowl", 253]], "h", 2],
+  ["Triffle pudding", "", "Sweets", [117, 2.9, 18.2, 3.9, 0.1], [["bowl", 292]], "h", 2],
+  ["Snow flakes pudding", "", "Sweets", [95, 4.7, 8.1, 5, 0], [["bowl", 318]], "h", 2],
+  ["Kulfi", "", "Sweets", [98, 3.2, 11.3, 4.7, 0.1], [["kulfi", 270]], "h", 2],
+  ["Steamed orange pudding", "", "Sweets", [278, 2.3, 41.5, 12, 0.6], [["large slice", 107]], "h", 2],
+  ["Meringue and rice pudding", "", "Sweets", [113, 4.8, 14.6, 4.1, 0.2], [["bowl", 224]], "h", 2],
+  ["Cheese pudding", "", "Sweets", [285, 11.3, 19.3, 18.4, 0], [["large slice", 121]], "h", 2],
+  ["Chocolate pudding", "", "Sweets", [212, 3.5, 29.6, 9.5, 0.5], [["large slice", 166]], "h", 2],
+  ["Bread and butter pudding", "", "Sweets", [168, 5.6, 19.6, 7.9, 1], [["plate", 123]], "h", 2],
+  ["Queen of pudding", "", "Sweets", [133, 5.5, 16.3, 5.4, 0.3], [["large slice", 326]], "h", 2],
+  ["Pineapple upside down pudding", "", "Sweets", [258, 3.1, 35.7, 11.9, 0.8], [["large slice", 134]], "h", 2],
+  ["Date and nut pie", "", "Sweets", [322, 3.9, 46.9, 13.3, 4.1], [["bowl", 226]], "h", 2],
+  ["Stewed apple with custard", "", "Sweets", [93, 1.3, 18.4, 1.8, 1], [["piece", 283]], "h", 2],
+  ["Apple snowballs", "", "Breakfast & snacks", [102, 0.9, 24.6, 0.3, 1.2], [["piece", 260]], "h", 2],
+  ["Plain burfi", "Burfi", "Sweets", [408, 9.8, 30.9, 28, 0.2], [["burfi", 44]], "h", 2],
+  ["Bottle gourd burfi", "Ghiya/Lauki burfi", "Sweets", [276, 5.9, 24.5, 17.7, 0.7], [["burfi", 72]], "h", 2],
+  ["Chocolate burfi", "", "Sweets", [339, 13, 33.2, 17.9, 0], [["burfi", 33]], "h", 2],
+  ["Cashewnut burfi", "Kaju burfi/Kaju katli", "Sweets", [422, 5.5, 37.9, 28.5, 1.1], [["burfi", 29]], "h", 2],
+  ["Gram flour burfi", "Besan burfi", "Sweets", [422, 11.2, 46.6, 22.4, 3.4], [["burfi", 38]], "h", 2],
+  [
+    "Semolina ladoo with khoya",
+    "Suji/Rava aur khoye ke ladoo ",
+    "Sweets",
+    [429, 6.7, 52.9, 21.9, 4.7],
+    [["ladoo", 29]],
+    "h",
+    2
+  ],
+  [
+    "Semolina ladoo with coconut",
+    "Suji/Rava aur nariyal ke ladoo ",
+    "Sweets",
+    [464, 5.7, 50.9, 27, 6.7],
+    [["ladoo", 36]],
+    "h",
+    2
+  ],
+  ["Gram flour ladoo", "Besan ladoo", "Sweets", [477, 8.9, 62.6, 22.8, 4.4], [["ladoo", 35]], "h", 2],
+  ["Sesame ladoo", "Til ke ladoo", "Sweets", [397, 10.7, 43.5, 19.6, 7.7], [["ladoo", 28]], "h", 2],
+  ["Chenna murki", "", "Breakfast & snacks", [253, 10.5, 36, 8.2, 0], [["bowl", 90]], "h", 2],
+  ["Milk cake", "", "Sweets", [127, 3, 9.1, 8.9, 0.1], [["slice", 287]], "h", 2],
+  ["Shahi tukre", "", "Breakfast & snacks", [190, 2.8, 41.5, 2.5, 0.5], [["tukra", 102]], "h", 2],
+  ["Cheese pizza", "", "Breakfast & snacks", [249, 5.8, 30.6, 12.4, 1.9], [["piece", 131]], "h", 2],
+  ["Paneer shaslik/tikka", "", "Vegetable dishes", [94, 5.1, 8, 4.5, 1.2], [["plate", 439]], "h", 2],
+  ["Peanut brittle", "Moongfali ki chikki", "Dals & legumes", [320, 6.9, 47.5, 11.1, 2.6], [["piece", 25]], "h", 2],
+  [
+    "Dry mango chutney",
+    "Sookhe aam ki chutney",
+    "Breakfast & snacks",
+    [298, 2.4, 69.2, 0.7, 3.7],
+    [["tablespoon", 28]],
+    "h",
+    2
+  ],
+  [
+    "Peanut chutney",
+    "Mungfali ki chutney",
+    "Breakfast & snacks",
+    [258, 11.8, 9.9, 19.1, 5.7],
+    [["tablespoon", 21]],
+    "h",
+    2
+  ],
+  [
+    "Coconut chutney (INDB recipe)",
+    "Nariyal ki chutney",
+    "Breakfast & snacks",
+    [266, 3.6, 8.3, 25, 6.7],
+    [["tablespoon", 25]],
+    "h",
+    2
+  ],
+  [
+    "Mint and coriander chutney",
+    "Pudinay aur dhaniye ki chutney",
+    "Breakfast & snacks",
+    [103, 2.8, 21.2, 0.5, 4.3],
+    [["tablespoon", 26]],
+    "h",
+    2
+  ],
+  ["Custard tart", "", "Sweets", [226, 3.7, 28.7, 10.7, 0.9], [["tart", 72]], "h", 2],
+  ["Lemon tart", "", "Sweets", [303, 6.1, 30.7, 17.4, 0.8], [["tart", 54]], "h", 2],
+  ["Jam tart", "", "Sweets", [361, 4.4, 46.2, 17.4, 1.1], [["tart", 36]], "h", 2],
+  ["Orange cream tart", "", "Sweets", [197, 2.6, 27.4, 8.7, 0.6], [["tart", 72]], "h", 2],
+  ["Pineapple tart", "", "Sweets", [195, 2.3, 28.6, 8.2, 0.9], [["tart", 77]], "h", 2],
+  ["Cheese and mushroom tart", "", "Sweets", [246, 5.5, 21.4, 15.3, 1.2], [["tart", 67]], "h", 2],
+  ["Cottage cheese pie", "", "Sweets", [239, 7.4, 20.7, 13.8, 2.2], [["pie", 340]], "h", 2],
+  ["Minced meat pie", "", "Eggs & meat", [222, 7.4, 18.1, 13, 2.3], [["pie", 354]], "h", 2],
+  ["Apple cinnamon pie", "", "Sweets", [259, 3.4, 33.7, 12.2, 1.8], [["slice", 177]], "h", 2],
+  ["Lemon meringue pie", "", "Sweets", [224, 3.9, 35.1, 8.2, 0.4], [["slice", 157]], "h", 2],
+  ["Chocolate meringue pie", "", "Sweets", [215, 5, 28.8, 9.2, 0.4], [["slice", 184]], "h", 2],
+  ["Cream puffs", "", "Breakfast & snacks", [221, 4.7, 16, 15.5, 0.4], [["puff", 72]], "h", 2],
+  ["Chocolate eclairs", "", "Sweets", [239, 4.2, 26.2, 13.5, 0.3], [["éclair", 169]], "h", 2],
+  ["Minced meat patties", "", "Eggs & meat", [266, 6.9, 15.3, 19.6, 0.8], [["patty", 130]], "h", 2],
+  ["Plain cream cake", "", "Sweets", [354, 6.2, 47.2, 16.2, 0.7], [["piece", 53]], "h", 2],
+  ["Apple cake", "Seb ka cake", "Sweets", [290, 4.9, 39.5, 12.9, 1.2], [["piece", 68]], "h", 2],
+  ["Marble cake", "", "Sweets", [354, 6.3, 46.9, 16.3, 0.7], [["piece", 54]], "h", 2],
+  ["Chocolate cake", "", "Sweets", [336, 6, 45.1, 15.2, 0.6], [["piece", 59]], "h", 2],
+  ["Orange cake", "", "Sweets", [358, 6.1, 48.3, 16.2, 0.8], [["piece", 52]], "h", 2],
+  ["Fruit Loaf", "", "Breakfast & snacks", [324, 5.4, 46.5, 13.3, 0.9], [["slice", 56]], "h", 2],
+  ["Banana cake", "Kele ka cake", "Sweets", [390, 5.8, 40, 23.3, 1.1], [["slice", 66]], "h", 2],
+  ["Chocolate chiffon cake", "", "Sweets", [312, 5.8, 37.9, 15.8, 0.7], [["slice", 73]], "h", 2],
+  ["Christmas cake", "", "Sweets", [373, 5.5, 48.3, 16.9, 1.5], [["slice", 104]], "h", 2],
+  ["Eggless cake", "", "Eggs & meat", [318, 8.1, 46.1, 11.8, 0.7], [["slice", 61]], "h", 2],
+  ["Swiss roll", "", "Breakfast & snacks", [252, 7.3, 48.3, 3.8, 0.5], [["swiss roll", 63]], "h", 2],
+  ["Pineapple pastry", "", "Sweets", [208, 6.1, 29, 7.9, 0.7], [["pastry", 91]], "h", 2],
+  ["Black forest pastry", "", "Sweets", [234, 6.1, 34.5, 8.5, 0.5], [["pastry", 93]], "h", 2],
+  ["Coconut finger", "", "Breakfast & snacks", [275, 7.1, 42.6, 8.9, 1.9], [["finger", 72]], "h", 2],
+  ["Pineapple cake", "", "Sweets", [196, 5, 23.5, 9.3, 0.8], [["slice", 513]], "h", 2],
+  [
+    "Chocolate walnut cookies",
+    "Chocolate aur akhrot ke cookies",
+    "Sweets",
+    [425, 6.6, 47.1, 23.6, 1.5],
+    [["cookie", 26]],
+    "h",
+    2
+  ],
+  ["Chocolate chip cookies", "", "Sweets", [425, 5.8, 58, 19.4, 1.1], [["cookie", 22]], "h", 2],
+  ["Sweet plain biscuit", "", "Sweets", [381, 5.9, 50.3, 17.7, 1.1], [["biscuit", 14]], "h", 2],
+  ["Chocolate biscuit", "", "Sweets", [380, 5.9, 51.6, 17.1, 1], [["biscuit", 15]], "h", 2],
+  ["Coconut biscuit", "Nariyal ke biscuit", "Sweets", [435, 5.8, 42.9, 27.2, 3.6], [["biscuit", 19]], "h", 2],
+  [
+    "Sweet and salty biscuit",
+    "Meethay aur namkeen biscuit",
+    "Sweets",
+    [408, 6.2, 45.1, 22.4, 1.7],
+    [["biscuit", 11]],
+    "h",
+    2
+  ],
+  ["Peanut biscuit", "", "Sweets", [401, 8.5, 46.7, 20.4, 2.5], [["biscuit", 18]], "h", 2],
+  ["Pin wheel biscuit", "", "Sweets", [405, 5.4, 54.6, 18.7, 1.2], [["biscuit", 20]], "h", 2],
+  ["Saffron biscuit", "Kesar biscuit", "Sweets", [459, 6, 59.7, 22, 1.9], [["biscuit", 11]], "h", 2],
+  ["Masala biscuit", "", "Sweets", [394, 6.1, 45.2, 20.8, 2.1], [["biscuit", 16]], "h", 2],
+  ["Ice box cookies", "", "Sweets", [374, 5.7, 56.1, 14.4, 1.3], [["cookie", 14]], "h", 2],
+  ["Danish cookies", "", "Sweets", [475, 5.3, 58, 24.9, 1.4], [["biscuit", 13]], "h", 2],
+  ["Short bread cookies", "", "Sweets", [443, 6, 64.8, 18, 1.6], [["biscuit", 18]], "h", 2],
+  ["Coffee biscuit", "", "Sweets", [417, 6.9, 46.6, 23, 1.6], [["biscuit", 17]], "h", 2],
+  ["Melting moments", "", "Breakfast & snacks", [438, 5.7, 55.8, 21.8, 1.9], [["biscuit", 17]], "h", 2],
+  ["Ginger biscuit", "Adarak ke biscuit", "Sweets", [418, 6, 58.4, 18.3, 1.5], [["biscuit", 13]], "h", 2],
+  [
+    "Split bengal gram sweet rice",
+    "Channa dal sweet rice",
+    "Sweets",
+    [190, 4.2, 41.1, 0.6, 2.2],
+    [["plate", 220]],
+    "h",
+    2
+  ],
+  [
+    "Wheat flour and moong dal burfi",
+    "Atta aur moong dal ki burfi",
+    "Sweets",
+    [441, 9.8, 60, 18.4, 6],
+    [["piece", 26]],
+    "h",
+    2
+  ],
+  ["Spinach burfi", "Palak burfi", "Sweets", [121, 2.7, 12.8, 6.8, 1.2], [["piece", 87]], "h", 2],
+  ["Sprouted moong daliya", "", "Dals & legumes", [112, 2.8, 14.8, 4.7, 3.1], [["plate", 316]], "h", 2],
+  ["Sprouted moong poha", "", "Dals & legumes", [193, 5.6, 26.6, 6.9, 3.1], [["plate", 191]], "h", 2],
+  ["Pearl millet ladoo", "Bajra ladoo", "Sweets", [320, 9.6, 51, 8.1, 6], [["ladoo", 47]], "h", 2],
+  ["Paushtik ladoo", "", "Sweets", [486, 7.7, 60.3, 25, 4.6], [["ladoo", 35]], "h", 2],
+  ["Paushtik roti", "", "Rotis & breads", [149, 7.2, 26.6, 1.5, 5.7], [["roti", 43]], "h", 2],
+  ["Dhokla", "", "Breakfast & snacks", [216, 13.4, 30.7, 5.3, 4.9], [["piece", 40]], "h", 2],
+  ["Kashmiri tea", "Kehwa", "Drinks", [25, 0.2, 5.2, 0.5, 0.2], [["tea cup", 257]], "h", 2],
+  ["Steeped hot coffee", "", "Drinks", [16, 0.4, 3, 0.3, 0], [["tea cup", 202]], "h", 2],
+  ["Hot chocolate", "", "Sweets", [90, 3.4, 9, 4.6, 0], [["tea cup", 190]], "h", 2],
+  ["Cold coffee", "with cream", "Drinks", [83, 1.9, 12, 3.3, 0], [["tall glass", 251]], "h", 2],
+  [
+    "Banana milkshake with ice cream",
+    "Kele ka milkshake ice cream ke saath",
+    "Sweets",
+    [76, 2, 11.2, 2.8, 0.3],
+    [["tall glass", 340]],
+    "h",
+    2
+  ],
+  ["Flavoured milkshake", "", "Drinks", [67, 2.1, 8.6, 2.8, 0], [["tall glass", 285]], "h", 2],
+  ["Jal jeera", "", "Breakfast & snacks", [30, 0.4, 6.7, 0.3, 1], [["juice glass", 140]], "h", 2],
+  ["Gingo", "", "Breakfast & snacks", [48, 0.1, 12.4, 0.1, 0.2], [["tall glass", 291]], "h", 2],
+  ["Mintade", "", "Breakfast & snacks", [40, 0, 10.6, 0, 0], [], "h", 2],
+  ["Canjee", "", "Breakfast & snacks", [7, 0.2, 0.4, 0.4, 0.4], [["glass", 170]], "h", 2],
+  ["Cauliflower canjee", "Phoolgobhi ki canjee", "Vegetable dishes", [7, 0.4, 0.3, 0.4, 0.5], [["glass", 179]], "h", 2],
+  ["Potato canjee", "Aloo canjee", "Vegetable dishes", [16, 0.4, 2.7, 0.4, 0.4], [["glass", 195]], "h", 2],
+  [
+    "Vermicelli porridge",
+    "Semiya/Seviyan porridge",
+    "Breakfast & snacks",
+    [78, 2.5, 10.6, 3, 0.5],
+    [["bowl", 397]],
+    "h",
+    2
+  ],
+  ["Semolina upma", "Suji/Rava upma", "Breakfast & snacks", [148, 3.3, 16.3, 7.5, 3.2], [["bowl", 106]], "h", 2],
+  ["Vermicelli upma", "Semiya/Seviyan upma", "Breakfast & snacks", [149, 3.1, 16.9, 7.4, 3.2], [["bowl", 106]], "h", 2],
+  ["Rice upma", "", "Rice & grains", [151, 2.6, 18, 7.5, 2.1], [["bowl", 106]], "h", 2],
+  ["Bread upma", "", "Rotis & breads", [130, 2.8, 12.6, 7.7, 2], [["bowl", 106]], "h", 2],
+  ["Vegetable upma", "", "Vegetable dishes", [146, 4.7, 16.5, 6.6, 4.2], [["plate", 236]], "h", 2],
+  ["Vegetable poha", "", "Vegetable dishes", [181, 4.9, 21.5, 8.1, 3.8], [["bowl", 98]], "h", 2],
+  [
+    "Moong dal stuffed cheela/chilla",
+    "Moong dal ka cheela/chilla",
+    "Dals & legumes",
+    [155, 7, 19.4, 5.1, 4.3],
+    [["cheela", 227]],
+    "h",
+    2
+  ],
+  ["Paneer stuffed cheela/chilla", "", "Vegetable dishes", [205, 11.4, 19.2, 8.9, 4], [["cheela", 212]], "h", 2],
+  [
+    "Indian style egg bhujia",
+    "Anda bhujia (Indian style)",
+    "Eggs & meat",
+    [103, 6.1, 3.8, 7, 1.5],
+    [["small bowl", 126]],
+    "h",
+    2
+  ],
+  ["French omelette/omlet", "", "Eggs & meat", [211, 10, 0.4, 18.9, 0.4], [["egg", 68]], "h", 2],
+  ["Puffy omelette/omlet", "", "Eggs & meat", [188, 8.8, 0.1, 16.8, 0], [["egg", 76]], "h", 2],
+  ["Orange omelette/omlet", "", "Eggs & meat", [195, 8.9, 1.7, 16.8, 0], [["egg", 76]], "h", 2],
+  ["Cheese and mushroom omelette/omlet", "", "Eggs & meat", [206, 9.7, 1.7, 17.8, 0.9], [["egg", 128]], "h", 2],
+  ["Spanish omelette/omlet", "", "Eggs & meat", [157, 8.3, 5.1, 11.4, 2.5], [["egg", 152]], "h", 2],
+  ["Cold cucumber cream soup", "", "Vegetable dishes", [12, 0.3, 1.8, 0.3, 0.7], [["bowl", 383]], "h", 2],
+  ["Cold tomato soup", "", "Vegetable dishes", [17, 0.1, 0.6, 1.6, 0.2], [["bowl", 275]], "h", 2],
+  ["Chicken stew", "", "Eggs & meat", [128, 7.2, 4.4, 8.9, 1.8], [["bowl", 297]], "h", 2],
+  ["Veg paneer stew", "", "Vegetable dishes", [146, 7, 10.2, 8.4, 3.1], [["bowl", 237]], "h", 2],
+  [
+    "Onion-green chilli parantha/paratha",
+    "Pyaaz aur hari mirch ka parantha/paratha",
+    "Rotis & breads",
+    [191, 4.4, 26.4, 7.3, 5.2],
+    [["parantha", 76]],
+    "h",
+    2
+  ],
+  ["Methi parantha/paratha", "", "Rotis & breads", [148, 4.3, 22.2, 4.3, 5.1], [["parantha", 91]], "h", 2],
+  ["Pizza", "", "Breakfast & snacks", [147, 6.8, 9.9, 8.7, 1.7], [["slice", 297]], "h", 2],
+  ["Bacon and mushroom pancake", "", "Eggs & meat", [158, 6.8, 8.5, 10.6, 1.6], [["pancake", 122]], "h", 2],
+  ["Cheese and tomato pancake", "", "Sweets", [147, 5.1, 10.7, 9.3, 1.1], [["pancake", 110]], "h", 2],
+  ["Minced meat pancake", "with chicken", "Eggs & meat", [116, 12, 8.2, 10.5, 0.7], [["pancake", 134]], "h", 2],
+  ["Eggplant/Brinjal rice", "Vangi bhat", "Eggs & meat", [185, 5.3, 31.7, 3.7, 4.4], [["plate", 291]], "h", 2],
+  ["Kashmiri 'tahar'", "", "Breakfast & snacks", [98, 2, 19.1, 1.4, 1], [["plate", 326]], "h", 2],
+  ["Cumin pulao", "Jeera/Zeera pulao", "Rice & grains", [135, 2.5, 23.6, 3.2, 1.4], [["plate", 271]], "h", 2],
+  ["Peas pulao", "Matar pulao", "Rice & grains", [109, 3.9, 18.4, 1.9, 3.2], [["plate", 472]], "h", 2],
+  [
+    "Split bengal gram dal and vegetable pulao",
+    "Channa dal and vegetable pulao",
+    "Rice & grains",
+    [117, 3.6, 19.7, 2.3, 3.2],
+    [["plate", 442]],
+    "h",
+    2
+  ],
+  [
+    "Black channa pulao/ Bengal gram pulao",
+    "Kale chane ka pulao",
+    "Rice & grains",
+    [126, 3.4, 21.6, 2.6, 2.7],
+    [["plate", 397]],
+    "h",
+    2
+  ],
+  ["Mutton pulao", "", "Eggs & meat", [131, 6.5, 11.3, 10.8, 1.7], [], "h", 2],
+  ["Chicken pulao", "", "Eggs & meat", [108, 6.1, 11.2, 8.5, 1.6], [], "h", 2],
+  ["Mexican rice", "", "Rice & grains", [121, 4.6, 14.2, 4.9, 1.6], [["plate", 518]], "h", 2],
+  ["Plain khitchdi", "Plain khichri/khichdi", "Rice & grains", [57, 1.7, 10, 1, 0.8], [], "h", 2],
+  ["Instant idli", "with semolina", "Breakfast & snacks", [247, 9.2, 43.4, 3.6, 7.1], [["idli", 35]], "h", 2],
+  ["Masala dosa mixed vegetable fillings", "", "Vegetable dishes", [145, 4.8, 23, 3.3, 4.3], [["dosa", 277]], "h", 2],
+  ["Masala dosa paneer fillings", "", "Vegetable dishes", [243, 10.3, 29.8, 8.8, 3.1], [["dosa", 197]], "h", 2],
+  ["Beans and macaroni", "", "Breakfast & snacks", [136, 4.6, 14.2, 7, 2], [["plate", 254]], "h", 2],
+  [
+    "Meat and macaroni casserole",
+    "",
+    "Eggs & meat",
+    [162, 9.1, 16.1, 10.2, 1.2],
+    [["small casserole dish", 400]],
+    "h",
+    2
+  ],
+  ["Lasagne with vegetables", "", "Vegetable dishes", [49, 1.7, 5.9, 2.2, 0.7], [], "h", 2],
+  ["Home made egg noodles", "", "Eggs & meat", [241, 6.5, 42.9, 4.4, 1.6], [["curry bowl", 225]], "h", 2],
+  ["Sour lentils", "Khatti dal", "Dals & legumes", [35, 2.2, 6, 0.1, 1.2], [["curry bowl", 363]], "h", 2],
+  ["Urad special dehusked", "", "Breakfast & snacks", [69, 3.1, 8.9, 2.2, 2.5], [["curry bowl", 266]], "h", 2],
+  [
+    "Arhar with spinach",
+    "Arhar dal aur palak",
+    "Dals & legumes",
+    [53, 2.1, 4.8, 2.8, 1.3],
+    [["curry bowl", 403]],
+    "h",
+    2
+  ],
+  ["Moong dal with vadi", "", "Dals & legumes", [24, 0.4, 1, 2, 0.4], [["curry bowl", 362]], "h", 2],
+  [
+    "Rasam with tamarind",
+    "Puli rasam/ Chintapandu rasam/ Charu/Saaru",
+    "Dals & legumes",
+    [27, 1.1, 3.4, 0.9, 1.6],
+    [["curry bowl", 390]],
+    "h",
+    2
+  ],
+  [
+    "Rasam with lemon",
+    "Nimmakaya rasam/Nimmakaya charu/Elumichai rasam/Nimbe hannina saaru",
+    "Dals & legumes",
+    [24, 1.1, 2.8, 0.9, 1.5],
+    [["curry bowl", 394]],
+    "h",
+    2
+  ],
+  [
+    "Green gram whole with baghar",
+    "Sabut moong dal with tadka",
+    "Dals & legumes",
+    [63, 3.2, 6.8, 2.5, 3],
+    [["bowl", 226]],
+    "h",
+    2
+  ],
+  ["Urad sabut special", "", "Breakfast & snacks", [79, 2.3, 5, 5.5, 2.1], [["bowl", 442]], "h", 2],
+  ["Kabuli channa curry", "", "Dals & legumes", [69, 2.9, 7.6, 3.1, 1.1], [["bowl", 356]], "h", 2],
+  ["Besan gatte curry", "", "Vegetable dishes", [189, 7.8, 16.3, 10.7, 3.2], [["bowl", 256]], "h", 2],
+  ["Dry masala chops", "", "Breakfast & snacks", [135, 9.1, 3.3, 9.5, 0.9], [["chops", 148]], "h", 2],
+  ["Mutton korma", "", "Eggs & meat", [116, 7.1, 2.5, 8.5, 0.8], [["bowl", 366]], "h", 2],
+  ["Minced meat ball curry", "", "Eggs & meat", [110, 6.8, 2.9, 7.8, 1.5], [["bowl", 373]], "h", 2],
+  ["Boti kebab", "", "Eggs & meat", [133, 9.2, 3.1, 9.3, 0.8], [["kebab", 55]], "h", 2],
+  ["Mutton seekh kebab", "", "Eggs & meat", [134, 11.3, 3.1, 8.4, 1.9], [["kebab", 45]], "h", 2],
+  ["Soya chunks korma", "Nutrinugget korma", "Breakfast & snacks", [131, 3.9, 7.7, 9.5, 2.6], [["bowl", 249]], "h", 2],
+  ["Mushroom matar", "", "Vegetable dishes", [71, 2.8, 5.3, 4.1, 3.1], [["bowl", 263]], "h", 2],
+  ["Soya chunks and peas", "Nutrinugget matar", "Breakfast & snacks", [83, 3, 5.8, 5.1, 2.9], [["bowl", 223]], "h", 2],
+  ["Spinach mushroom", "Palak mushroom", "Vegetable dishes", [48, 1.9, 3, 3, 2.3], [["bowl", 295]], "h", 2],
+  ["Roast chicken", "", "Eggs & meat", [200, 20.5, 0.1, 13.1, 0], [["joint", 133]], "h", 2],
+  ["Tomato chicken", "", "Eggs & meat", [112, 10.6, 2.1, 6.7, 1.4], [["bowl", 176]], "h", 2],
+  ["Creamy chicken", "", "Eggs & meat", [153, 13.5, 3.1, 9.6, 0.7], [["bowl", 217]], "h", 2],
+  ["Broccoli chicken ala king", "", "Eggs & meat", [120, 8, 5.3, 7.6, 1.9], [["bowl", 236]], "h", 2],
+  ["Ginger chicken", "", "Eggs & meat", [129, 8.2, 5.6, 8.2, 1.2], [["bowl", 384]], "h", 2],
+  ["Chicken korma", "", "Eggs & meat", [148, 9.8, 5.4, 9.7, 1.8], [["bowl", 347]], "h", 2],
+  ["Bengal fish curry", "Bengali machli curry", "Eggs & meat", [109, 7.3, 4.4, 7, 1.9], [["bowl", 310]], "h", 2],
+  [
+    "Fish in coconut milk",
+    "Nariyal ke doodh ke saath machli",
+    "Eggs & meat",
+    [86, 8.7, 2.7, 4.4, 1.5],
+    [["dish", 326]],
+    "h",
+    2
+  ],
+  ["Prawn curry", "with coconut) (Jhinga curry", "Eggs & meat", [110, 8.5, 3.1, 6.9, 1.6], [["bowl", 286]], "h", 2],
+  ["Baked stuffed fish", "", "Eggs & meat", [122, 16.1, 2.1, 5.4, 0.4], [], "h", 2],
+  ["Fish pie", "", "Eggs & meat", [121, 9.3, 7.7, 5.8, 0.8], [["pie", 306]], "h", 2],
+  ["Crispy baked fish", "", "Eggs & meat", [138, 11, 9.6, 6.4, 1.2], [["casserole dish", 283]], "h", 2],
+  ["Potato curry", "Aloo ki sabzi", "Vegetable dishes", [90, 1.5, 10.4, 4.5, 2.4], [["bowl", 202]], "h", 2],
+  ["Egg curry", "Anda curry", "Eggs & meat", [118, 5.4, 4, 8.8, 2.1], [["bowl", 152]], "h", 2],
+  ["Vegetable curry with coconut", "", "Vegetable dishes", [83, 2.8, 7.2, 4.7, 3.3], [["bowl", 372]], "h", 2],
+  ["Curd with potatoes", "Dahi aloo", "Dairy", [60, 1.6, 7.1, 2.7, 1.2], [["bowl", 379]], "h", 2],
+  ["Spinach and potato", "Palak aloo", "Vegetable dishes", [57, 1.6, 5.9, 2.8, 2], [["bowl", 335]], "h", 2],
+  ["Mooli bhujia", "", "Vegetable dishes", [91, 1.7, 4.7, 7.3, 2.4], [["bowl", 198]], "h", 2],
+  ["Bathua bhujia", "", "Vegetable dishes", [91, 2.3, 3.6, 7.3, 3.8], [["bowl", 198]], "h", 2],
+  [
+    "Cabbage rolls",
+    "dry) ((Pattagobhi rolls) (dry)",
+    "Vegetable dishes",
+    [142, 8.2, 6.1, 9.4, 1.8],
+    [["roll", 83]],
+    "h",
+    2
+  ],
+  [
+    "Cabbage rolls (INDB recipe)",
+    "curry) ((Pattagobhi rolls)(curry)",
+    "Vegetable dishes",
+    [125, 5.8, 7, 8.2, 2.4],
+    [["roll", 146]],
+    "h",
+    2
+  ],
+  ["Dry arbi", "Sookhi arbi", "Breakfast & snacks", [135, 2.1, 11.1, 9, 2.5], [["bowl", 201]], "h", 2],
+  ["Masala arbi", "", "Breakfast & snacks", [185, 3, 16.2, 11.9, 3.1], [["bowl", 116]], "h", 2],
+  [
+    "Peas brinjal bhartha",
+    "Matar baingan bhartha",
+    "Vegetable dishes",
+    [85, 2.1, 5, 6.1, 3.6],
+    [["small bowl", 262]],
+    "h",
+    2
+  ],
+  [
+    "Okra/Lady's fingers fry",
+    "Bhindi sabzi/sabji/subji",
+    "Vegetable dishes",
+    [111, 1.8, 4.5, 9.3, 3.6],
+    [["bowl", 166]],
+    "h",
+    2
+  ],
+  ["Beans foogath", "", "Breakfast & snacks", [105, 2, 3.3, 9.2, 4.1], [["small bowl", 181]], "h", 2],
+  [
+    "Stuffed bittergourd",
+    "wet) (Bharwa karele",
+    "Breakfast & snacks",
+    [162, 1.4, 4.7, 15.2, 2.9],
+    [["bowl", 156]],
+    "h",
+    2
+  ],
+  [
+    "Cauliflower, pea and potato bhujia",
+    "Phoolgobhi, matar aur aloo bhujia",
+    "Vegetable dishes",
+    [96, 2.8, 8.2, 5.5, 3.3],
+    [["bowl", 191]],
+    "h",
+    2
+  ],
+  ["Vegetable jalfrezi", "", "Vegetable dishes", [68, 1.4, 5.4, 4.4, 3], [["bowl", 101]], "h", 2],
+  ["Vegetables stir fry", "", "Vegetable dishes", [31, 1, 3.2, 1.5, 1.4], [["small bowl", 389]], "h", 2],
+  ["Broccoli delight", "", "Breakfast & snacks", [41, 2.5, 2.3, 2.5, 2.8], [["bowl", 200]], "h", 2],
+  ["Dhansak", "vegetarian", "Breakfast & snacks", [83, 3.3, 7.3, 4.2, 4.2], [["bowl", 241]], "h", 2],
+  ["Cauliflower basket", "", "Breakfast & snacks", [91, 5.2, 4, 5.9, 2.4], [["portion", 241]], "h", 2],
+  [
+    "Stuffed bottle gourd",
+    "Stuffed ghiya/lauki",
+    "Breakfast & snacks",
+    [93, 5.8, 4.4, 5.8, 1.2],
+    [["portion", 355]],
+    "h",
+    2
+  ],
+  ["Ducheese potato", "", "Breakfast & snacks", [141, 3.6, 10.9, 9, 1.3], [["potato", 43]], "h", 2],
+  ["Roast potatoes", "", "Breakfast & snacks", [87, 1.5, 14.5, 2.4, 1.7], [["potato", 77]], "h", 2],
+  ["Stuffed baked potatoes", "", "Breakfast & snacks", [100, 3.8, 11, 4.4, 1.3], [["potato", 104]], "h", 2],
+  ["Potato nests", "", "Breakfast & snacks", [112, 5.7, 11, 4.8, 2.5], [["nest", 191]], "h", 2],
+  ["Parsley potato", "", "Breakfast & snacks", [120, 1.5, 13.8, 6.3, 1.6], [["bowl", 108]], "h", 2],
+  ["Fricassee of Mushroom", "", "Vegetable dishes", [107, 3.7, 8.1, 6.6, 1.2], [["dish", 281]], "h", 2],
+  ["Cauliflower au gratin", "", "Breakfast & snacks", [146, 4.5, 9.1, 10.2, 1.4], [["bowl", 336]], "h", 2],
+  ["Vegetable and cheese pie", "", "Sweets", [127, 4, 8.8, 8.3, 1.9], [["dish", 485]], "h", 2],
+  [
+    "Beetroot and egg salad",
+    "Chukandar aur ande ka salad",
+    "Eggs & meat",
+    [85, 3.4, 3.4, 6.5, 0.6],
+    [["small bowl", 222]],
+    "h",
+    2
+  ],
+  ["Sour cream potato salad", "", "Vegetable dishes", [122, 2.9, 9.1, 8.1, 1.2], [["small bowl", 227]], "h", 2],
+  ["Tossed green salad", "", "Vegetable dishes", [50, 1.3, 3.8, 3.2, 1.3], [["small bowl", 218]], "h", 2],
+  ["Spring basket salad", "", "Vegetable dishes", [160, 3.4, 11.6, 11.3, 3.1], [["basket", 210]], "h", 2],
+  [
+    "Cucumber and yogurt salad",
+    "Kheere aur dahi ka salad",
+    "Vegetable dishes",
+    [36, 2.1, 4.7, 0.9, 1.7],
+    [["small plate", 115]],
+    "h",
+    2
+  ],
+  ["Chicken and tomato towers", "", "Eggs & meat", [101, 6.9, 2.4, 7, 1.1], [["stuffed tomato", 264]], "h", 2],
+  ["Jellied sunshine fruit salad", "", "Vegetable dishes", [49, 5.9, 4.2, 0.8, 1.8], [["small mould", 249]], "h", 2],
+  ["Tomato aspic", "", "Breakfast & snacks", [50, 6.9, 5, 0.3, 1.6], [["small mould", 213]], "h", 2],
+  [
+    "Frozen frosty fruit salad",
+    "Phalon ka salaad",
+    "Vegetable dishes",
+    [104, 1.7, 15.6, 4.2, 0.3],
+    [["slice", 233]],
+    "h",
+    2
+  ],
+  ["Carrot raita", "Gajar ka raita", "Dairy", [65, 4.1, 7.2, 2.2, 1.7], [["bowl", 158]], "h", 2],
+  ["Pumpkin raita", "Kaddu ka raita", "Dairy", [56, 3.7, 6, 1.9, 1], [["bowl", 170]], "h", 2],
+  [
+    "Mint and peanut raita",
+    "Pudinay aur moongfali ka raita",
+    "Dairy",
+    [112, 7, 7.3, 6.2, 1.8],
+    [["bowl", 133]],
+    "h",
+    2
+  ],
+  ["Spinach raita", "Palak ka raita", "Dairy", [53, 3.9, 5.1, 1.9, 1.4], [["bowl", 203]], "h", 2],
+  ["Bathua raita", "", "Dairy", [54, 4.1, 5.3, 1.8, 2.2], [["bowl", 203]], "h", 2],
+  ["Pineapple raita", "Ananas ka raita", "Dairy", [68, 3.9, 8.6, 2, 1.4], [["bowl", 159]], "h", 2],
+  ["Banana raita", "Kele ka raita", "Dairy", [89, 4.1, 13.5, 2.1, 1], [["bowl", 159]], "h", 2],
+  ["Mango raita", "Aam ka raita", "Dairy", [67, 3.9, 8.2, 2.1, 0.9], [["bowl", 159]], "h", 2],
+  ["Guava raita", "Amarood ka raita", "Dairy", [64, 4.2, 7.3, 2.1, 3], [["bowl", 159]], "h", 2],
+  ["Grapes raita", "Angoor ka raita", "Dairy", [73, 4, 9.7, 2.1, 0.7], [["bowl", 159]], "h", 2],
+  ["Bottle gourd kheer", "Ghiya/Lauki kheer", "Sweets", [84, 2.7, 10, 3.9, 0.5], [["bowl", 268]], "h", 2],
+  ["Pumpkin kheer", "Kaddu ki kheer", "Sweets", [86, 2.8, 10.4, 3.9, 0.6], [["bowl", 268]], "h", 2],
+  ["Apple kheer", "Seb ki kheer", "Sweets", [81, 2.1, 11.3, 3.2, 0.5], [["bowl", 333]], "h", 2],
+  ["Caramel custard (INDB recipe)", "baked", "Sweets", [123, 5.1, 15, 5, 0], [["small bowl", 226]], "h", 2],
+  ["Vanilla ice cream without egg", "", "Eggs & meat", [229, 2.7, 14.2, 18.1, 0], [["ice cream cup", 157]], "h", 2],
+  ["Vanilla ice cream with egg", "", "Eggs & meat", [215, 4.2, 11.7, 17, 0], [["ice cream cup", 181]], "h", 2],
+  ["Strawberry ice cream", "", "Sweets", [216, 4.2, 12.3, 17, 0], [["ice cream cup", 182]], "h", 2],
+  ["Chocochip ice cream", "", "Sweets", [241, 4.2, 16.8, 17.9, 0], [["ice cream cup", 199]], "h", 2],
+  ["Choconut ice cream", "", "Sweets", [274, 5, 23.1, 18.5, 0.5], [["sundae glass", 240]], "h", 2],
+  ["Pear chocholate sunday", "", "Sweets", [183, 2.1, 15, 13.1, 0.1], [["sundae glass", 244]], "h", 2],
+  ["Coffee ice cream", "", "Sweets", [151, 3.1, 14.1, 9.4, 0], [["ice cream cup", 166]], "h", 2],
+  ["Coffee pear alaska", "", "Drinks", [204, 2.9, 19.4, 13.2, 0.2], [["dish", 250]], "h", 2],
+  ["Crunchy butterscotch", "", "Breakfast & snacks", [277, 3.1, 19.9, 21, 0.5], [["cup", 187]], "h", 2],
+  ["Peach melba ice cream", "", "Sweets", [201, 2.1, 16.3, 14.5, 0.1], [["sundae glass", 229]], "h", 2],
+  ["Grape and orange whip", "", "Breakfast & snacks", [57, 1.4, 6.7, 2.6, 1], [["orange case", 121]], "h", 2],
+  ["Honey banana cream", "", "Breakfast & snacks", [125, 2.8, 13.6, 6.7, 0.7], [["tall stemmed glass", 331]], "h", 2],
+  ["Raspberry bavarian cream", "", "Breakfast & snacks", [150, 3.3, 17.8, 7.9, 2.2], [["small mould", 237]], "h", 2],
+  ["Fruit delight", "", "Breakfast & snacks", [107, 2.1, 9.1, 7.1, 0.1], [["small mould", 342]], "h", 2],
+  ["Creamy chocolate mousse", "", "Sweets", [231, 6.9, 9.5, 18.2, 0], [["dish", 203]], "h", 2],
+  ["Stewed fruit", "with pear", "Breakfast & snacks", [74, 0.3, 18.2, 0.3, 2.8], [["bowl", 121]], "h", 2],
+  ["Apricot fool", "", "Breakfast & snacks", [241, 1.5, 33.6, 11.3, 1], [["tall stemmed glass", 228]], "h", 2],
+  ["Pavlova", "", "Breakfast & snacks", [201, 1.8, 21.8, 12.3, 0.1], [["meringue", 362]], "h", 2],
+  ["Apple crumb pudding", "", "Sweets", [221, 1.5, 35.2, 8.9, 1.3], [["small plate", 98]], "h", 2],
+  ["Chum chum", "", "Breakfast & snacks", [130, 1.5, 28.3, 1.9, 0], [["piece", 312]], "h", 2],
+  ["Dil bahar", "", "Breakfast & snacks", [130, 1.5, 28.3, 1.9, 0], [["piece", 312]], "h", 2],
+  ["Rasbhari", "", "Breakfast & snacks", [130, 1.5, 28.3, 1.9, 0], [["piece", 312]], "h", 2],
+  ["Rajbogh", "", "Breakfast & snacks", [134, 1.7, 28.2, 2.3, 0.1], [["piece", 315]], "h", 2],
+  ["Rasmalai", "", "Breakfast & snacks", [136, 1.6, 29.2, 2.1, 0.1], [["piece", 317]], "h", 2],
+  ["Khoa coconut burfi", "", "Sweets", [411, 10, 36.5, 26, 4.1], [["piece", 50]], "h", 2],
+  ["Danedar burfi", "", "Sweets", [103, 3.2, 12.3, 4.7, 0.1], [["piece", 140]], "h", 2],
+  ["Semolina burfi", "Suji/Rava burfi", "Sweets", [349, 3.5, 47.1, 16.9, 2.8], [["piece", 47]], "h", 2],
+  ["Pumpkin coconut burfi", "Kaddu aur nariyal ki burfi", "Sweets", [186, 1.8, 17, 12.7, 4.3], [["piece", 60]], "h", 2],
+  ["Khoa ladoo", "", "Sweets", [396, 12.2, 34.4, 24.1, 3.1], [["piece", 45]], "h", 2],
+  ["Wheat and gram flour ladoo", "Atta besan ladoo", "Sweets", [502, 9.4, 50.5, 29.9, 6], [["piece", 30]], "h", 2],
+  [
+    "Semolina ladoo with nuts",
+    "Suji/Rava ladoo with nuts",
+    "Sweets",
+    [442, 5.4, 48, 25.5, 4.3],
+    [["piece", 31]],
+    "h",
+    2
+  ],
+  [
+    "Sesame chickpeas brittle",
+    "Til aur channe ki chikki",
+    "Breakfast & snacks",
+    [283, 8.5, 50.5, 4.7, 5.5],
+    [["piece", 35]],
+    "h",
+    2
+  ],
+  ["Murmura chikki", "", "Breakfast & snacks", [254, 2.1, 59.6, 0.3, 0.4], [["piece", 26]], "h", 2],
+  ["Khaman", "dhokla", "Breakfast & snacks", [55, 1.9, 5.4, 2.8, 1.5], [["dhokla", 119]], "h", 2],
+  ["Instant dhokla", "", "Breakfast & snacks", [207, 7.7, 24.1, 9.4, 3.6], [["dhokla", 42]], "h", 2],
+  [
+    "Tomato ginger chutney",
+    "Tamatar adarak ki chutney",
+    "Breakfast & snacks",
+    [45, 1, 9.1, 0.3, 2.1],
+    [["tablespoon", 16]],
+    "h",
+    2
+  ],
+  [
+    "Mint tomato chutney",
+    "Pudinay aur tamatar ki chutney",
+    "Breakfast & snacks",
+    [44, 1.5, 8.2, 0.4, 2.6],
+    [["tablespoon", 19]],
+    "h",
+    2
+  ],
+  [
+    "Coriander chutney",
+    "Hare dhaniye ki chutney",
+    "Breakfast & snacks",
+    [43, 1.4, 8.2, 0.4, 2.5],
+    [["tablespoon", 19]],
+    "h",
+    2
+  ],
+  ["Gooseberry chutney", "Amla chutney", "Breakfast & snacks", [43, 1.4, 8.8, 0.6, 4.6], [["tablespoon", 16]], "h", 2],
+  [
+    "Saunth/Sonth chutney with ginger",
+    "",
+    "Breakfast & snacks",
+    [84, 0.3, 20.6, 0.1, 0.3],
+    [["tablespoon", 33]],
+    "h",
+    2
+  ],
+  [
+    "Dessicated coconut chutney",
+    "Sookhe kase nariyal ki chutney",
+    "Breakfast & snacks",
+    [346, 12.9, 36.7, 15.9, 13.2],
+    [["tablespoon", 11]],
+    "h",
+    2
+  ],
+  ["Curd mint dip", "", "Dairy", [76, 4.8, 9.1, 2.4, 0.8], [["tablespoon", 33]], "h", 2],
+  ["Curd vegetable dip", "", "Dairy", [56, 3.9, 6, 1.9, 0.6], [["tablespoon", 28]], "h", 2],
+  ["Mayonnaise vegetable dip", "", "Vegetable dishes", [241, 3, 4.8, 23.4, 0.4], [["tablespoon", 43]], "h", 2],
+  [
+    "Tomato and cucumber sandwich",
+    "Tamatar aur kheere ka sandwich",
+    "Breakfast & snacks",
+    [151, 4, 20.5, 6.3, 2.1],
+    [["sandwich", 79]],
+    "h",
+    2
+  ],
+  ["Tomato sandwich", "grilled", "Breakfast & snacks", [190, 6.3, 21.3, 9.4, 1.9], [["sandwich", 77]], "h", 2],
+  ["French sandwich", "toasted", "Breakfast & snacks", [187, 6.8, 14.8, 11.5, 1.4], [["sandwich", 112]], "h", 2],
+  ["Peanut butter cucumber sandwich", "", "Breakfast & snacks", [243, 9, 29.8, 10.6, 3.4], [["sandwich", 55]], "h", 2],
+  ["Mint and peanut sandwich", "", "Breakfast & snacks", [274, 7.2, 31.8, 13.9, 3.7], [["sandwich", 49]], "h", 2],
+  ["Spicy chutney sandwich", "", "Breakfast & snacks", [250, 8.7, 34, 9.6, 3.7], [["sandwich", 58]], "h", 2],
+  [
+    "Chicken walnut sandwich",
+    "Chicken aur akhrot ke sandwich",
+    "Eggs & meat",
+    [286, 12.6, 22.6, 16.8, 1.5],
+    [["sandwich", 67]],
+    "h",
+    2
+  ],
+  ["Rolled sandwich", "", "Breakfast & snacks", [293, 6.5, 34.7, 15.3, 2.1], [["sandwich", 22]], "h", 2],
+  ["Ribbon sandwich", "", "Breakfast & snacks", [239, 6.3, 24.8, 13.4, 2.9], [["ribbon", 43]], "h", 2],
+  ["Submarine sandwich", "", "Breakfast & snacks", [217, 6.1, 13.6, 15.3, 1.2], [["hot dog bun", 194]], "h", 2],
+  ["Cheese open sandwich", "", "Breakfast & snacks", [274, 9.8, 28.4, 14.2, 1.7], [["sandwich", 55]], "h", 2],
+  [
+    "Sunset and sunrise open sandwich",
+    "",
+    "Breakfast & snacks",
+    [241, 8.6, 18.9, 15.1, 1.4],
+    [["sandwich", 83]],
+    "h",
+    2
+  ],
+  ["Danish luncheon sandwich", "", "Breakfast & snacks", [194, 9, 17.8, 10.1, 1.5], [["sandwich", 86]], "h", 2],
+  ["Chicken and corn open sandwich", "", "Eggs & meat", [188, 8.6, 19.2, 8.8, 1.7], [["sandwich", 108]], "h", 2],
+  ["Chocolate sponge cake", "", "Sweets", [240, 9.1, 39.5, 5.5, 0.5], [["piece", 70]], "h", 2],
+  ["Chocolate swiss roll", "", "Sweets", [306, 6, 27, 19.8, 0.3], [["swiss roll", 47]], "h", 2],
+  ["Lemon curd filling", "", "Dairy", [226, 3.4, 26.4, 12.6, 0], [["tablespoon", 25]], "h", 2],
+  ["Jam filling", "", "Sweets", [185, 0, 46.2, 0, 0], [["tablespoon", 16]], "h", 2],
+  ["Chocolate pastry", "", "Sweets", [243, 7.1, 32.2, 10.1, 0.3], [["pastry", 87]], "h", 2],
+  ["Assorted pastry", "", "Sweets", [231, 6.8, 32, 8.9, 0.4], [["pastry", 80]], "h", 2],
+  ["Orange gateau", "", "Drinks", [178, 4.8, 27, 6, 0.7], [["piece", 80]], "h", 2],
+  ["Black forest gateau", "", "Drinks", [218, 5.9, 30.6, 8.6, 0.3], [["piece", 66]], "h", 2],
+  ["Lemon cake", "", "Sweets", [374, 5.3, 43.1, 20.6, 0.6], [["piece", 61]], "h", 2],
+  ["Dundee cake", "", "Sweets", [397, 7.8, 41.4, 22.7, 1.8], [["piece", 60]], "h", 2],
+  ["Victorian sandwich cake", "", "Sweets", [373, 5.2, 44.7, 19.8, 0.6], [["piece", 64]], "h", 2],
+  ["Chocolate eggless cake", "", "Eggs & meat", [312, 6.7, 43.4, 13.2, 0.3], [["piece", 114]], "h", 2],
+  ["Orange eggless cake", "", "Eggs & meat", [356, 7.2, 52.6, 13.8, 0.6], [["piece", 99]], "h", 2],
+  ["Almond biscuit", "Badam ke biscuit", "Sweets", [408, 6.2, 52.1, 19.7, 1.5], [["biscuit", 19]], "h", 2],
+  ["Orange biscuit", "", "Sweets", [355, 3.6, 62.1, 11, 0.8], [["biscuit", 61]], "h", 2],
+  ["Gingerman biscuit", "", "Sweets", [357, 6.3, 55.2, 12.7, 2], [["gingerman", 36]], "h", 2],
+  ["Christmas biscuit", "", "Sweets", [406, 5.7, 61, 15.9, 2.2], [["biscuit", 21]], "h", 2],
+  ["Christmas wreath biscuit", "", "Sweets", [386, 5.4, 58.1, 15, 2.3], [["biscuit", 22]], "h", 2],
+  ["Christmas bell biscuit", "", "Sweets", [405, 5.7, 60.8, 15.8, 2.3], [["biscuit", 21]], "h", 2],
+  ["Christmas star biscuit", "", "Sweets", [392, 3.5, 74.5, 10, 1.5], [["biscuit", 37]], "h", 2],
+  ["Christmas tree biscuit", "", "Sweets", [386, 5.4, 58.4, 15, 2.7], [["biscuit", 22]], "h", 2],
+  ["Jelly biscuit", "", "Sweets", [405, 4.2, 55.2, 19.3, 2], [["biscuit", 18]], "h", 2],
+  ["Cherry and walnut cookies", "", "Sweets", [423, 5.6, 59.4, 18.8, 1.3], [["cookies", 18]], "h", 2],
+  ["Butterfly biscuit", "", "Sweets", [341, 10, 25.3, 22.1, 1], [["biscuit", 12]], "h", 2],
+  ["Flan pastry", "", "Sweets", [446, 6.7, 47.8, 25, 1.6], [["pastry", 52]], "h", 2],
+  ["Fruit flan", "", "Breakfast & snacks", [261, 3.3, 34.7, 12.5, 0.7], [["flan", 465]], "h", 2],
+  ["Orange cream flan", "", "Breakfast & snacks", [280, 4.7, 36.2, 13.6, 0.6], [["flan", 404]], "h", 2],
+  ["Fruit puree tart", "", "Sweets", [287, 3.3, 30.4, 16.8, 1.3], [["tart", 56]], "h", 2],
+  ["Apple banana pie", "", "Sweets", [244, 3.1, 32.1, 11.4, 1.9], [["pie", 389]], "h", 2],
+  ["Lemon chiffon pie", "", "Sweets", [259, 4.9, 27.6, 14.5, 0.7], [], "h", 2],
+  ["Orange chiffon pie", "", "Sweets", [208, 3.9, 23.1, 11.2, 0.7], [], "h", 2],
+  ["Cream buns", "", "Breakfast & snacks", [216, 4.5, 14.2, 15.8, 0.3], [["bun", 83]], "h", 2],
+  ["Savoury puffs", "", "Breakfast & snacks", [191, 9.5, 10.8, 15.2, 0.3], [["puff", 138]], "h", 2],
+  ["Choux swans", "", "Breakfast & snacks", [216, 4.4, 14.9, 15.6, 0.3], [["swan", 171]], "h", 2],
+  ["Vegetable patties", "", "Vegetable dishes", [262, 4, 21, 17.7, 2.6], [["patty", 116]], "h", 2],
+  ["Shishu ahar", "", "Breakfast & snacks", [93, 2.6, 17.4, 1.4, 1], [], "h", 2],
+  ["Cereal pulse mix with amylase rice flour", "", "Rice & grains", [152, 4.3, 27.8, 2.7, 3.5], [], "h", 2],
+  ["Banana groundnut paste/puree", "", "Breakfast & snacks", [213, 4.3, 36.2, 5.5, 1.7], [], "h", 2],
+  [
+    "Lentils and semolina porridge",
+    "Dal suji porridge/daliya",
+    "Dals & legumes",
+    [117, 3.3, 23.2, 1.1, 1.4],
+    [],
+    "h",
+    2
+  ],
+  ["Spinach khichri", "Palak khichri/khichdi", "Rice & grains", [102, 3.4, 17.4, 1.9, 1.6], [], "h", 2],
+  ["Lentils and wheat porridge", "Dal wheat porridge/daliya ", "Dals & legumes", [53, 2.7, 8.4, 0.9, 1.3], [], "h", 2],
+  ["Maize porridge", "", "Breakfast & snacks", [90, 2.1, 15.6, 1.9, 1.7], [], "h", 2],
+  ["Spinach peanut burfi", "Palak aur mungfali ki burfi", "Sweets", [105, 3.4, 13.6, 4.4, 2.1], [], "h", 2],
+  ["Split bengal gram burfi/fudge", "Channa dal burfi", "Sweets", [287, 4.6, 54.6, 7.1, 2.1], [["piece", 61]], "h", 2],
+  [
+    "Chickpea flour cookies",
+    "Sweet besan rounds/cookies",
+    "Sweets",
+    [207, 4.3, 39.6, 3.4, 2.6],
+    [["piece", 25]],
+    "h",
+    2
+  ],
+  ["Sesame biscuit", "Til ke biscuit", "Sweets", [424, 8.3, 53.6, 19.3, 6.8], [["biscuit", 15]], "h", 2],
+  ["Soya chikki", "", "Breakfast & snacks", [424, 7.2, 62.9, 15.5, 3.5], [["piece", 75]], "h", 2],
+  ["Wheat flour and nuts ladoos", "Atta nuts ladoos", "Sweets", [392, 9.5, 44.3, 19.2, 7.3], [["ladoo", 36]], "h", 2],
+  [
+    "Gram flour and semolina dhokla",
+    "Besan suji dhokla",
+    "Breakfast & snacks",
+    [199, 8.5, 25.9, 7.1, 4.6],
+    [["piece", 99]],
+    "h",
+    2
+  ],
+  ["Atta dal burfi", "", "Sweets", [299, 6.7, 40.6, 12.5, 4.1], [["piece", 39]], "h", 2],
+  ["Soya roti", "", "Rotis & breads", [284, 9.2, 40, 9.2, 8.7], [["roti", 50]], "h", 2],
+  ["Poshtik khichdi/khichri", "", "Rice & grains", [93, 3, 15.6, 1.9, 2], [["plate", 360]], "h", 2],
+  ["Namkeen daliya", "", "Dals & legumes", [295, 8.3, 49.3, 8, 8.6], [["plate", 117]], "h", 2],
+  ["Sprouts upma", "", "Breakfast & snacks", [316, 9.5, 45, 10.4, 7.2], [["plate", 95]], "h", 2],
+  ["Semolina idli", "Suji/Rava idli", "Breakfast & snacks", [206, 9.3, 33.7, 3.5, 5.8], [["idli", 30]], "h", 2],
+  ["Poshtik chilla/cheela", "", "Breakfast & snacks", [160, 4.8, 27.5, 3, 4.9], [["cheela", 72]], "h", 2],
+  ["Cauliflower potato canjee", "", "Breakfast & snacks", [17, 0.6, 2.6, 0.4, 0.7], [["glass", 212]], "h", 2],
+  ["Creamed spinach", "", "Vegetable dishes", [97, 5.2, 4.4, 6.4, 1.3], [["small bowl", 386]], "h", 2],
+  [
+    "Mango milkshake with ice cream",
+    "Aam milkshake ice cream ke saath",
+    "Sweets",
+    [68, 1.9, 9.2, 2.8, 0.2],
+    [["tall glass", 340]],
+    "h",
+    2
+  ],
+  [
+    "Pineapple milkshake with ice cream",
+    "Ananas milkshake ice cream ke saath",
+    "Sweets",
+    [68, 1.9, 9.3, 2.8, 0.4],
+    [["tall glass", 340]],
+    "h",
+    2
+  ],
+  [
+    "Orange milkshake with ice cream",
+    "Narangi milkshake ice cream ke saath",
+    "Sweets",
+    [68, 1.9, 9.1, 2.7, 0.2],
+    [["tall glass", 340]],
+    "h",
+    2
+  ],
+  ["Woodapple juice", "Bel ka sharbat", "Drinks", [34, 0.6, 6.5, 0.7, 1], [["glass", 351]], "h", 2],
+  ["Sattu drink", "", "Drinks", [23, 0.6, 5.2, 0.1, 0.4], [], "h", 2],
+  ["Apple and honey sorbet", "Seb aur shehad ka sharbat", "Drinks", [121, 0.2, 30.7, 0.3, 1.1], [["cup", 162]], "h", 2],
+  ["Thandai", "", "Breakfast & snacks", [101, 3.6, 9.1, 5.9, 0.8], [["glass", 253]], "h", 2],
+  ["Cucumber sharbat", "Kheere ka sharbat", "Drinks", [27, 0.3, 6.6, 0.1, 0.8], [["glass", 411]], "h", 2],
+  ["Apple oats chia seed smoothie", "", "Breakfast & snacks", [86, 3.5, 13.1, 2.5, 1.4], [], "h", 2],
+  ["Nannari sharbat", "", "Drinks", [89, 0, 23.6, 0, 0], [], "h", 2],
+  ["Semolina milk drink", "Thari kanji", "Drinks", [44, 1, 6.9, 1.4, 0.7], [["cup", 263]], "h", 2],
+  ["Saffron milk", "Kesariya doodh", "Breakfast & snacks", [102, 3.2, 12.6, 4.6, 0.1], [["glass", 263]], "h", 2],
+  ["Black rice kheer", "Chak-hao kheer", "Sweets", [148, 4.4, 22.9, 4.9, 0.8], [["bowl", 208]], "h", 2],
+  ["Coconut kheer", "Nariyal ki kheer", "Sweets", [163, 3.4, 14.4, 10.5, 1.5], [], "h", 2],
+  ["Apple sago payasam", "Seb aur sabudana ki kheer", "Sweets", [137, 3.1, 14.4, 7.7, 0.4], [["bowl", 331]], "h", 2],
+  ["Kesari bath", "", "Breakfast & snacks", [245, 2.4, 31.4, 12.6, 1.7], [["bowl", 177]], "h", 2],
+  ["Putharekulu", "", "Breakfast & snacks", [318, 3.7, 59.6, 7.6, 1.7], [["roll", 54]], "h", 2],
+  ["Mango vanilla custard", "", "Sweets", [148, 3.4, 18.4, 7, 1], [["glass", 203]], "h", 2],
+  ["Kiwi granola pudding", "", "Sweets", [281, 5.6, 32.3, 15.4, 3.7], [], "h", 2],
+  ["Oats burfi", "", "Sweets", [425, 8.9, 62.5, 17.3, 5], [["piece", 60]], "h", 2],
+  ["Lotus seed halwa", "Kamal gattay ka halwa", "Sweets", [371, 7.8, 39.6, 20.7, 0.4], [["piece", 362]], "h", 2],
+  ["Amaranth ladoo", "Rajgira ladoo", "Sweets", [454, 10.1, 51.3, 22.7, 5.1], [["ladoo", 44]], "h", 2],
+  ["Sweet couscous dessert", "", "Sweets", [196, 3.8, 29.7, 7.7, 2.2], [["bowl", 230]], "h", 2],
+  ["Sweetened yogurt", "Shrikhand", "Sweets", [107, 5.3, 16, 2.9, 0.1], [["bowl", 305]], "h", 2],
+  ["Thickened sweetened milk", "Rabri", "Sweets", [103, 3.5, 10.5, 5.3, 0.2], [["bowl", 220]], "h", 2],
+  ["Gram flour halwa", "Besan halwa", "Sweets", [277, 5.9, 25.8, 17.3, 1.8], [["piece", 149]], "h", 2],
+  ["Prawn sandwich", "", "Eggs & meat", [170, 10.4, 11.9, 9.3, 1.6], [["sandwich", 228]], "h", 2],
+  ["Watercress sandwich", "", "Breakfast & snacks", [229, 5.2, 28, 11.5, 2.3], [["triangle", 54]], "h", 2],
+  ["Fish sandwich", "", "Eggs & meat", [150, 4.7, 10.1, 10.4, 1.2], [["sandwich", 261]], "h", 2],
+  [
+    "Kidney bean sandwich with cottage cheese",
+    "",
+    "Breakfast & snacks",
+    [177, 9.8, 18.9, 6.8, 3.7],
+    [["triangle", 240]],
+    "h",
+    2
+  ],
+  ["Finger millet biscuit", "Ragi biscuit", "Sweets", [459, 4, 52.7, 25.8, 6], [["biscuit", 75]], "h", 2],
+  ["Buttermilk biscuit", "", "Sweets", [323, 5.8, 34.9, 17.5, 1.2], [["biscuit", 128]], "h", 2],
+  ["Lemon cookies", "", "Sweets", [394, 5.6, 42.2, 23, 0.8], [["cookie", 157]], "h", 2],
+  ["Sweet potato biscuit", "Shakarkand ke biscuit", "Sweets", [296, 5.1, 38.1, 13.3, 2.3], [["biscuit", 151]], "h", 2],
+  ["Raspberry shortbread cookies", "", "Sweets", [441, 3, 61.2, 21.3, 0.7], [["cookie", 37]], "h", 2],
+  ["Pumpkin cookies", "", "Sweets", [218, 2.5, 44.7, 3.9, 1.1], [["cookie", 85]], "h", 2],
+  ["Greenpea cookies", "", "Sweets", [159, 6.5, 23.1, 4.2, 5.3], [["cookie", 76]], "h", 2],
+  ["Cardamom cookies", "Elaichi cookies", "Sweets", [400, 5.1, 54, 19.1, 2.8], [["cookie", 219]], "h", 2],
+  ["Milk cookies", "", "Sweets", [459, 10.5, 48.4, 25, 1], [["cookie", 125]], "h", 2],
+  ["Cranberry cookies", "", "Sweets", [272, 3.9, 36.4, 12.7, 1.1], [["cookie", 186]], "h", 2],
+  ["Olive biscuit", "", "Sweets", [438, 3.2, 55, 23.7, 0.8], [["biscuit", 47]], "h", 2],
+  ["Tutti fruitti biscuit", "", "Sweets", [421, 5.2, 53.1, 17.9, 5.4], [["biscuit", 109]], "h", 2],
+  ["Peach blueberry preserves", "", "Breakfast & snacks", [177, 0.5, 45.8, 0.2, 1.1], [["half-pints", 386]], "h", 2],
+  ["Pear preserves", "Naashpati ka murabba", "Breakfast & snacks", [101, 0.3, 25.7, 0.2, 3.1], [], "h", 2],
+  ["Starfruit preserves", "", "Breakfast & snacks", [129, 0.2, 33.6, 0.1, 0.8], [], "h", 2],
+  ["Gooseberry pickle", "Amla ka achaar", "Breakfast & snacks", [279, 1.5, 7.6, 27.6, 3.7], [], "h", 2],
+  ["Lotus stem pickle", "Kamal kakdi ka achar", "Breakfast & snacks", [103, 1.4, 20.1, 1.6, 8.6], [], "h", 2],
+  ["Date pickle", "Khajoor ka achaar", "Breakfast & snacks", [182, 1.7, 34.7, 4.2, 5.2], [["small bowl", 138]], "h", 2],
+  ["Fermented bamboo shoot pickle", "Mesu pickle", "Breakfast & snacks", [60, 1.6, 1.7, 5.6, 2.2], [], "h", 2],
+  ["Sweet peach pickle", "Aadoo ka achaar", "Sweets", [145, 0.5, 37, 0.2, 1.3], [], "h", 2],
+  ["Pickled mustard greens", "", "Breakfast & snacks", [13, 1.5, 1.1, 0.2, 1.7], [], "h", 2],
+  ["Small onion pickle", "", "Breakfast & snacks", [17, 1.6, 2.8, 0.6, 1.1], [["bowl", 112]], "h", 2],
+  ["Green tomato pickle", "Haray tamatar ka achaar", "Breakfast & snacks", [193, 1.2, 2.9, 19.7, 1.7], [], "h", 2],
+  ["Pickled cabbage", "", "Breakfast & snacks", [14, 0.4, 2.6, 0.1, 0.6], [], "h", 2],
+  ["Mango murabba candy", "", "Breakfast & snacks", [293, 0.3, 77.3, 0.1, 1], [["candy", 76]], "h", 2],
+  ["Afghani chicken", "", "Eggs & meat", [152, 15.7, 1.9, 9.1, 0.3], [["plate", 190]], "h", 2],
+  ["Hariyali Fish Tikka", "", "Eggs & meat", [150, 14, 2.2, 9.4, 1], [["kebab", 179]], "h", 2],
+  ["Chicken manchurian", "", "Eggs & meat", [142, 9.5, 6.1, 12, 0.4], [["plate", 445]], "h", 2],
+  ["Handi chicken", "", "Eggs & meat", [166, 12.3, 1.5, 12.5, 0.7], [["plate", 232]], "h", 2],
+  ["Lemon chicken", "", "Eggs & meat", [170, 20.2, 0.6, 9.7, 0.2], [["plate", 287]], "h", 2],
+  ["Lemon butter fish", "", "Eggs & meat", [160, 16.4, 0.8, 10.3, 0.4], [["piece", 200]], "h", 2],
+  ["Egg in a pepper", "", "Eggs & meat", [129, 12.6, 0.2, 8.7, 0.2], [], "h", 2],
+  [
+    "Spinach mushroom scrambled egg",
+    "Palak mushroom bhurji",
+    "Eggs & meat",
+    [159, 13.3, 0.6, 11.5, 0.4],
+    [["plate", 116]],
+    "h",
+    2
+  ],
+  ["Corn omelette/omlet", "", "Eggs & meat", [167, 11.4, 1.6, 12.9, 0], [["omelette", 194]], "h", 2],
+  ["Cajun chicken", "", "Eggs & meat", [185, 12.7, 1.9, 14, 0.9], [["chicken breast", 167]], "h", 2],
+  ["Paaner do pyaza", "", "Breakfast & snacks", [128, 4.2, 3.4, 10.9, 0.8], [["bowl", 232]], "h", 2],
+  ["Paneer lababdar", "", "Vegetable dishes", [105, 4, 3.4, 8.5, 1.2], [["bowl", 382]], "h", 2],
+  ["Roasted cauliflower steak", "", "Drinks", [79, 2, 2, 6.7, 3.5], [["cauliflower steak", 107]], "h", 2],
+  ["Sauteed radishes with green beans", "", "Breakfast & snacks", [94, 2.4, 6, 6.6, 3.5], [["plate", 97]], "h", 2],
+  [
+    "Garlic chutney/Poondu chutney",
+    "Lahasun ki chutney",
+    "Breakfast & snacks",
+    [256, 3.3, 20.4, 17.6, 5.1],
+    [["small bowl", 79]],
+    "h",
+    2
+  ],
+  ["Schezwan chutney", "", "Breakfast & snacks", [205, 3.3, 10.8, 17.7, 5.7], [], "h", 2],
+  [
+    "Onion chutney",
+    "Pyaaz ki chutney/Vengaya chutney",
+    "Breakfast & snacks",
+    [144, 3, 13.5, 8.4, 4.6],
+    [["cup", 52]],
+    "h",
+    2
+  ],
+  [
+    "Dates chutney",
+    "Khajoor ki chutney",
+    "Breakfast & snacks",
+    [104, 1.1, 21.7, 1.1, 3.4],
+    [["small bowl", 264]],
+    "h",
+    2
+  ],
+  ["Macaroni salad", "", "Vegetable dishes", [262, 5, 21.6, 17.8, 0.6], [["cup", 161]], "h", 2],
+  ["Cabbage raita", "Pattagobhi raita", "Dairy", [85, 3.2, 5.2, 5.8, 0.9], [["bowl", 232]], "h", 2],
+  ["Pomegranate raita", "Anaar ka raita", "Dairy", [73, 4, 7.2, 3.2, 0.6], [["bowl", 144]], "h", 2],
+  ["Onion raita", "Pyaaz ka raita", "Dairy", [72, 4.9, 7.9, 2.4, 0.6], [["bowl", 157]], "h", 2],
+  ["Green chilli raita", "Hari mirch ka raita", "Dairy", [77, 5.6, 7.7, 2.9, 0.3], [["bowl", 103]], "h", 2],
+  ["Kale salad", "", "Vegetable dishes", [178, 4.9, 5, 15.3, 1.4], [["bowl", 54]], "h", 2],
+  [
+    "Tamarind chutney",
+    "Chintapandu pachadi/Puli chutney",
+    "Breakfast & snacks",
+    [109, 0.9, 25.1, 0.5, 1.6],
+    [],
+    "h",
+    2
+  ],
+  [
+    "Sago khitchdi/khichri",
+    "Sabudana khitchdi/khichri",
+    "Rice & grains",
+    [187, 2.7, 22.4, 10.1, 1.8],
+    [["bowl", 271]],
+    "h",
+    2
+  ],
+  [
+    "Gram flour chilla/cheela",
+    "Besan chilla/cheela",
+    "Breakfast & snacks",
+    [136, 7.8, 21, 2.9, 4.3],
+    [["cheela", 52]],
+    "h",
+    2
+  ],
+  ["Vegetable namkeen jave", "", "Vegetable dishes", [112, 2.9, 19, 2.5, 2.9], [["plate", 365]], "h", 2],
+  ["Moong bean dosa", "Pesarattu", "Dals & legumes", [286, 12.3, 31.9, 11.7, 6], [["pesarattu", 27]], "h", 2],
+  ["Rice puttu", "Ari puttu", "Rice & grains", [82, 1.3, 11.8, 3.1, 0.8], [["puttu", 420]], "h", 2],
+  ["Buckwheat pancake", "Khura", "Sweets", [263, 2.9, 27.3, 16.4, 0.6], [["pancake", 104]], "h", 2],
+  ["Quinoa khichdi/khichri", "", "Rice & grains", [64, 3.2, 8.8, 1.6, 2.6], [["bowl", 318]], "h", 2],
+  ["Semolina dhokla", "Suji/Rava dhokla", "Breakfast & snacks", [195, 5.4, 30.9, 5.2, 5.1], [["plate", 100]], "h", 2],
+  ["Wheat cake", "", "Sweets", [315, 4.8, 41.1, 15, 2.8], [["piece", 67]], "h", 2],
+  ["Mango cheesecake", "", "Sweets", [152, 2.4, 20.1, 7.3, 1.1], [["slice", 174]], "h", 2],
+  ["Carrot cake", "Gajar ka cake", "Sweets", [256, 5.6, 36, 10.3, 2.9], [["slice", 100]], "h", 2],
+  ["Semolina cake", "Suji/Rava cake", "Sweets", [374, 6.6, 31.3, 25.2, 5.4], [["square", 59]], "h", 2],
+  ["Finger millet cake", "Ragi cake", "Sweets", [279, 4, 38.9, 12.3, 2.4], [["slice", 99]], "h", 2],
+  ["Honey cake", "", "Sweets", [334, 3.1, 49, 14.7, 0.5], [["slice", 164]], "h", 2],
+  ["Almond cardamom cake", "Badam elaichi cake", "Sweets", [356, 7.2, 34.5, 21.4, 2.3], [["slice", 68]], "h", 2],
+  ["Tutti frutti cake", "", "Sweets", [348, 4.5, 52.9, 12.7, 0.8], [], "h", 2],
+  ["Ham and Bean soup", "", "Eggs & meat", [96, 10.6, 4.2, 4.2, 0.5], [["bowl", 151]], "h", 2],
+  ["Whey soup", "", "Vegetable dishes", [69, 3.5, 6.3, 3.3, 0.8], [["bowl", 223]], "h", 2],
+  ["Bottle gourd soup", "Ghiya/Lauki soup", "Vegetable dishes", [23, 0.5, 1.2, 1.8, 1], [["bowl", 295]], "h", 2],
+  ["Baked potato soup", "", "Vegetable dishes", [147, 5.7, 5.9, 11.2, 0.3], [], "h", 2],
+  ["Pumpkin soup", "", "Vegetable dishes", [40, 0.5, 2.1, 3.2, 1.2], [["bowl", 318]], "h", 2],
+  ["Sweet corn soup", "", "Sweets", [32, 1, 3.6, 1.6, 0.3], [["bowl", 392]], "h", 2],
+  ["Paneer soup", "", "Vegetable dishes", [48, 3.2, 2.4, 2.8, 0.3], [], "h", 2],
+  ["Lemon coriander soup", "", "Vegetable dishes", [108, 2.3, 10.3, 6.3, 6.8], [["bowl", 49]], "h", 2],
+  ["Garlic soup", "", "Vegetable dishes", [195, 2.4, 7, 17.6, 1.7], [["bowl", 144]], "h", 2],
+  ["Dalma", "", "Dals & legumes", [119, 4.9, 15, 4.6, 2.2], [["bowl", 264]], "h", 2],
+  ["Split bengal gram dal", "Channa dal", "Dals & legumes", [100, 4.2, 10, 4.6, 3.7], [["bowl", 292]], "h", 2],
+  ["Horsegram dal", "Kulthi dal", "Dals & legumes", [56, 2.9, 8.2, 1.1, 1.5], [["bowl", 361]], "h", 2],
+  ["Panchmel dal", "", "Dals & legumes", [111, 4.6, 10.7, 5.4, 3.2], [["bowl", 301]], "h", 2],
+  ["Dal dhokli", "", "Dals & legumes", [69, 3, 8.5, 2.5, 1.9], [["bowl", 337]], "h", 2],
+  ["Gujarati handvo", "", "Breakfast & snacks", [207, 8.2, 31.9, 4.8, 5], [], "h", 2],
+  ["Jowar dosa", "", "Breakfast & snacks", [294, 8.5, 40.5, 10.3, 5.6], [["dosa", 33]], "h", 2],
+  ["Soya seekh kebab", "", "Eggs & meat", [115, 5.4, 10, 5.9, 2.2], [["kabab", 57]], "h", 2],
+  [
+    "Garlic chickpea soup",
+    "Lahasun aur chane ka shoraba",
+    "Vegetable dishes",
+    [90, 4.4, 13.9, 2, 2.8],
+    [["soup bowl", 318]],
+    "h",
+    2
+  ],
+  ["White sauce", "thin", "Breakfast & snacks", [115, 3.3, 6.6, 8.4, 0.1], [], "h", 2],
+  ["White sauce (INDB recipe)", "medium", "Breakfast & snacks", [151, 3.4, 8, 11.8, 0.1], [], "h", 2],
+  ["Classic italian pasta", "", "Drinks", [42, 0.6, 4.4, 2.5, 1.4], [], "h", 2],
+  ["Low calorie quick mayonnaise", "", "Breakfast & snacks", [243, 1.4, 4.7, 24.4, 0.1], [], "h", 2],
+  ["Curd dip", "", "Dairy", [80, 5, 7.9, 3.4, 0.1], [], "h", 2],
+  ["Short crust pastry", "", "Sweets", [422, 6.1, 44.7, 24, 1.6], [], "h", 2],
+  ["Choux pastry", "", "Sweets", [222, 5.6, 16.2, 15, 0.6], [], "h", 2],
+  ["Flaky pastry", "", "Sweets", [444, 4.7, 33.6, 32, 1.2], [], "h", 2],
+  ["Sponge cake", "", "Sweets", [254, 9.2, 44.6, 4.7, 0.7], [], "h", 2],
+  ["American frosting", "", "Breakfast & snacks", [258, 1.1, 67.5, 0, 0], [], "h", 2],
+  ["Spinach soup in milk", "", "Vegetable dishes", [57, 2.9, 4, 3.2, 0.8], [], "h", 2],
+  ["Mashed banana with milk", "", "Breakfast & snacks", [95, 2.5, 14.6, 3, 0.7], [], "h", 2],
+  ["Poha with curd", "Poha aur dahi", "Dairy", [173, 6, 26.7, 4.7, 1.1], [], "h", 2],
+  ["Potato with curd", "", "Dairy", [73, 3.2, 12, 1.3, 1], [], "h", 2],
+  ["Sweet wheat porridge", "Sweet dalia", "Sweets", [141, 5.1, 23.8, 2.8, 2.4], [], "h", 2],
+  ["Vegetable khichdi/khichri", "", "Rice & grains", [143, 5.6, 19.6, 4.5, 2.5], [], "h", 2],
+  ["Moong dal mixture", "", "Dals & legumes", [159, 4.6, 33.9, 1, 1.9], [], "h", 2],
+  ["Cracked wheat khichri/khichdi", "Dalia khichri/khichdi", "Rice & grains", [167, 7.6, 22.3, 5.5, 3.7], [], "h", 2],
+  ["Stewed apple", "", "Breakfast & snacks", [92, 0.2, 22.5, 0.4, 1.5], [], "h", 2],
+  ["Apple jam", "Seb ka murabba", "Sweets", [189, 0.1, 48.6, 0.3, 1.3], [], "h", 2],
+  ["Plum jam", "Aloo bukhara jam", "Sweets", [179, 0.3, 46.2, 0.2, 1], [], "h", 2],
+  ["Pineapple jam", "", "Sweets", [149, 0.3, 38.3, 0.2, 2.2], [], "h", 2],
+  ["Guava jelly", "Amrood ki jelly", "Breakfast & snacks", [116, 1.1, 28.2, 0.2, 6.6], [], "h", 2],
+  ["Orange marmalade", "Santray ka murabba", "Breakfast & snacks", [104, 0.7, 25.9, 0.1, 2], [], "h", 2],
+  ["Carrot murabba", "Gajar ka murabba", "Breakfast & snacks", [175, 0.3, 45.6, 0.2, 1.4], [], "h", 2],
+  ["Gooseberry marmalade", "Amla murabba", "Breakfast & snacks", [123, 0.1, 32.3, 0, 0], [], "h", 2],
+  ["Ginger candy", "Adrak ki candy", "Breakfast & snacks", [196, 0.7, 50.4, 0.3, 1.7], [], "h", 2],
+  ["Mango pickle", "Aam ka achaar", "Breakfast & snacks", [192, 1.6, 8.1, 17.9, 3.7], [], "h", 2],
+  ["Mixed vegetable pickle", "Sabziyoon ka achaar", "Vegetable dishes", [211, 1.9, 7.5, 19.7, 2.8], [], "h", 2],
+  ["Sweet lemon pickle", "Neembu ka meetha achaar", "Sweets", [70, 1.2, 16.9, 0.2, 2.1], [], "h", 2],
+  ["Plum chutney", "Aloo bukhara ki chutney", "Vegetable dishes", [177, 0.5, 45, 0.3, 1.4], [], "h", 2],
+  ["Raw mango chutney", "Kachhe aam/Kairi ki chutney", "Breakfast & snacks", [193, 0.5, 49.9, 0.2, 2.2], [], "h", 2],
+  ["Tomato puree", "", "Breakfast & snacks", [21, 0.8, 3.7, 0.2, 1.6], [], "h", 2],
+  ["Home made plain noodles", "", "Breakfast & snacks", [239, 6.2, 44.5, 3.6, 1.7], [], "h", 2],
+  ["Dal moong", "", "Dals & legumes", [44, 2.2, 4.9, 1.6, 1.1], [], "h", 2],
+  ["Onion tomato baghar", "Pyaaz tamatar ka tadka", "Breakfast & snacks", [138, 1.3, 6.2, 12, 2.1], [], "h", 2],
+  ["Apple jelly", "Seb ki jelly", "Breakfast & snacks", [152, 0.1, 39.4, 0.2, 0.9], [], "h", 2],
+  ["Marmalade", "Murabba", "Breakfast & snacks", [144, 0.2, 37.6, 0, 0.4], [], "h", 2],
+  [
+    "Lemon green chilli pickle",
+    "Nimboo aur hari mirch ka achaar",
+    "Breakfast & snacks",
+    [14, 0.9, 2.1, 0.2, 1.1],
+    [],
+    "h",
+    2
+  ],
+  ["Brinjal pickle", "Baingan ka achaar", "Vegetable dishes", [139, 2.2, 4.2, 13, 4.6], [], "h", 2],
+  ["Sweet and sour tomato pickle", "Khatta meetha tamatar ka achaar", "Sweets", [61, 1.3, 6.6, 3.2, 2.2], [], "h", 2],
+  [
+    "Jhatpat achar with carrot",
+    "Jhatpat achaar gajar ke saath",
+    "Breakfast & snacks",
+    [91, 2, 6.3, 6.5, 5.1],
+    [],
+    "h",
+    2
+  ],
+  ["Tomato chutney", "Tamatar ki chutney", "Breakfast & snacks", [176, 1, 31.8, 6, 1.5], [], "h", 2]
+]
